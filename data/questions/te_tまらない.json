@@ -1,0 +1,19 @@
+[
+  {
+    "id": "06_q008",
+    "type": 1,
+    "exam": 6,
+    "number": 8,
+    "grammarId": "te_tまらない",
+    "prompt": "（　　　）、\nした\n下\nぎ\n着\nを何枚も着てきた。",
+    "options": [
+      "寒いことは寒いが",
+      "寒いならいいが",
+      "寒くても始まらないので",
+      "寒くてたまらないので"
+    ],
+    "answer": "寒くてたまらないので",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu てたまらない"
+  }
+]

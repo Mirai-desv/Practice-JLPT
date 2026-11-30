@@ -1,0 +1,19 @@
+[
+  {
+    "id": "16_q011",
+    "type": 1,
+    "exam": 16,
+    "number": 11,
+    "grammarId": "ni_tsurete",
+    "prompt": "自動車の\nふ\n普\nきゅう\n及\n（　　　）、\nこう\n交\nつう\n通\nじ\n事\nこ\n故\nが多くなってき\nた。",
+    "options": [
+      "につれて",
+      "のようで",
+      "にかわって",
+      "ぎみで"
+    ],
+    "answer": "につれて",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu につれて"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "22_q023",
+    "type": 3,
+    "exam": 22,
+    "number": 23,
+    "grammarId": "mai",
+    "options": [
+      "なりました",
+      "ありました",
+      "しました",
+      "まいりました"
+    ],
+    "answer": "まいりました",
+    "source": "PDF",
+    "passageId": "p022",
+    "classificationNote": "Đáp án chứa mẫu まい"
+  }
+]

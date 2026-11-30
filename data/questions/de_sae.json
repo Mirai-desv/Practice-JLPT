@@ -1,0 +1,19 @@
+[
+  {
+    "id": "16_q001",
+    "type": 1,
+    "exam": 16,
+    "number": 1,
+    "grammarId": "de_sae",
+    "prompt": "くん\n訓\nよ\n読\nみは日本人（　　　）、ときどき\nま\n間\nちが\n違\nえるのに、あ\nなたの読みは\nせい\n正\nかく\n確\nです。たいしたものですね。",
+    "options": [
+      "でまで",
+      "てでも",
+      "でさえ",
+      "てこそ"
+    ],
+    "answer": "でさえ",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu でさえ"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "18_q009",
+    "type": 1,
+    "exam": 18,
+    "number": 9,
+    "grammarId": "to_ittara",
+    "prompt": "その家のお\nじょう\n嬢\nさんの美しいこと（　　　）、言葉で\nあら\n表\nわせ\nないぐらいですね。",
+    "options": [
+      "といったら",
+      "といってから",
+      "にみえて",
+      "にみせて"
+    ],
+    "answer": "といったら",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu といったら"
+  }
+]

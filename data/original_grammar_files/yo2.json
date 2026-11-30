@@ -1,0 +1,19 @@
+[
+  {
+    "id": "q014",
+    "type": 3,
+    "grammarId": "yo2",
+    "passageId": "p001",
+    "blankNumber": 3,
+    "options": [
+      "ようになり",
+      "ことにし",
+      "ばかりか",
+      "ものの"
+    ],
+    "answer": "ようになり",
+    "explanation": "Vる + ようになる: dần trở nên làm được (話せるようになり).",
+    "wrongExplanation": "ことにし: quyết định. ばかりか: không những. ものの: tuy ~ nhưng.",
+    "translation": "Bây giờ tôi đã nói được tiếng Nhật và cũng tìm được việc làm thêm."
+  }
+]

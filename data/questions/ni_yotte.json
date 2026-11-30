@@ -1,0 +1,87 @@
+[
+  {
+    "id": "09_q005",
+    "type": 1,
+    "exam": 9,
+    "number": 5,
+    "grammarId": "ni_yotte",
+    "prompt": "ちん\n賃\nぎん\n金\n上げをしようとするときは、\nしょく\n職\nいん\n員\nが男か女か（　　　\n）\nちが\n違\nった\nき\n基\nじゅん\n準\nを取るべきではない。",
+    "options": [
+      "に分けて",
+      "にして",
+      "によって",
+      "にかけて"
+    ],
+    "answer": "によって",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu によって"
+  },
+  {
+    "id": "16_q021",
+    "type": 3,
+    "exam": 16,
+    "number": 21,
+    "grammarId": "ni_yotte",
+    "options": [
+      "によって",
+      "によったら",
+      "によれば",
+      "によると"
+    ],
+    "answer": "によって",
+    "source": "PDF",
+    "passageId": "p016",
+    "classificationNote": "Đáp án chứa mẫu によって"
+  },
+  {
+    "id": "22_q011",
+    "type": 1,
+    "exam": 22,
+    "number": 11,
+    "grammarId": "ni_yotte",
+    "prompt": "新しい\nりゅう\n流\nこう\n行\nご\n語\nは若い人たち（　　　）どんどん作られてい\nる。",
+    "options": [
+      "にとって",
+      "に対して",
+      "によって",
+      "にかけて"
+    ],
+    "answer": "によって",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu によって"
+  },
+  {
+    "id": "23_q011",
+    "type": 1,
+    "exam": 23,
+    "number": 11,
+    "grammarId": "ni_yotte",
+    "prompt": "しな\n品\nもの\n物\nを\nそく\n速\nたつ\n達\nで送る場合、\nめ\n目\nかた\n方\nと距離（　　　）\nそう\n送\nりょう\n料\nが\nそう\n相\nとう\n当\n違ってくるから、注意してください。",
+    "options": [
+      "によっては",
+      "については",
+      "のかわりに",
+      "のつもりで"
+    ],
+    "answer": "によっては",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu によって"
+  },
+  {
+    "id": "24_q011",
+    "type": 1,
+    "exam": 24,
+    "number": 11,
+    "grammarId": "ni_yotte",
+    "prompt": "母が病気なので、場合（　　　）、\nけん\n研\nしゅう\n修\n旅行には参加できない\nかもしれない。",
+    "options": [
+      "にとって",
+      "に対して",
+      "によっては",
+      "については"
+    ],
+    "answer": "によっては",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu によって"
+  }
+]

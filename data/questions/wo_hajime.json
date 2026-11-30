@@ -1,0 +1,19 @@
+[
+  {
+    "id": "11_q021",
+    "type": 3,
+    "exam": 11,
+    "number": 21,
+    "grammarId": "wo_hajime",
+    "options": [
+      "としては",
+      "にとっては",
+      "をはじめ",
+      "をとおして"
+    ],
+    "answer": "をはじめ",
+    "source": "PDF",
+    "passageId": "p011",
+    "classificationNote": "Đáp án chứa mẫu をはじめ"
+  }
+]

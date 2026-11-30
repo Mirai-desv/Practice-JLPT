@@ -1,0 +1,36 @@
+[
+  {
+    "id": "07_q022",
+    "type": 3,
+    "exam": 7,
+    "number": 22,
+    "grammarId": "no_you_na",
+    "options": [
+      "に違いなかった",
+      "にすぎなかった",
+      "かのようだった",
+      "かのうちだった"
+    ],
+    "answer": "かのようだった",
+    "source": "PDF",
+    "passageId": "p007",
+    "classificationNote": "Đáp án chứa mẫu かのよう"
+  },
+  {
+    "id": "16_q006",
+    "type": 1,
+    "exam": 16,
+    "number": 6,
+    "grammarId": "no_you_na",
+    "prompt": "A：その\nし\n仕\nごと\n事\nは（　　　）したらいいですか。\nB：さあ、どうやればいいか私にも分かりませんけれど。",
+    "options": [
+      "どういって",
+      "どれほど",
+      "どれぐらい",
+      "どのように"
+    ],
+    "answer": "どのように",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu のように"
+  }
+]

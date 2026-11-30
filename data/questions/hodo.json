@@ -1,0 +1,138 @@
+[
+  {
+    "id": "02_q024",
+    "type": 3,
+    "exam": 2,
+    "number": 24,
+    "grammarId": "hodo",
+    "options": [
+      "できるぐらい",
+      "できないほど",
+      "にしても",
+      "にしなくても"
+    ],
+    "answer": "できないほど",
+    "source": "PDF",
+    "passageId": "p002",
+    "classificationNote": "Đáp án chứa mẫu ほど"
+  },
+  {
+    "id": "11_q013",
+    "type": 1,
+    "exam": 11,
+    "number": 13,
+    "grammarId": "hodo",
+    "prompt": "しゅう\n収\nにゅう\n入\nが増えれば、\nぜい\n税\nきん\n金\nも増えるわけですから、\nじっ\n実\nしつ\n質\nしょ\n所\nとく\n得\nは（　　　）。",
+    "options": [
+      "あまり多くてはいけません",
+      "少し多くならずにはいられません",
+      "そんなに多くてもしかたがありません",
+      "さほど多くなりません"
+    ],
+    "answer": "さほど多くなりません",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ほど"
+  },
+  {
+    "id": "12_q003",
+    "type": 1,
+    "exam": 12,
+    "number": 3,
+    "grammarId": "hodo",
+    "prompt": "じつ\n実\nはあの人は人に（　　　）\nえら\n偉\nい人間ではない。",
+    "options": [
+      "言いたいだけ",
+      "言いたいほど",
+      "言われているだけ",
+      "言われているほど"
+    ],
+    "answer": "言われているほど",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ほど"
+  },
+  {
+    "id": "13_q009",
+    "type": 1,
+    "exam": 13,
+    "number": 9,
+    "grammarId": "hodo",
+    "prompt": "A：\nかお\n顔\nいろ\n色\nが悪いね。病気じゃない？\nB：いや、病気っていう（　　　）じゃないけど、ちょっと\nい\n胃\nの\nちょう\n調\nし\n子\nが悪いんだ。",
+    "options": [
+      "ぐらい",
+      "ばかり",
+      "ほど",
+      "だけ"
+    ],
+    "answer": "ほど",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ほど"
+  },
+  {
+    "id": "14_q003",
+    "type": 1,
+    "exam": 14,
+    "number": 3,
+    "grammarId": "hodo",
+    "prompt": "そんなに\nあやま\n謝\nる（　　　）から、気にしないでください。",
+    "options": [
+      "わけのことでもない",
+      "ほどのことでもない",
+      "わけのことでもある",
+      "ほどのことでもある"
+    ],
+    "answer": "ほどのことでもない",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ほど"
+  },
+  {
+    "id": "15_q003",
+    "type": 1,
+    "exam": 15,
+    "number": 3,
+    "grammarId": "hodo",
+    "prompt": "物の\nたい\n体\nせき\n積\nが多く、\nじゅう\n重\nりょう\n量\nが（　　　）\nか\n価\nち\n値\nが高いのは\nとう\n当\nぜん\n然\nだ。ダイヤモンドがその\nてん\n典\nけい\n型\nだ。",
+    "options": [
+      "軽いぐらい",
+      "重いぐらい",
+      "軽いほど",
+      "重いほど"
+    ],
+    "answer": "重いほど",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ほど"
+  },
+  {
+    "id": "17_q007",
+    "type": 1,
+    "exam": 17,
+    "number": 7,
+    "grammarId": "hodo",
+    "prompt": "東京の家は高いとは聞いていたが、（　　　）とは思っていな\nかった。",
+    "options": [
+      "これほど",
+      "このようだ",
+      "こういう",
+      "こうして"
+    ],
+    "answer": "これほど",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ほど"
+  },
+  {
+    "id": "18_q006",
+    "type": 1,
+    "exam": 18,
+    "number": 6,
+    "grammarId": "hodo",
+    "prompt": "A：料理がお上手ですね。\nB：いいえ、（　　　）。奥様のほうがわたくしよりずっと\n上手ですよ。",
+    "options": [
+      "それほどでもおりません",
+      "それほどでもありません",
+      "これほどおりません",
+      "これほどありません"
+    ],
+    "answer": "それほどでもありません",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ほど"
+  }
+]

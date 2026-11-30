@@ -1,0 +1,36 @@
+[
+  {
+    "id": "05_q004",
+    "type": 1,
+    "exam": 5,
+    "number": 4,
+    "grammarId": "tame_ni",
+    "prompt": "コンピュータを\nふ\n普\nきゅう\n及\nさせる（　　　）、誰でも買えるよう\nな\nね\n値\nだん\n段\nが\nか\n欠\nかせない。",
+    "options": [
+      "ためには",
+      "ためでは",
+      "ことには",
+      "ことでは"
+    ],
+    "answer": "ためには",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ために"
+  },
+  {
+    "id": "19_q023",
+    "type": 3,
+    "exam": 19,
+    "number": 23,
+    "grammarId": "tame_ni",
+    "options": [
+      "なくては",
+      "あっては",
+      "ないもので",
+      "あるために"
+    ],
+    "answer": "あるために",
+    "source": "PDF",
+    "passageId": "p019",
+    "classificationNote": "Đáp án chứa mẫu ために"
+  }
+]

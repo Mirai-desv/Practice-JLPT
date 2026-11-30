@@ -1,0 +1,19 @@
+{
+  "sourceGrammarDocument": "Tailieuhoctiengnhat.com_tong-hop-ngu-phap-tieng-nhat-n3.pdf",
+  "sourceExamDocument": "Tailieuhoctiengnhat.com_tai-lieu-25-de-luyen-thi-ngu-phap-jlpt-n3.pdf",
+  "grammarPatterns": 114,
+  "questionsTotal": 625,
+  "classifiedByAnswerPattern": 120,
+  "unclassified": 380,
+  "needsReview": 125,
+  "countsByType": {
+    "1": 375,
+    "2": 125,
+    "3": 125
+  },
+  "classifiedCountsByType": {
+    "1": 92,
+    "3": 28
+  },
+  "note": "Chỉ gán grammarId khi đáp án đúng chứa dấu hiệu hình thức khớp trực tiếp với mục lục tài liệu ngữ pháp. Không suy đoán theo đáp án nhiễu. 問題2 được đưa vào needs_review vì bản trích xuất trước đó chưa khôi phục đáp án theo thứ tự."
+}

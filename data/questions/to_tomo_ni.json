@@ -1,0 +1,53 @@
+[
+  {
+    "id": "14_q010",
+    "type": 1,
+    "exam": 14,
+    "number": 10,
+    "grammarId": "to_tomo_ni",
+    "prompt": "父（　　　）先生のお\nたく\n宅\nを\nうかが\n伺\nいました。",
+    "options": [
+      "とともに",
+      "とどうじに",
+      "につれて",
+      "にとって"
+    ],
+    "answer": "とともに",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu とともに"
+  },
+  {
+    "id": "15_q010",
+    "type": 1,
+    "exam": 15,
+    "number": 10,
+    "grammarId": "to_tomo_ni",
+    "prompt": "働く\nしゅ\n主\nふ\n婦\nが多くなる（　　　）、家事を\nて\n手\nつだ\n伝\nう男の人\nも増えてきた。",
+    "options": [
+      "とともに",
+      "と比べ",
+      "だけでは",
+      "かのように"
+    ],
+    "answer": "とともに",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu とともに"
+  },
+  {
+    "id": "16_q010",
+    "type": 1,
+    "exam": 16,
+    "number": 10,
+    "grammarId": "to_tomo_ni",
+    "prompt": "科学は人間に\nしあわ\n幸\nせを\nあた\n与\nえる（　　　）、\nさい\n災\nなん\n難\nに\nあ\n遭\nわせ\nることもある。",
+    "options": [
+      "ものだから",
+      "ことから",
+      "のをもとに",
+      "とともに"
+    ],
+    "answer": "とともに",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu とともに"
+  }
+]

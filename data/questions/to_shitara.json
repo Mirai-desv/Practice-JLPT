@@ -1,0 +1,19 @@
+[
+  {
+    "id": "10_q008",
+    "type": 1,
+    "exam": 10,
+    "number": 8,
+    "grammarId": "to_shitara",
+    "prompt": "日本語を毎日勉強する（　　　）、1年ぐらいで日常会話がで\nきるはずだ。",
+    "options": [
+      "としても",
+      "かぎりで",
+      "とすれば",
+      "とおりで"
+    ],
+    "answer": "とすれば",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu とすれば"
+  }
+]

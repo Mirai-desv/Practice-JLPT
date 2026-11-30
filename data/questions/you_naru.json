@@ -1,0 +1,19 @@
+[
+  {
+    "id": "02_q021",
+    "type": 3,
+    "exam": 2,
+    "number": 21,
+    "grammarId": "you_naru",
+    "options": [
+      "ようになった",
+      "ことにした",
+      "ようにしておく",
+      "ことになっておく"
+    ],
+    "answer": "ようになった",
+    "source": "PDF",
+    "passageId": "p002",
+    "classificationNote": "Đáp án chứa mẫu ようになった"
+  }
+]

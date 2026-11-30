@@ -1,0 +1,70 @@
+[
+  {
+    "id": "11_q023",
+    "type": 3,
+    "exam": 11,
+    "number": 23,
+    "grammarId": "naide",
+    "options": [
+      "減っていってもしかたがありません",
+      "減るかどうか分かりません",
+      "増え続けていくにちがいありません",
+      "増えてくるのではないでしょうか"
+    ],
+    "answer": "増えてくるのではないでしょうか",
+    "source": "PDF",
+    "passageId": "p011",
+    "classificationNote": "Đáp án chứa mẫu ないで"
+  },
+  {
+    "id": "13_q008",
+    "type": 1,
+    "exam": 13,
+    "number": 8,
+    "grammarId": "naide",
+    "prompt": "A：たいていの\nじょ\n女\nせい\n性\nは自分の\nねん\n年\nれい\n齢\nを書き（　　　）と言っ\nている。\nB：というのは、自分の年齢を人に知られたくないということ\nだね。",
+    "options": [
+      "入れてもいい気持ちだ",
+      "入れない予定だ",
+      "入れたくてたまらない",
+      "入れないでほしい"
+    ],
+    "answer": "入れないでほしい",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ないで"
+  },
+  {
+    "id": "18_q008",
+    "type": 1,
+    "exam": 18,
+    "number": 8,
+    "grammarId": "naide",
+    "prompt": "子供に\nた\n足\nし\nざん\n算\nと\nひ\n引\nき\nざん\n算\nを（　　　）、いきなり\nか\n掛\nけ\nざん\n算\n、\nわ\n割\nり\nざん\n算\nをさせても、それは無理よ。",
+    "options": [
+      "させてみてから",
+      "させてもみないで",
+      "させようとするところに",
+      "させようもなく"
+    ],
+    "answer": "させてもみないで",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ないで"
+  },
+  {
+    "id": "20_q023",
+    "type": 3,
+    "exam": 20,
+    "number": 23,
+    "grammarId": "naide",
+    "options": [
+      "とは言わないでしょうか",
+      "とは思わないでください",
+      "と思わずにはいられない",
+      "と言うしかない"
+    ],
+    "answer": "とは思わないでください",
+    "source": "PDF",
+    "passageId": "p020",
+    "classificationNote": "Đáp án chứa mẫu ないで"
+  }
+]

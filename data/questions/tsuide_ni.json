@@ -1,0 +1,19 @@
+[
+  {
+    "id": "17_q021",
+    "type": 3,
+    "exam": 17,
+    "number": 21,
+    "grammarId": "tsuide_ni",
+    "options": [
+      "なんて",
+      "ついでに",
+      "のかわりに",
+      "同時に"
+    ],
+    "answer": "ついでに",
+    "source": "PDF",
+    "passageId": "p017",
+    "classificationNote": "Đáp án chứa mẫu ついでに"
+  }
+]

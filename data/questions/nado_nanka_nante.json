@@ -1,0 +1,155 @@
+[
+  {
+    "id": "01_q001",
+    "type": 1,
+    "exam": 1,
+    "number": 1,
+    "grammarId": "nado_nanka_nante",
+    "prompt": "妹の家は\nどろ\n泥\nぼう\n棒\nに入られ、\nほう\n宝\nせき\n石\nか（　　　）が\nな\n無\nくなっ\nているそうよ。",
+    "options": [
+      "どうか",
+      "いかがか",
+      "だろうか",
+      "なんか"
+    ],
+    "answer": "なんか",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu なんか"
+  },
+  {
+    "id": "01_q003",
+    "type": 1,
+    "exam": 1,
+    "number": 3,
+    "grammarId": "nado_nanka_nante",
+    "prompt": "私は\nせい\n政\nじ\n治\nか\n家\nになる気持ち（　　　）、まったく持ってい\nない。",
+    "options": [
+      "よりも",
+      "からは",
+      "なんと",
+      "なんか"
+    ],
+    "answer": "なんか",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu なんか"
+  },
+  {
+    "id": "02_q002",
+    "type": 1,
+    "exam": 2,
+    "number": 2,
+    "grammarId": "nado_nanka_nante",
+    "prompt": "A：あの山、（　　　）山なの？\nB：さあ、分かりません。",
+    "options": [
+      "なにて",
+      "なにか",
+      "なんて",
+      "なんか"
+    ],
+    "answer": "なんて",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu なんて"
+  },
+  {
+    "id": "03_q003",
+    "type": 1,
+    "exam": 3,
+    "number": 3,
+    "grammarId": "nado_nanka_nante",
+    "prompt": "あの人が\nしん\n親\nせつ\n切\nだ（　　　）、とんでもない話だ。",
+    "options": [
+      "から",
+      "もの",
+      "なんて",
+      "なんで"
+    ],
+    "answer": "なんて",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu なんて"
+  },
+  {
+    "id": "03_q004",
+    "type": 1,
+    "exam": 3,
+    "number": 4,
+    "grammarId": "nado_nanka_nante",
+    "prompt": "今日は\nだい\n代\nひょう\n表\nかい\n会\nぎ\n議\nだぞ。あいつ（　　　）に\nし\n司\nかい\n会\nを\nまか\n任\nせて\nいいのか。",
+    "options": [
+      "なんて",
+      "なんか",
+      "などと",
+      "のほか"
+    ],
+    "answer": "なんか",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu なんか"
+  },
+  {
+    "id": "04_q003",
+    "type": 1,
+    "exam": 4,
+    "number": 3,
+    "grammarId": "nado_nanka_nante",
+    "prompt": "私の作った料理を食べもしないで、まずい（　　　）言わな\nいでよ。",
+    "options": [
+      "さえも",
+      "までも",
+      "なんて",
+      "なにか"
+    ],
+    "answer": "なんて",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu なんて"
+  },
+  {
+    "id": "05_q003",
+    "type": 1,
+    "exam": 5,
+    "number": 3,
+    "grammarId": "nado_nanka_nante",
+    "prompt": "あの人が一番だ（　　　）驚いてしまいました。クラスでは\nせい\n成\nせき\n績\nがびりですよ。",
+    "options": [
+      "かのように",
+      "かどうか",
+      "なんて",
+      "なんか"
+    ],
+    "answer": "なんて",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu なんて"
+  },
+  {
+    "id": "24_q002",
+    "type": 1,
+    "exam": 24,
+    "number": 2,
+    "grammarId": "nado_nanka_nante",
+    "prompt": "あんなやつ（　　　）とは付き合うなよ。つまらない\nもの\n者\nだから。",
+    "options": [
+      "ほど",
+      "まで",
+      "など",
+      "こそ"
+    ],
+    "answer": "など",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu など"
+  },
+  {
+    "id": "25_q002",
+    "type": 1,
+    "exam": 25,
+    "number": 2,
+    "grammarId": "nado_nanka_nante",
+    "prompt": "娘が結婚したくない（　　　）言い出して、私は困っているわ。",
+    "options": [
+      "とこそ",
+      "とさえ",
+      "などと",
+      "なんてと"
+    ],
+    "answer": "などと",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu など"
+  }
+]

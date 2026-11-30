@@ -1,0 +1,53 @@
+[
+  {
+    "id": "13_q001",
+    "type": 1,
+    "exam": 13,
+    "number": 1,
+    "grammarId": "koso",
+    "prompt": "せん\n先\nがっ\n学\nき\n期\nの試験に失敗した。\nいま\n今\nがっ\n学\nき\n期\n（　　　）はいい\nせい\n成\nせき\n績\nを取ってみせよう。",
+    "options": [
+      "また",
+      "だけ",
+      "こそ",
+      "さえも"
+    ],
+    "answer": "こそ",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu こそ"
+  },
+  {
+    "id": "14_q001",
+    "type": 1,
+    "exam": 14,
+    "number": 1,
+    "grammarId": "koso",
+    "prompt": "きょう\n教\nしょく\n職\nいん\n員\nと学生の\nしん\n信\nらい\n頼\n関係が（　　　）、\nけん\n健\nこう\n康\nな\nがく\n学\nしゅう\n習\nかん\n環\nきょう\n境\nが\nな\n成\nり\nた\n立\nつものである。",
+    "options": [
+      "あってこそ",
+      "あるのでは",
+      "あっても",
+      "あったけれど"
+    ],
+    "answer": "あってこそ",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu こそ"
+  },
+  {
+    "id": "15_q025",
+    "type": 3,
+    "exam": 15,
+    "number": 25,
+    "grammarId": "koso",
+    "options": [
+      "それまで",
+      "それこそ",
+      "あれまで",
+      "あれこそ"
+    ],
+    "answer": "それこそ",
+    "source": "PDF",
+    "passageId": "p015",
+    "classificationNote": "Đáp án chứa mẫu こそ"
+  }
+]

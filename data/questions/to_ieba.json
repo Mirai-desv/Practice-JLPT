@@ -1,0 +1,104 @@
+[
+  {
+    "id": "05_q009",
+    "type": 1,
+    "exam": 5,
+    "number": 9,
+    "grammarId": "to_ieba",
+    "prompt": "せき\n石\nゆ\n油\nや\nせき\n石\nたん\n炭\nを\nげん\n原\nりょう\n料\nとする\nせい\n製\nひん\n品\n（　　　）、すぐ思い\n出すのはペットボトルだが、そのほかにも着る物から飲む薬まで\nいろいろある。",
+    "options": [
+      "といえば",
+      "かぎり",
+      "はもちろん",
+      "にとって"
+    ],
+    "answer": "といえば",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu といえば"
+  },
+  {
+    "id": "06_q009",
+    "type": 1,
+    "exam": 6,
+    "number": 9,
+    "grammarId": "to_ieba",
+    "prompt": "A：彼女は今ちょうど\nはな\n花\nざか\n盛\nりです。\nB：花盛り（　　　）、若くて\nもっと\n最\nも美しい年ごろですね。\nA：そのとおりです。",
+    "options": [
+      "というのに",
+      "というより",
+      "というと",
+      "といっても"
+    ],
+    "answer": "というと",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu というと"
+  },
+  {
+    "id": "07_q008",
+    "type": 1,
+    "exam": 7,
+    "number": 8,
+    "grammarId": "to_ieba",
+    "prompt": "東京のような\nだい\n大\nと\n都\nかい\n会\nは、にぎやか（　　　）にぎやかですが、\n住みにくいと思います。",
+    "options": [
+      "と思うと",
+      "と思ったら",
+      "といっては",
+      "といえば"
+    ],
+    "answer": "といえば",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu といえば"
+  },
+  {
+    "id": "10_q022",
+    "type": 3,
+    "exam": 10,
+    "number": 22,
+    "grammarId": "to_ieba",
+    "options": [
+      "それはそれで",
+      "というものは",
+      "もしかすると",
+      "なぜかというと"
+    ],
+    "answer": "なぜかというと",
+    "source": "PDF",
+    "passageId": "p010",
+    "classificationNote": "Đáp án chứa mẫu というと"
+  },
+  {
+    "id": "11_q005",
+    "type": 1,
+    "exam": 11,
+    "number": 5,
+    "grammarId": "to_ieba",
+    "prompt": "どちらか（　　　）、あの人はやさしいほうです。",
+    "options": [
+      "といったのか",
+      "というと",
+      "といえて",
+      "というか"
+    ],
+    "answer": "というと",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu というと"
+  },
+  {
+    "id": "14_q021",
+    "type": 3,
+    "exam": 14,
+    "number": 21,
+    "grammarId": "to_ieba",
+    "options": [
+      "をすれば",
+      "にして",
+      "というと",
+      "なんか"
+    ],
+    "answer": "というと",
+    "source": "PDF",
+    "passageId": "p014",
+    "classificationNote": "Đáp án chứa mẫu というと"
+  }
+]

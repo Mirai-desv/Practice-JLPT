@@ -1,0 +1,19 @@
+[
+  {
+    "id": "05_q008",
+    "type": 1,
+    "exam": 5,
+    "number": 8,
+    "grammarId": "te_hajimete",
+    "prompt": "先生に教えて（　　　）\nすう\n数\nがく\n学\nのおもしろさが分かりまし\nた。",
+    "options": [
+      "いただいてはじめて",
+      "さしあげてはじめて",
+      "いただくのでは",
+      "さしあげるのでは"
+    ],
+    "answer": "いただいてはじめて",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu てはじめて"
+  }
+]

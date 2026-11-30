@@ -1,0 +1,87 @@
+[
+  {
+    "id": "05_q025",
+    "type": 3,
+    "exam": 5,
+    "number": 25,
+    "grammarId": "bakari",
+    "options": [
+      "遊ぶ暇がない",
+      "少しも勉強しない",
+      "遊んでばかりいる",
+      "勉強ばかりしている"
+    ],
+    "answer": "遊んでばかりいる",
+    "source": "PDF",
+    "passageId": "p005",
+    "classificationNote": "Đáp án chứa mẫu ばかり"
+  },
+  {
+    "id": "13_q015",
+    "type": 1,
+    "exam": 13,
+    "number": 15,
+    "grammarId": "bakari",
+    "prompt": "自分のこと（　　　）考えてはいけません。つまり、自分の\nこと（　　　）でなく、\nた\n他\nにん\n人\nのことも考えなければなりませ\nん。",
+    "options": [
+      "について／だけ",
+      "ほど／だけ",
+      "ぐらい／ばかり",
+      "ばかり／だけ"
+    ],
+    "answer": "ばかり／だけ",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ばかり"
+  },
+  {
+    "id": "13_q024",
+    "type": 3,
+    "exam": 13,
+    "number": 24,
+    "grammarId": "bakari",
+    "options": [
+      "ならいいが",
+      "ばかりか",
+      "ならいいから",
+      "ばかりは"
+    ],
+    "answer": "ばかりか",
+    "source": "PDF",
+    "passageId": "p013",
+    "classificationNote": "Đáp án chứa mẫu ばかり"
+  },
+  {
+    "id": "21_q010",
+    "type": 1,
+    "exam": 21,
+    "number": 10,
+    "grammarId": "bakari",
+    "prompt": "A：ゆうべはどうして先生の\nそう\n送\nべつ\n別\nかい\n会\nに来なかったんですか。\nB：えっ、ゆうべだったんですか。今晩だ（　　　）けど。",
+    "options": [
+      "とだけは思っていました",
+      "とばかり思っていました",
+      "としようと思いました",
+      "となろうと思いました"
+    ],
+    "answer": "とばかり思っていました",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ばかり"
+  },
+  {
+    "id": "22_q010",
+    "type": 1,
+    "exam": 22,
+    "number": 10,
+    "grammarId": "bakari",
+    "prompt": "学校で\nせい\n成\nせき\n績\nがよくない生徒は大人になっても\nえら\n偉\nい人間になれな\nいと（　　　）言えない。",
+    "options": [
+      "ばかりは",
+      "ばかりが",
+      "ばかりに",
+      "ばかりを"
+    ],
+    "answer": "ばかりは",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ばかり"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "06_q005",
+    "type": 1,
+    "exam": 6,
+    "number": 5,
+    "grammarId": "gachi",
+    "prompt": "私は子供のころ、よく病気（　　　）、両親に心配をかけた\nものだ。",
+    "options": [
+      "っぽくて",
+      "やすくて",
+      "ぎみで",
+      "がちで"
+    ],
+    "answer": "がちで",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu がち"
+  }
+]

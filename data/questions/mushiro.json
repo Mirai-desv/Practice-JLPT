@@ -1,0 +1,19 @@
+[
+  {
+    "id": "10_q006",
+    "type": 1,
+    "exam": 10,
+    "number": 6,
+    "grammarId": "mushiro",
+    "prompt": "古いスタイルのものを\nも\n模\nほう\n倣\nするぐらいなら（　　　）、新\nしく\nせっ\n設\nけい\n計\nしたほうがいいんだ。",
+    "options": [
+      "これほど",
+      "それほど",
+      "むしろ",
+      "もしも"
+    ],
+    "answer": "むしろ",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu むしろ"
+  }
+]

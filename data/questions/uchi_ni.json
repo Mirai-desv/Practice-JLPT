@@ -1,0 +1,36 @@
+[
+  {
+    "id": "21_q004",
+    "type": 1,
+    "exam": 21,
+    "number": 4,
+    "grammarId": "uchi_ni",
+    "prompt": "A：ああ、この本、まだ読み終わってないのに、\nかえ\n返\nす時間にな\nりそうですよ。\nB：\nき\n決\nまった時間の（　　　）\nかえ\n返\nしたほうがいいですね。",
+    "options": [
+      "うちで",
+      "うちに",
+      "なかで",
+      "なかに"
+    ],
+    "answer": "うちに",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu うちに"
+  },
+  {
+    "id": "22_q004",
+    "type": 1,
+    "exam": 22,
+    "number": 4,
+    "grammarId": "uchi_ni",
+    "prompt": "ねむ\n眠\nくならない（　　　）、宿題をしてしまうようにしています。",
+    "options": [
+      "うちに",
+      "ように",
+      "としても",
+      "というのに"
+    ],
+    "answer": "うちに",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu うちに"
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "07_q001",
+    "type": 1,
+    "exam": 7,
+    "number": 1,
+    "grammarId": "kurai",
+    "prompt": "せめて月1回（　　　）\nやき\n焼\nにく\n肉\nや\n屋\nで\nどう\n同\nりょう\n僚\nと\nかん\n乾\nぱい\n杯\nできる（　　　\n）の\nよ\n余\nゆう\n裕\nがほしい。",
+    "options": [
+      "ほど／ぐらい",
+      "ほど／なんて",
+      "ぐらい／さえ",
+      "ぐらい／まで"
+    ],
+    "answer": "ほど／ぐらい",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ぐらい"
+  },
+  {
+    "id": "08_q001",
+    "type": 1,
+    "exam": 8,
+    "number": 1,
+    "grammarId": "kurai",
+    "prompt": "あんなばかな女の人を好きになるのは、\nやま\n山\nだ\n田\n（　　　）の\nものだ。",
+    "options": [
+      "ほど",
+      "くらい",
+      "ばかり",
+      "なんて"
+    ],
+    "answer": "くらい",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu くらい"
+  },
+  {
+    "id": "09_q001",
+    "type": 1,
+    "exam": 9,
+    "number": 1,
+    "grammarId": "kurai",
+    "prompt": "せん\n千\nメートル泳ぐ（　　　）\nすい\n水\nえい\n泳\nせん\n選\nしゅ\n手\nだった彼には\nよう\n容\nい\n易\nなことだ。",
+    "options": [
+      "ならいいが",
+      "ならいいから",
+      "ぐらいのことは",
+      "ぐらいのものは"
+    ],
+    "answer": "ぐらいのことは",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ぐらい"
+  },
+  {
+    "id": "10_q001",
+    "type": 1,
+    "exam": 10,
+    "number": 1,
+    "grammarId": "kurai",
+    "prompt": "たとえマンションの\nや\n家\nちん\n賃\nは\nはら\n払\nえたとしても、\nしょく\n食\nたく\n卓\nに\nの\n載\nるのは\nなっ\n納\nとう\n豆\nと\nみ\n味\nそ\n噌\nしる\n汁\n（　　　）。",
+    "options": [
+      "と見える",
+      "みたいだ",
+      "の感じだ",
+      "ぐらいだ"
+    ],
+    "answer": "ぐらいだ",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ぐらい"
+  },
+  {
+    "id": "11_q006",
+    "type": 1,
+    "exam": 11,
+    "number": 6,
+    "grammarId": "kurai",
+    "prompt": "公園を散歩するだけで（　　　）、山に登ったら病気になっ\nてしまうだろう。",
+    "options": [
+      "疲れるからといって",
+      "疲れそうになったから",
+      "疲れるぐらいなら",
+      "疲れたりしなければ"
+    ],
+    "answer": "疲れるぐらいなら",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ぐらい"
+  },
+  {
+    "id": "13_q025",
+    "type": 3,
+    "exam": 13,
+    "number": 25,
+    "grammarId": "kurai",
+    "options": [
+      "ぐらい",
+      "ばかり",
+      "なんか",
+      "なんて"
+    ],
+    "answer": "ぐらい",
+    "source": "PDF",
+    "passageId": "p013",
+    "classificationNote": "Đáp án chứa mẫu ぐらい"
+  },
+  {
+    "id": "20_q009",
+    "type": 1,
+    "exam": 20,
+    "number": 9,
+    "grammarId": "kurai",
+    "prompt": "私は日本語が話せるといってもあいさつ（　　　）、たいし\nたものではないよ。",
+    "options": [
+      "おかげで",
+      "なんかで",
+      "ぐらいで",
+      "ほどで"
+    ],
+    "answer": "ぐらいで",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ぐらい"
+  }
+]

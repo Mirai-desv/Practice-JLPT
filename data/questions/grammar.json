@@ -1,0 +1,914 @@
+{
+  "tabakari": {
+    "name": "～たばかり～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Vừa mới ~",
+    "description": "Thời điểm hành động vừa kết thúc, theo cảm nhận người nói.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "you_naru": {
+    "name": "～ようになる～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Trở nên ~, trở thành ~",
+    "description": "Diễn tả sự thay đổi hoặc chuyển biến trạng thái/năng lực.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "koto_naru": {
+    "name": "～ことになる～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Được quyết định là, được sắp xếp là, trở nên ~",
+    "description": "Diễn tả sự việc được quyết định/sắp xếp hoặc hệ quả tất nhiên.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "totemo_nai": {
+    "name": "とても～ない",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Không thể nào mà ~",
+    "description": "Nhấn mạnh không thể thực hiện được.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "rashii": {
+    "name": "～らしい～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Có vẻ là, dường như là, nghe nói là",
+    "description": "Suy luận/truyền đạt dựa trên thông tin nghe hoặc quan sát.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "te_hajimete": {
+    "name": "～てはじめて（～て初めて）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Rồi thì mới…, sau khi… rồi thì mới…",
+    "description": "Sau khi trải nghiệm/làm việc gì đó thì mới nhận ra hoặc chuyển trạng thái.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "naide": {
+    "name": "～ないで～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Xin đừng ~",
+    "description": "Dạng yêu cầu/mệnh lệnh phủ định theo tài liệu.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_yotte": {
+    "name": "～によって～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Do, vì, bởi, tùy vào",
+    "description": "Nguyên nhân, tác nhân, phương pháp hoặc sự tùy thuộc.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "no_you_na": {
+    "name": "～のような～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Giống như ~, như là ~",
+    "description": "So sánh/ ví von.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ba_hodo": {
+    "name": "～ば～ほど～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Càng… thì càng…",
+    "description": "Mức độ thay đổi tăng theo điều kiện.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "bakari": {
+    "name": "～ばかり",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Chỉ toàn là ~",
+    "description": "Lặp đi lặp lại/trạng thái thiên về một việc; theo tài liệu có sắc thái phê phán.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "de_yuumei": {
+    "name": "～は～で有名",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Nổi tiếng với ~, vì ~",
+    "description": "Nêu đặc điểm làm nên sự nổi tiếng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "wo_hajime": {
+    "name": "～Nをはじめ",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Trước tiên là ~, trước hết là ~",
+    "description": "Đưa ví dụ điển hình để giới thiệu một nhóm.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "teki": {
+    "name": "～的",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Mang tính ~",
+    "description": "Tạo tính từ mang nghĩa có tính chất/đặc trưng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "kurai": {
+    "name": "～は～くらいです",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Khoảng cỡ ~, đến mức ~",
+    "description": "Chỉ mức độ hoặc lượng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "sae_ba": {
+    "name": "～さえ～ば～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Chỉ cần, ngay cả, thậm chí",
+    "description": "Nhấn mạnh điều kiện tối thiểu hoặc yếu tố cực đoan.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "hodo": {
+    "name": "～ほど～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Đến mức, nhất là, như là…",
+    "description": "Chỉ mức độ; mức A tăng thì B tăng theo.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "mama": {
+    "name": "～まま～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Cứ để nguyên, vẫn giữ nguyên tình trạng",
+    "description": "Trạng thái được giữ nguyên, không thay đổi.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "wazawaza": {
+    "name": "～わざわざ～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Cất công, mất công",
+    "description": "Chỉ việc bỏ công làm điều gì đó, thường hàm ý cảm ơn/đánh giá.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "to_shitara": {
+    "name": "～としたら～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Giả sử, nếu cho rằng",
+    "description": "Giả định tình huống.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ta_mono_da": {
+    "name": "～たものだ～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Thường hay (hồi tưởng)",
+    "description": "Hồi tưởng thói quen/sự việc thường xảy ra trong quá khứ.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "masaka": {
+    "name": "～まさか～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Chẳng lẽ, không thể nào",
+    "description": "Tâm trạng nghi ngờ/bác bỏ khả năng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "mai": {
+    "name": "～まい～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Quyết không, không có ý định",
+    "description": "Ý chí phủ định hoặc suy đoán phủ định.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "tsui": {
+    "name": "～つい～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Lỡ ~",
+    "description": "Vô tình làm điều không định làm, thường do không kiềm chế.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ittai": {
+    "name": "～いったい～（～一体）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Rốt cuộc, hẳn là…",
+    "description": "Nhấn mạnh câu hỏi/chất vấn.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "furi": {
+    "name": "～ふり～（～振り）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Giả vờ, giả bộ",
+    "description": "Giả vờ có trạng thái/hành động nào đó.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "douyara": {
+    "name": "～どうやら～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Hình như, có vẻ, cuối cùng",
+    "description": "Suy đoán từ tình huống quan sát được; đôi khi chỉ kết quả cuối cùng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "okage": {
+    "name": "～おかげで～（お蔭で）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Nhờ ~",
+    "description": "Nguyên nhân dẫn đến kết quả, thường là tốt.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "sarani": {
+    "name": "～さらに～（～更に）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Thêm nữa, hơn nữa",
+    "description": "Bổ sung hoặc tăng mức độ.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "sudeni": {
+    "name": "～すでに～（～既に）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Đã, hoàn toàn",
+    "description": "Diễn tả hành động đã xảy ra trước thời điểm nói.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "hajimeru": {
+    "name": "～はじめる～（～始める）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Bắt đầu ~",
+    "description": "Bắt đầu một hành động.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "mushiro": {
+    "name": "～むしろ～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Trái lại, ngược lại",
+    "description": "So sánh và nhấn mạnh vế có mức độ/đặc điểm nổi bật hơn.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "sae": {
+    "name": "～さえ～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Đến cả, thậm chí",
+    "description": "Đưa ra trường hợp cực đoan để nhấn mạnh.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_nareru": {
+    "name": "～になれる",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Trở thành, trở nên",
+    "description": "Diễn tả khả năng/trở thành một trạng thái hoặc vai trò.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_chigainai": {
+    "name": "～にちがいない～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Chắc chắn là ~",
+    "description": "Suy đoán/khẳng định chắc chắn.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "nakanaka": {
+    "name": "～なかなか～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Mãi mà chưa, mãi mà không ~",
+    "description": "Diễn tả việc kéo dài hơn mong đợi; dạng khẳng định có thể mang nghĩa rất.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "tame_ni": {
+    "name": "～ために～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Vì ~, để ~",
+    "description": "Chỉ nguyên nhân hoặc mục đích.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "zu": {
+    "name": "～ず～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Không ~",
+    "description": "Dạng phủ định mang sắc thái văn viết; có thể nối quan hệ nhân quả.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "souda_to_iu_koto": {
+    "name": "～そうだ／～ということだ",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Dựa theo, nghe nói là",
+    "description": "Truyền đạt thông tin/suy đoán dựa trên nguồn.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "you_ni_suru": {
+    "name": "～ようにする",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Cố gắng/đảm bảo làm ~",
+    "description": "Diễn tả sự cố gắng tạo thói quen hoặc đảm bảo hành động.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_oite": {
+    "name": "～において～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Ở, trong, tại",
+    "description": "Chỉ địa điểm/lĩnh vực/thời điểm trang trọng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "temo": {
+    "name": "～ても～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Cho dù ~ cũng",
+    "description": "Nhượng bộ: dù điều kiện xảy ra thì kết quả vẫn vậy.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "toshite": {
+    "name": "～として～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Xem như là, với tư cách là",
+    "description": "Chỉ vai trò/lập trường/tư cách.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "you_ni": {
+    "name": "～ように～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Để ~",
+    "description": "Chỉ mục đích hoặc trạng thái mong muốn.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "koso": {
+    "name": "～こそ",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Chính vì/chính là",
+    "description": "Nhấn mạnh thành phần đứng trước.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "nai_uchi_ni": {
+    "name": "～ないうちに～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Trước khi ~",
+    "description": "Hành động xảy ra trước khi trạng thái/hành động khác bắt đầu.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "doushitemo": {
+    "name": "～どうしても～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Dù thế nào cũng, nhất định ~",
+    "description": "Nhấn mạnh ý chí hoặc sự không thể tránh.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "gachi": {
+    "name": "～がち～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Có khuynh hướng, thường là ~",
+    "description": "Khuynh hướng thường xảy ra, thường mang sắc thái không tích cực.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "seizei": {
+    "name": "～せいぜい～（～精々）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Tối đa, nhiều nhất có thể ~",
+    "description": "Giới hạn mức tối đa.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_kagiru": {
+    "name": "～にかぎる～（～に限る）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Chỉ có, giới hạn ở, tốt nhất",
+    "description": "Giới hạn hoặc nêu lựa chọn tốt nhất.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_suginai": {
+    "name": "～にすぎない～（～過ぎない）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Chỉ là, không hơn",
+    "description": "Giới hạn đánh giá ở mức không hơn.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "oite": {
+    "name": "～おいて～（～於いて）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Ở, tại, trong (thời điểm/thời gian)",
+    "description": "Chỉ thời điểm/địa điểm; mục lục tách riêng mục này.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ge": {
+    "name": "～げ～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Vẻ ~",
+    "description": "Biểu thị vẻ ngoài/cảm giác có vẻ như.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "tsumori_de": {
+    "name": "～つもりで～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Với ý định, coi như là",
+    "description": "Thể hiện ý định hoặc giả định tâm thế.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "uchi_ni": {
+    "name": "～うちに～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Trong lúc ~",
+    "description": "Trong khoảng thời gian một trạng thái còn tiếp diễn.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "eru": {
+    "name": "～える～（得る）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Có thể ~, trong phạm vi có thể",
+    "description": "Diễn tả khả năng có thể xảy ra.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ta_totan": {
+    "name": "～たとたん（に）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Ngay sau đó",
+    "description": "Ngay khi hành động trước vừa xảy ra thì hành động sau xảy ra.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "bakari_ni": {
+    "name": "～ばかりに",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Chỉ vì ~",
+    "description": "Một nguyên nhân nhỏ dẫn đến kết quả thường không mong muốn.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "tabi_ni": {
+    "name": "～たび（に）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Mỗi lần ~",
+    "description": "Mỗi khi một hành động/sự việc xảy ra.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "dake_ni": {
+    "name": "～だけに～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Vì ~",
+    "description": "Kết quả tương xứng với nguyên nhân/đặc điểm.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "dake_atte": {
+    "name": "～だけあって",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Quả đúng là, tương xứng với",
+    "description": "Kết quả phù hợp với đánh giá/kỳ vọng về đối tượng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "darake": {
+    "name": "～だらけ～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Toàn là, đầy ~",
+    "description": "Đầy những thứ thường mang sắc thái tiêu cực.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "kke": {
+    "name": "～っけ",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Nhớ không lầm là… đúng không?",
+    "description": "Hỏi lại để xác nhận điều mình nhớ.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "kkonai": {
+    "name": "～っこない",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Tuyệt đối không ~",
+    "description": "Phủ định mạnh, không có khả năng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ppoi": {
+    "name": "～っぱい",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Có vẻ, mang đầy ~",
+    "description": "Hậu tố biểu thị tính chất/ấn tượng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "tsuide_ni": {
+    "name": "～ついでに",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Nhân tiện ~",
+    "description": "Làm thêm việc khác nhân dịp thực hiện việc chính.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "tsutsu": {
+    "name": "～つつ",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Trong khi ~",
+    "description": "Hai hành động diễn ra đồng thời; văn viết.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "tsutsu_aru": {
+    "name": "～つつある",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Dần dần đang ~",
+    "description": "Diễn tả tiến trình thay đổi đang diễn ra.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "tsutsu_mo": {
+    "name": "～つつも",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Dù là ~",
+    "description": "Nhượng bộ: dù biết/làm A nhưng vẫn B.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "te_irai": {
+    "name": "～て以来～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Kể từ, suốt từ ~",
+    "description": "Từ một mốc trong quá khứ đến hiện tại.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "te_kara_denai": {
+    "name": "～てからでないと／からでなければ",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Nếu không… thì không",
+    "description": "Điều kiện tiên quyết: nếu chưa làm A thì không thể B.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "te_shikata": {
+    "name": "～てしかたがない",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Không thể chịu được",
+    "description": "Cảm xúc/trạng thái quá mạnh, không thể kiềm chế.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "te_shiyou": {
+    "name": "～てしようがない～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Không thể chịu được",
+    "description": "Cảm xúc/trạng thái quá mạnh.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "te_tまらない": {
+    "name": "～てたまらない～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Rất…, không chịu nổi",
+    "description": "Cảm xúc/trạng thái mãnh liệt.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "de_sae": {
+    "name": "～でさえ～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Đến cả",
+    "description": "Nhấn mạnh trường hợp cực đoan.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "te_nარanai": {
+    "name": "～てならない～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Hết sức, vô cùng",
+    "description": "Cảm xúc/tình trạng tự nhiên dâng lên, không thể kìm.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "to_iu_koto_da": {
+    "name": "～ということだ～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Nghe nói là…",
+    "description": "Truyền đạt thông tin nghe được.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "to_iu_mono_da": {
+    "name": "～というものだ～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Đúng là/đó chính là…",
+    "description": "Đưa ra nhận định/đánh giá về bản chất sự việc (mục lục ghi nghĩa như nguồn).",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "to_iu_mono_demo_nai": {
+    "name": "～というものでもない～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Không thể nói rằng…",
+    "description": "Phủ định khái quát, không thể kết luận đơn giản rằng…",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "to_iu_yori": {
+    "name": "～というより～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Hơn là nói…",
+    "description": "Điều chỉnh cách diễn đạt: nói B đúng hơn A.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "to_ieba": {
+    "name": "～といえば／～というと～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Nói về ~",
+    "description": "Gợi chủ đề/liên tưởng khi nhắc đến.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "to_ittara": {
+    "name": "～といったら～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Nói đến ~",
+    "description": "Nhấn mạnh chủ đề/mức độ khi nói đến.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "to_ittemo": {
+    "name": "～といっても～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Dù nói là… nhưng",
+    "description": "Giới hạn/đính chính ấn tượng do cách gọi trước đó.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "to_tomo_ni": {
+    "name": "～とともに～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Cùng với…, đi kèm với…, càng… càng",
+    "description": "Đồng thời hoặc thay đổi song hành.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "nai_koto_niwa": {
+    "name": "～ないことには～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Nếu không…",
+    "description": "Nếu không có điều kiện A thì B không thể xảy ra.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "nagara_mo": {
+    "name": "～ながら（も）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Ấy thế mà, tuy nhiên",
+    "description": "Nhượng bộ: dù A nhưng B.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "nado_nanka_nante": {
+    "name": "～など／なんか／なんて～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Cỡ như, đến như, chẳng hạn như…",
+    "description": "Nêu ví dụ, xem nhẹ hoặc nhấn mạnh sắc thái tùy ngữ cảnh.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_atte": {
+    "name": "～にあって～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Trong hoàn cảnh/tình thế ~",
+    "description": "Chỉ hoàn cảnh đặc biệt mà sự việc diễn ra.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_oujite": {
+    "name": "～に応じて～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Tùy theo, dựa theo",
+    "description": "Thay đổi/ứng xử phù hợp với điều kiện.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_okeru": {
+    "name": "～における～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Tại, trong, ở",
+    "description": "Dạng bổ nghĩa danh từ của において.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_kakawarazu": {
+    "name": "～にかかわらず～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Bất chấp, không liên quan",
+    "description": "Không bị ảnh hưởng bởi điều kiện/khác biệt.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_kawatte": {
+    "name": "～にかわって～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Thay cho ~",
+    "description": "Thay thế người/vật hoặc đại diện.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_kansuru": {
+    "name": "～にかんする／～にかんして",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Liên quan đến",
+    "description": "Nêu chủ đề liên quan đến đối tượng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_shitagatte": {
+    "name": "～にしたがって～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Cùng với…, dựa theo…",
+    "description": "Theo sự thay đổi/tuân theo quy tắc/chỉ dẫn.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_shiro": {
+    "name": "～にしろ～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Dẫu là…",
+    "description": "Nhượng bộ/đưa ra trường hợp bất kể.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_taishite": {
+    "name": "～にたいして～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Đối với…",
+    "description": "Chỉ đối tượng hướng tới hoặc sự đối lập.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_tsuite": {
+    "name": "～について～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Về việc…",
+    "description": "Nêu chủ đề/nội dung.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_tsurete": {
+    "name": "～につれて～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Cùng với ~",
+    "description": "Hai sự thay đổi diễn ra song hành.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_totte": {
+    "name": "～にとって～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Đối với ~",
+    "description": "Đánh giá từ lập trường/góc nhìn của đối tượng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_tomonatte": {
+    "name": "～にともなって～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Cùng với…, càng… càng…",
+    "description": "Sự thay đổi kéo theo sự thay đổi khác.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_hanshite": {
+    "name": "～にはんして～（～に反して）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Trái với…",
+    "description": "Diễn tả kết quả trái với dự đoán/kỳ vọng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "ni_wataru": {
+    "name": "～にわたる／～にわたって",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Suốt, trải suốt, trải khắp",
+    "description": "Phạm vi/thời gian kéo dài trên diện rộng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "wa_tomo_kaku": {
+    "name": "～はともかく～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Để sau, khoan bàn",
+    "description": "Tạm gác một vấn đề để tập trung vấn đề khác.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "wa_motoyori": {
+    "name": "～はもとより～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Không chỉ…, nói chi…",
+    "description": "Điều hiển nhiên còn đúng với phạm vi rộng hơn.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "wa_nuki": {
+    "name": "～はぬきにして～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Bỏ qua, không tính đến ~",
+    "description": "Loại một yếu tố khỏi cuộc bàn luận/hành động.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "hanmen": {
+    "name": "～はんめん～（～反面）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Mặt khác, ngược lại",
+    "description": "Hai mặt/đặc điểm đối lập cùng tồn tại.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "beki": {
+    "name": "～べき／～べきではない",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Nên, không nên",
+    "description": "Nghĩa vụ/đánh giá điều nên hoặc không nên làm.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "muki": {
+    "name": "～むきだ～（～向きだ）",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Phù hợp, dành cho",
+    "description": "Chỉ đối tượng phù hợp với mục đích/đặc điểm.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "mo_nara_mo": {
+    "name": "～も～なら～も～／～も～ば～も",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Cũng… cũng…",
+    "description": "Liệt kê hai đặc điểm/sự việc cùng đúng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "yara_yara": {
+    "name": "～やら～やら～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Nào là… nào là…",
+    "description": "Liệt kê nhiều việc/vật, thường tạo cảm giác nhiều/không rõ ràng.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "yori_hoka_nai": {
+    "name": "～よりほかない～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Chẳng còn cách nào khác là…",
+    "description": "Chỉ còn một lựa chọn.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "wake_nai": {
+    "name": "～わけない～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Lẽ nào lại, làm sao… được",
+    "description": "Phủ định mạnh: không thể có chuyện đó.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "wake_da": {
+    "name": "～わけだ～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Có nghĩa là…, là vì…",
+    "description": "Giải thích/kết luận hợp lý từ thông tin đã nêu.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "wake_dewa_nai": {
+    "name": "～わけではない～",
+    "category": "Theo tài liệu tổng hợp N3",
+    "meaning": "Không nhất thiết là…, không phải là…",
+    "description": "Phủ định một phần/đính chính kết luận.",
+    "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
+    "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  }
+}

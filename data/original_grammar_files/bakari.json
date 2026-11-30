@@ -1,0 +1,18 @@
+[
+  {
+    "id": "q002",
+    "type": 1,
+    "grammarId": "bakari",
+    "prompt": "彼は英語（　）、中国語も話せる。",
+    "options": [
+      "ばかりか",
+      "ばかりに",
+      "ことか",
+      "ものか"
+    ],
+    "answer": "ばかりか",
+    "explanation": "〜ばかりか〜も: không những ~ mà còn ~.",
+    "wrongExplanation": "ばかりに: chỉ vì ~. ことか: biết bao. ものか: phủ định mạnh.",
+    "translation": "Anh ấy không những nói được tiếng Anh mà còn nói được cả tiếng Trung."
+  }
+]

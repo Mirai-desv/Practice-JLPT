@@ -1,0 +1,19 @@
+[
+  {
+    "id": "01_q005",
+    "type": 1,
+    "exam": 1,
+    "number": 5,
+    "grammarId": "okage",
+    "prompt": "経済\nせい\n成\nちょう\n長\n（　　　）、国民の生活も\nゆた\n豊\nかになった。",
+    "options": [
+      "のために",
+      "のおかげで",
+      "ならば",
+      "だったら"
+    ],
+    "answer": "のおかげで",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu おかげで"
+  }
+]

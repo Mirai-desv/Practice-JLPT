@@ -1,0 +1,36 @@
+[
+  {
+    "id": "10_q013",
+    "type": 1,
+    "exam": 10,
+    "number": 13,
+    "grammarId": "ni_nareru",
+    "prompt": "A：先生、いつも学校へ自転車に（　　　）んですか。\nB：ええ。でも、雨の日にはときどきバスで来るんですが。",
+    "options": [
+      "乗ってまいる",
+      "乗っておいでになる",
+      "お乗りになる",
+      "お乗りにくださる"
+    ],
+    "answer": "乗っておいでになる",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu になる"
+  },
+  {
+    "id": "23_q013",
+    "type": 1,
+    "exam": 23,
+    "number": 13,
+    "grammarId": "ni_nareru",
+    "prompt": "いま\n今\n、\nた\n田\nなか\n中\nさんから、\nでん\n電\nわ\n話\nがございました。30\nぷん\n分\nほどで\n（　　　）そうです。",
+    "options": [
+      "お見になる",
+      "お見もらう",
+      "お見えになる",
+      "お見えもらう"
+    ],
+    "answer": "お見えになる",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu になる"
+  }
+]

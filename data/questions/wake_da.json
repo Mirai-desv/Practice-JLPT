@@ -1,0 +1,36 @@
+[
+  {
+    "id": "08_q025",
+    "type": 3,
+    "exam": 8,
+    "number": 25,
+    "grammarId": "wake_da",
+    "options": [
+      "いないだろう",
+      "いるだろうか",
+      "いるとおりだ",
+      "いるわけだ"
+    ],
+    "answer": "いるわけだ",
+    "source": "PDF",
+    "passageId": "p008",
+    "classificationNote": "Đáp án chứa mẫu わけだ"
+  },
+  {
+    "id": "10_q011",
+    "type": 1,
+    "exam": 10,
+    "number": 11,
+    "grammarId": "wake_da",
+    "prompt": "ベテランの彼が作った料理だから、（　　　）。",
+    "options": [
+      "おいしいわけだ",
+      "まずくないはずはない",
+      "おいしいほうだ",
+      "まずくないほうはない"
+    ],
+    "answer": "おいしいわけだ",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu わけだ"
+  }
+]

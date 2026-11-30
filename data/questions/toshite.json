@@ -1,0 +1,137 @@
+[
+  {
+    "id": "05_q022",
+    "type": 3,
+    "exam": 5,
+    "number": 22,
+    "grammarId": "toshite",
+    "options": [
+      "通ったって",
+      "通ったら",
+      "通ったとしても"
+    ],
+    "answer": "通ったとしても",
+    "source": "PDF",
+    "passageId": "p005",
+    "classificationNote": "Đáp án chứa mẫu として"
+  },
+  {
+    "id": "06_q010",
+    "type": 1,
+    "exam": 6,
+    "number": 10,
+    "grammarId": "toshite",
+    "prompt": "自分と\nかん\n関\nけい\n係\nがないと考えずに、自分の問題（　　　）この\n問題を考えてください。",
+    "options": [
+      "として",
+      "にとって",
+      "としたら",
+      "にしたら"
+    ],
+    "answer": "として",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu として"
+  },
+  {
+    "id": "06_q023",
+    "type": 3,
+    "exam": 6,
+    "number": 23,
+    "grammarId": "toshite",
+    "options": [
+      "としても",
+      "とすれば",
+      "といえば",
+      "といって"
+    ],
+    "answer": "としても",
+    "source": "PDF",
+    "passageId": "p006",
+    "classificationNote": "Đáp án chứa mẫu として"
+  },
+  {
+    "id": "07_q009",
+    "type": 1,
+    "exam": 7,
+    "number": 9,
+    "grammarId": "toshite",
+    "prompt": "自分（　　　）\nま\n間\nちが\n違\nったことは言っていないと考えています。",
+    "options": [
+      "というのは",
+      "としては",
+      "ならいいが",
+      "だけでなく"
+    ],
+    "answer": "としては",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu として"
+  },
+  {
+    "id": "09_q010",
+    "type": 1,
+    "exam": 9,
+    "number": 10,
+    "grammarId": "toshite",
+    "prompt": "たとえば、君が\nとう\n当\nじ\n事\nしゃ\n者\n（　　　）、相手の気持ちを考え\nてください。",
+    "options": [
+      "にできて",
+      "として",
+      "にとって",
+      "といって"
+    ],
+    "answer": "として",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu として"
+  },
+  {
+    "id": "12_q012",
+    "type": 1,
+    "exam": 12,
+    "number": 12,
+    "grammarId": "toshite",
+    "prompt": "ね\n値\nだん\n段\n（　　　）、味の良さはこのレストランが一番だ。",
+    "options": [
+      "のかわりに",
+      "は別として",
+      "とともに",
+      "ばかりか"
+    ],
+    "answer": "は別として",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu として"
+  },
+  {
+    "id": "19_q013",
+    "type": 1,
+    "exam": 19,
+    "number": 13,
+    "grammarId": "toshite",
+    "prompt": "せん\n戦\nご\n後\nの日本は自動車\nさん\n産\nぎょう\n業\nや電子産業を中心（　　　）工業\n化を\nすす\n進\nめていた。",
+    "options": [
+      "といって",
+      "と考えて",
+      "として",
+      "となって"
+    ],
+    "answer": "として",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu として"
+  },
+  {
+    "id": "21_q024",
+    "type": 3,
+    "exam": 21,
+    "number": 24,
+    "grammarId": "toshite",
+    "options": [
+      "かといって",
+      "として",
+      "に対して",
+      "のせいで"
+    ],
+    "answer": "として",
+    "source": "PDF",
+    "passageId": "p021",
+    "classificationNote": "Đáp án chứa mẫu として"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "q006",
+    "type": 1,
+    "grammarId": "chigai",
+    "prompt": "電気がついているから、彼はまだ会社に（　）。",
+    "options": [
+      "いるに違いない",
+      "いるわけにはいかない",
+      "いるばかりだ",
+      "いるものか"
+    ],
+    "answer": "いるに違いない",
+    "explanation": "Có căn cứ (đèn còn sáng) nên suy đoán chắc chắn: に違いない.",
+    "wrongExplanation": "わけにはいかない: không thể. ばかりだ: chỉ toàn / ngày càng. ものか: đời nào.",
+    "translation": "Đèn còn sáng nên chắc chắn anh ấy vẫn còn ở công ty."
+  }
+]

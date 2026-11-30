@@ -1,0 +1,19 @@
+[
+  {
+    "id": "17_q012",
+    "type": 1,
+    "exam": 17,
+    "number": 12,
+    "grammarId": "ni_totte",
+    "prompt": "私（　　　）一番楽しいのは友達と一緒におしゃべりをして\nいるときだ。",
+    "options": [
+      "にとって",
+      "に対して",
+      "について",
+      "にかわって"
+    ],
+    "answer": "にとって",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu にとって"
+  }
+]

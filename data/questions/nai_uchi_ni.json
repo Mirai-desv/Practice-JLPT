@@ -1,0 +1,19 @@
+[
+  {
+    "id": "23_q004",
+    "type": 1,
+    "exam": 23,
+    "number": 4,
+    "grammarId": "nai_uchi_ni",
+    "prompt": "ビール20本が30分と（　　　）\nから\n空\nになった。",
+    "options": [
+      "たっているうちに",
+      "たたないうちに",
+      "たっているなかに",
+      "たたないなかに"
+    ],
+    "answer": "たたないうちに",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ないうちに"
+  }
+]

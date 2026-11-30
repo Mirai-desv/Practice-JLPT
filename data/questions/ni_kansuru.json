@@ -1,0 +1,19 @@
+[
+  {
+    "id": "10_q009",
+    "type": 1,
+    "exam": 10,
+    "number": 9,
+    "grammarId": "ni_kansuru",
+    "prompt": "この問題（　　　）、もう少しみんなでよく考えてみてくだ\nさい。",
+    "options": [
+      "に際しては",
+      "に関しては",
+      "のあまり",
+      "のかわりに"
+    ],
+    "answer": "に関しては",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu に関して"
+  }
+]

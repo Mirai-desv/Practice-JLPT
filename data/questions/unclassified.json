@@ -1,0 +1,6348 @@
+[
+  {
+    "id": "01_q002",
+    "type": 1,
+    "exam": 1,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "病気などを\nこう\n口\nじつ\n実\nにして仕事を休む社員はどこに（　　　）\nいるだろう。",
+    "options": [
+      "たって",
+      "だって",
+      "とおり",
+      "どおり"
+    ],
+    "answer": "だって",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q004",
+    "type": 1,
+    "exam": 1,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "いわ\n岩\nやま\n山\nの\nちゅう\n中\nかん\n間\nち\n地\nてん\n点\n（　　　）上の\nぶ\n部\nぶん\n分\nは雪に\nおお\n覆\nわれ\nています。",
+    "options": [
+      "こそ",
+      "だけ",
+      "より",
+      "しか"
+    ],
+    "answer": "より",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q006",
+    "type": 1,
+    "exam": 1,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "よく甘いものばかり食べているから、\nさい\n最\nきん\n近\n、\nふと\n太\nったよう\nな（　　　）。",
+    "options": [
+      "点がある",
+      "点にある",
+      "感じがする",
+      "感じをする"
+    ],
+    "answer": "感じがする",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q007",
+    "type": 1,
+    "exam": 1,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "はっ\n発\nしゃ\n車\nまでまだ時間があるから、\nあわ\n慌\nてる（　　　）。",
+    "options": [
+      "じゃないか",
+      "ことはないよ",
+      "わけね",
+      "ことか"
+    ],
+    "answer": "ことはないよ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q008",
+    "type": 1,
+    "exam": 1,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "テレビばかり見て（　　　）目が悪くなってしまうよ。",
+    "options": [
+      "いるのに",
+      "いるけれど",
+      "いても",
+      "いては"
+    ],
+    "answer": "いては",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q009",
+    "type": 1,
+    "exam": 1,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "彼女の部屋の電気が消えている（　　　）、たぶんもう寝た\nのでしょう。",
+    "options": [
+      "からすれば",
+      "からみれば",
+      "ということは",
+      "というものは"
+    ],
+    "answer": "ということは",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q010",
+    "type": 1,
+    "exam": 1,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "試験の\nけっ\n結\nか\n果\nは今の（　　　）まだ分からない。",
+    "options": [
+      "ところ",
+      "こと",
+      "もの",
+      "ほど"
+    ],
+    "answer": "ところ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q011",
+    "type": 1,
+    "exam": 1,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "彼の話を聞いて、彼はこの計画に\nそう\n相\nとう\n当\nじ\n自\nしん\n信\nを持ってい\nる（　　　）みえる。",
+    "options": [
+      "を",
+      "で",
+      "と",
+      "に"
+    ],
+    "answer": "と",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q013",
+    "type": 1,
+    "exam": 1,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "し\n市\nみん\n民\nかん\n館\nの\nし\n施\nせつ\n設\nはいつでも、まただれだって自由に楽し\nめるよう（　　　）んだって。",
+    "options": [
+      "になることにする",
+      "になっている",
+      "となることにする",
+      "となっている"
+    ],
+    "answer": "になっている",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q014",
+    "type": 1,
+    "exam": 1,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "A：山田社長は明日何時東京をご\nしゅっ\n出\nぱつ\n発\n（　　　）。\nB：うちの社長は明日9時の飛行機でございます。",
+    "options": [
+      "しますか",
+      "いらっしゃいますか",
+      "ございますか",
+      "ですか"
+    ],
+    "answer": "ですか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q015",
+    "type": 1,
+    "exam": 1,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "これ、ジュース（　　　）。ジュースなら、飲みたいな。",
+    "options": [
+      "だい",
+      "かい",
+      "の",
+      "わ"
+    ],
+    "answer": "かい",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q021",
+    "type": 3,
+    "exam": 1,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "aと言う／bと言ったら",
+      "aと思える／bと思ったら",
+      "a と言ったら／bと言う",
+      "aと思ったら／bと思える"
+    ],
+    "answer": "aと思える／bと思ったら",
+    "source": "PDF",
+    "passageId": "p001",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q022",
+    "type": 3,
+    "exam": 1,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "それなら",
+      "それで",
+      "これなら",
+      "これで"
+    ],
+    "answer": "それで",
+    "source": "PDF",
+    "passageId": "p001",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q023",
+    "type": 3,
+    "exam": 1,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "やまない",
+      "すまない",
+      "とまらない",
+      "とまない"
+    ],
+    "answer": "やまない",
+    "source": "PDF",
+    "passageId": "p001",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q024",
+    "type": 3,
+    "exam": 1,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "から",
+      "まで",
+      "より",
+      "とも"
+    ],
+    "answer": "とも",
+    "source": "PDF",
+    "passageId": "p001",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "01_q025",
+    "type": 3,
+    "exam": 1,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "となっている",
+      "になっている",
+      "と考えられる",
+      "に考えられる"
+    ],
+    "answer": "と考えられる",
+    "source": "PDF",
+    "passageId": "p001",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q001",
+    "type": 1,
+    "exam": 2,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "A\nこく\n国\n（　　　）こういう\nこう\n抗\nぎ\n議\nぶん\n文\nをB\nこく\n国\nに出しました。",
+    "options": [
+      "から",
+      "とも",
+      "とは",
+      "くらい"
+    ],
+    "answer": "から",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q003",
+    "type": 1,
+    "exam": 2,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "今、両親は\nせ\n世\nかい\n界\nいっ\n一\nしゅう\n周\nという大きな旅行（　　　）\nけい\n計\nかく\n画\nちゅう\n中\nで\nす。",
+    "options": [
+      "と",
+      "に",
+      "ほど",
+      "を"
+    ],
+    "answer": "を",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q004",
+    "type": 1,
+    "exam": 2,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "こんな\nき\n規\nそく\n則\nの多い会社で働く（　　　）、いっそやめようと考\nえています。",
+    "options": [
+      "というのに",
+      "というので",
+      "より",
+      "のさえ"
+    ],
+    "answer": "より",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q005",
+    "type": 1,
+    "exam": 2,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "あの\nにん\n人\nき\n気\nせん\n選\nしゅ\n手\nは\nこん\n今\nシーズン\nかぎ\n限\nり（　　　）\nいん\n引\nたい\n退\nするらしい\nよ。\nざん\n残\nねん\n念\nに思えるなあ。",
+    "options": [
+      "に",
+      "で",
+      "を",
+      "は"
+    ],
+    "answer": "で",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q006",
+    "type": 1,
+    "exam": 2,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "ちょう\n長\nき\n期\nかい\n海\nがい\n外\nたい\n滞\nざい\n在\nを\nお\n終\nえ、\nり\n李\nさんが帰国することになった。\nこれまでの付き合いを考え、（　　　）がした。",
+    "options": [
+      "泣いたような感じ",
+      "泣きたいような感じ",
+      "泣くらしい感じ",
+      "泣きたいらしい感じ"
+    ],
+    "answer": "泣きたいような感じ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q007",
+    "type": 1,
+    "exam": 2,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "A：こんなに晴れているんだから、\nこん\n今\nや\n夜\n雨が（　　　）。\nB：そうは\nい\n言\nい\nき\n切\nれないよ。夏の\nき\n気\nこう\n候\nは変わりやすいんだ。",
+    "options": [
+      "降ることはない",
+      "降らないとは",
+      "降るわけにはいかない",
+      "降らないはずはない"
+    ],
+    "answer": "降ることはない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q008",
+    "type": 1,
+    "exam": 2,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "まご\n孫\nをかわいがる\nそ\n祖\nふ\n父\nぼ\n母\nだからといって、いつまでも子どもをこ\nのまま\nじっ\n実\nか\n家\nに（　　　）でしょう。",
+    "options": [
+      "置いておけない",
+      "置いておけばいい",
+      "置いてもかまわない",
+      "置いてしまった"
+    ],
+    "answer": "置いておけない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q009",
+    "type": 1,
+    "exam": 2,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "A：先生が風邪で\nね\n寝\nこ\n込\nんでいるということは、クラスも休みにな\nる（　　　）。\nB：うれしいわ。じゃ、いっしょにどこかへ遊びに行きましょう\nか。",
+    "options": [
+      "ということだ",
+      "というものだ",
+      "とはかぎらない",
+      "とはいえない"
+    ],
+    "answer": "ということだ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q010",
+    "type": 1,
+    "exam": 2,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "A：ぼくはもう少しでスーツケースを飛行場に置き忘れて（　　　\n）よ。\nB：そそっかしいものだね、君は。",
+    "options": [
+      "しまうそうだった",
+      "しまうらしかった",
+      "しまうところだった",
+      "しまいみたいだった"
+    ],
+    "answer": "しまうところだった",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q012",
+    "type": 1,
+    "exam": 2,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "A：食べる前に手をきれいに（　　　）よ。\nB：はい、分かった。洗ってくるわ。",
+    "options": [
+      "洗ったばかり",
+      "洗いぶり",
+      "洗うんだ",
+      "洗いがちだ"
+    ],
+    "answer": "洗うんだ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q014",
+    "type": 1,
+    "exam": 2,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "A：あのう、ご\nしゅ\n主\nじん\n人\nはからいものをお\nめ\n召\nし\nあ\n上\nがり（　　　）\nか。\nB：うちの主人はからいものに目がないですよ。",
+    "options": [
+      "になります",
+      "くださります",
+      "いたします",
+      "でございます"
+    ],
+    "answer": "になります",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q015",
+    "type": 1,
+    "exam": 2,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "うちの大学には\nおう\n欧\nべい\n米\nの\nりゅう\n留\nがく\n学\nせい\n生\nも（　　　）、中国からの留\n学生も多いです。",
+    "options": [
+      "いても",
+      "いるし",
+      "いるんならば",
+      "いるんだったら"
+    ],
+    "answer": "いるし",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q022",
+    "type": 3,
+    "exam": 2,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "いかにも",
+      "あらゆる",
+      "なんとも",
+      "まるで"
+    ],
+    "answer": "まるで",
+    "source": "PDF",
+    "passageId": "p002",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "02_q025",
+    "type": 3,
+    "exam": 2,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "かというと",
+      "かのうちに",
+      "のことで",
+      "のものが"
+    ],
+    "answer": "のことで",
+    "source": "PDF",
+    "passageId": "p002",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q001",
+    "type": 1,
+    "exam": 3,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "顔、\nひょう\n表\nじょう\n情\n、\nふく\n服\nそう\n装\n、\nどう\n動\nさ\n作\n、話し方……人は\nあい\n相\nて\n手\nの「\nみ\n見\nた\nめ\n目\n」（　　　）、その人がどんな人なのかをある\nてい\n程\nど\n度\nはん\n判\nだん\n断\nでき\nます。",
+    "options": [
+      "から",
+      "まで",
+      "こそ",
+      "さえ"
+    ],
+    "answer": "から",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q002",
+    "type": 1,
+    "exam": 3,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "A：キムさんはいつ\nかん\n韓\nこく\n国\nへ帰るの？\nB：あした帰る（　　　）話だよ。",
+    "options": [
+      "と",
+      "の",
+      "っけ",
+      "って"
+    ],
+    "answer": "って",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q005",
+    "type": 1,
+    "exam": 3,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "ベッドの\nよこ\n横\nに読み（　　　）の本が\nひろ\n広\nげられていた。",
+    "options": [
+      "ながら",
+      "がち",
+      "かけ",
+      "むき"
+    ],
+    "answer": "かけ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q006",
+    "type": 1,
+    "exam": 3,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "りょう\n寮\nの\nき\n規\nそく\n則\nが厳しくて、何だか\nしゅう\n囚\nじん\n人\nになったような気（　　　\n）。",
+    "options": [
+      "がする",
+      "にする",
+      "がなる",
+      "をする"
+    ],
+    "answer": "がする",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q007",
+    "type": 1,
+    "exam": 3,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "これは\nえ\n恵\nみ\n美\nさんが\nき\n帰\nこく\n国\nの（　　　）私にくれたプレゼントで\nす。",
+    "options": [
+      "あたりに",
+      "結果",
+      "際に",
+      "ぐらい"
+    ],
+    "answer": "際に",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q008",
+    "type": 1,
+    "exam": 3,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "おや\n親\nに\nきょ\n許\nか\n可\nを（　　　）でないと、何もできないなんて、ばか\nらしい。\nいっ\n一\nたい\n体\nいくつになるの。",
+    "options": [
+      "得ない",
+      "得られない",
+      "得てから",
+      "得たのち"
+    ],
+    "answer": "得てから",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q009",
+    "type": 1,
+    "exam": 3,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "女性が日本の\nてん\n天\nのう\n皇\nになるという\nか\n可\nのう\n能\nせい\n性\nが（　　　）が、か\nなり難しいようだ。",
+    "options": [
+      "ないということはない",
+      "ないということだ",
+      "あるわけではない",
+      "あるわけになる"
+    ],
+    "answer": "ないということはない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q010",
+    "type": 1,
+    "exam": 3,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "あの\nせん\n選\nしゅ\n手\nは、ゴールまであと\nひと\n一\nいき\n息\nという（　　　）\nたお\n倒\nれて\nしまった。",
+    "options": [
+      "ことで",
+      "ところで",
+      "もので",
+      "つもりで"
+    ],
+    "answer": "ところで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q011",
+    "type": 1,
+    "exam": 3,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "A：彼女、はやく（　　　）。もう待てない。つらい。\nB：もうそろそろ来るだろう。\nあせ\n焦\nらないで、もう少し待っておく\nれ。",
+    "options": [
+      "来るなよ",
+      "来ないかな",
+      "来るかもなあ",
+      "来ないはずなのよ"
+    ],
+    "answer": "来ないかな",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q012",
+    "type": 1,
+    "exam": 3,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "さっきぼくが本を引き出しに\nお\n置\nいた（　　　）、あるはずだ。",
+    "options": [
+      "のに",
+      "おかげで",
+      "んだから",
+      "わけで"
+    ],
+    "answer": "んだから",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q014",
+    "type": 1,
+    "exam": 3,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "き\n木\nむら\n村\nさんのお母さんは、ときどき自分でケーキをお作り（　　　\n）そうです。",
+    "options": [
+      "する",
+      "ござる",
+      "いただく",
+      "なさる"
+    ],
+    "answer": "なさる",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q015",
+    "type": 1,
+    "exam": 3,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "もし（　　　）、その本をわたしに\nかえ\n返\nしてください。",
+    "options": [
+      "おもしろいなら",
+      "おもしろくなかったら",
+      "おもしろいだけなら",
+      "おもしろくなかったけれど"
+    ],
+    "answer": "おもしろくなかったら",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q021",
+    "type": 3,
+    "exam": 3,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "からは",
+      "とは",
+      "では",
+      "のは"
+    ],
+    "answer": "では",
+    "source": "PDF",
+    "passageId": "p003",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q022",
+    "type": 3,
+    "exam": 3,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "せずにしようとなる",
+      "しなくてもいい",
+      "せずにしようとする",
+      "しなければならない"
+    ],
+    "answer": "しなければならない",
+    "source": "PDF",
+    "passageId": "p003",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q023",
+    "type": 3,
+    "exam": 3,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "少なくとも",
+      "多くとも",
+      "少ないのでは",
+      "多いのでは"
+    ],
+    "answer": "少なくとも",
+    "source": "PDF",
+    "passageId": "p003",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q024",
+    "type": 3,
+    "exam": 3,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "まで",
+      "までに",
+      "も",
+      "で"
+    ],
+    "answer": "で",
+    "source": "PDF",
+    "passageId": "p003",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "03_q025",
+    "type": 3,
+    "exam": 3,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "早さに",
+      "早めに",
+      "早くも",
+      "早くで"
+    ],
+    "answer": "早めに",
+    "source": "PDF",
+    "passageId": "p003",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q001",
+    "type": 1,
+    "exam": 4,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "しゃ\n社\nかい\n会\nに出て\nか\n家\nてい\n庭\nの\nざつ\n雑\nじ\n事\n（　　　）\nかい\n解\nほう\n放\nされたい\nせん\n専\nぎょう\n業\nしゅ\n主\nふ\n婦\nが多いらしい。",
+    "options": [
+      "から",
+      "まで",
+      "さえ",
+      "こそ"
+    ],
+    "answer": "から",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q002",
+    "type": 1,
+    "exam": 4,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "子供（　　　）いいね。何でも自由にできるから。",
+    "options": [
+      "まで",
+      "さえ",
+      "ったら",
+      "って"
+    ],
+    "answer": "って",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q004",
+    "type": 1,
+    "exam": 4,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "にゅう\n入\nかい\n会\n（　　　）ご\nき\n希\nぼう\n望\nの方は前に\nくば\n配\nった\nよう\n用\nし\n紙\nにご\nき\n記\nにゅう\n入\nの上、お\nもう\n申\nし\nこ\n込\nみください。",
+    "options": [
+      "が",
+      "を",
+      "から",
+      "や"
+    ],
+    "answer": "を",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q005",
+    "type": 1,
+    "exam": 4,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "「\nか\n火\nじ\n事\nだ！」と聞いて、ビールを飲み（　　　）彼は外に\n飛び出した。",
+    "options": [
+      "つけていた",
+      "ついていた",
+      "かけていた",
+      "かかっていた"
+    ],
+    "answer": "かけていた",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q006",
+    "type": 1,
+    "exam": 4,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "A：今日はどうして野菜ばかり食べているのですか。\nB：最近、どうも\nふと\n太\nり（　　　）なので、ダイエットしよう\nと思っているのです。",
+    "options": [
+      "っぽさ",
+      "むき",
+      "ぎみ",
+      "がち"
+    ],
+    "answer": "ぎみ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q007",
+    "type": 1,
+    "exam": 4,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "こう\n工\nじょう\n場\nが\nぜん\n全\nぶ\n部\nこう\n郊\nがい\n外\nに\nうつ\n移\nって（　　　）アパートの\nまわ\n周\nり\nは静かになってきました。",
+    "options": [
+      "はじめが",
+      "はじめは",
+      "はじめに",
+      "はじめて"
+    ],
+    "answer": "はじめて",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q008",
+    "type": 1,
+    "exam": 4,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "ね\n値\nだん\n段\nが安い（　　　）、それを買った。",
+    "options": [
+      "といえるだけは",
+      "といえるだけで",
+      "というだけは",
+      "というだけで"
+    ],
+    "answer": "というだけで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q009",
+    "type": 1,
+    "exam": 4,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "ぶ\n部\nか\n下\nの\nすず\n鈴\nき\n木\nさんが、頭が痛いから会社を休みたいと言う\nので、部長は鈴木さん（　　　）。",
+    "options": [
+      "に会社を休ませてもらいました",
+      "を会社を休ませてもらいました",
+      "に会社を休ませてやりました",
+      "を会社を休ませてやりました"
+    ],
+    "answer": "に会社を休ませてやりました",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q010",
+    "type": 1,
+    "exam": 4,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "私が出かけよう（　　　）、友達が\nたず\n訪\nねてきた。",
+    "options": [
+      "としても",
+      "としたところへ",
+      "とすれば",
+      "とすることは"
+    ],
+    "answer": "としたところへ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q012",
+    "type": 1,
+    "exam": 4,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "だま\n黙\nってばかりいて何も言わない（　　　）、かえって君に\nは\nふ\n不\nり\n利\nになるよ。",
+    "options": [
+      "わけだから",
+      "ものだから",
+      "のせいで",
+      "のでは"
+    ],
+    "answer": "のでは",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q014",
+    "type": 1,
+    "exam": 4,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "A：すぐ\nへん\n返\nじ\n事\nができないので、少し（　　　）。\nB：じゃ、できるだけ早くご返事ください。",
+    "options": [
+      "考えてあげないか",
+      "考えさせてあげないか",
+      "考えてちょうだい",
+      "考えさせてちょうだい"
+    ],
+    "answer": "考えさせてちょうだい",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q015",
+    "type": 1,
+    "exam": 4,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "A：雨が\nや\n止\nみそうもないね。\nB：毎日こう降り（　　　）、\nおお\n大\nみず\n水\nになるだろう。",
+    "options": [
+      "続いては",
+      "続いても",
+      "続くのに",
+      "続くより"
+    ],
+    "answer": "続いては",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q021",
+    "type": 3,
+    "exam": 4,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "でも",
+      "では",
+      "それに",
+      "それは"
+    ],
+    "answer": "では",
+    "source": "PDF",
+    "passageId": "p004",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q022",
+    "type": 3,
+    "exam": 4,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "時間に",
+      "時間があまりない",
+      "時間に間に合う",
+      "時間がありそうな"
+    ],
+    "answer": "時間があまりない",
+    "source": "PDF",
+    "passageId": "p004",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q023",
+    "type": 3,
+    "exam": 4,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "での",
+      "にの",
+      "への",
+      "との"
+    ],
+    "answer": "での",
+    "source": "PDF",
+    "passageId": "p004",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "04_q025",
+    "type": 3,
+    "exam": 4,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "必要ですから",
+      "重要ではありませんけど",
+      "かかりませんし",
+      "かかりますけど"
+    ],
+    "answer": "かかりませんし",
+    "source": "PDF",
+    "passageId": "p004",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "05_q001",
+    "type": 1,
+    "exam": 5,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "こっ\n国\nか\n家\nは\nこ\n個\nこ\n々\nの\nか\n家\nてい\n庭\n（　　　）なっている\nしゅう\n集\nだん\n団\nであ\nる。",
+    "options": [
+      "まで",
+      "から",
+      "こそ",
+      "さえ"
+    ],
+    "answer": "から",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "05_q002",
+    "type": 1,
+    "exam": 5,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "A：それはほんとうか？\nB：ほんとう（　　　）、ぼくがうそを付いていると思う\nの？",
+    "options": [
+      "だこと",
+      "かって",
+      "だもの",
+      "かは"
+    ],
+    "answer": "かって",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "05_q005",
+    "type": 1,
+    "exam": 5,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "じょう\n上\nし\n司\nの\nし\n指\nじ\n示\nには\nはん\n反\nたい\n対\nし（　　　）けど、今度だけは\nしたが\n従\nい（　　　）。",
+    "options": [
+      "にくい／やすい",
+      "がたい／がたい",
+      "やすい／にくい",
+      "よい／よい"
+    ],
+    "answer": "がたい／がたい",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "05_q006",
+    "type": 1,
+    "exam": 5,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "二人で\nれい\n冷\nぞう\n蔵\nこ\n庫\nにあるビールを全部（　　　）しまった。",
+    "options": [
+      "飲んでいて",
+      "飲んであって",
+      "飲みかけて",
+      "飲み切って"
+    ],
+    "answer": "飲み切って",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "05_q007",
+    "type": 1,
+    "exam": 5,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "子どもたちに、子どもの\nせ\n世\nかい\n界\nで自由に（　　　）いい。",
+    "options": [
+      "考えさせられておけば",
+      "考えさせられてあれば",
+      "考えさせておけば",
+      "考えさせてあれば"
+    ],
+    "answer": "考えさせておけば",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "05_q010",
+    "type": 1,
+    "exam": 5,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "車が\nこ\n故\nしょう\n障\nして困っている（　　　）、交通\nじゅん\n巡\nさ\n査\nが来て\n助けてくれた。",
+    "options": [
+      "ところに",
+      "ぐらいに",
+      "とおりに",
+      "ように"
+    ],
+    "answer": "ところに",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "05_q011",
+    "type": 1,
+    "exam": 5,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "できない（　　　）できないとはっきり言えばよい。むり\nに受けてもあとで困っちゃうから。",
+    "options": [
+      "ほうが",
+      "ままで",
+      "でも",
+      "なら"
+    ],
+    "answer": "なら",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "05_q012",
+    "type": 1,
+    "exam": 5,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "その本は（　　　）、書く人が何を言いたいのか分からな\nい。",
+    "options": [
+      "読むことには読むが",
+      "読むことには読むので",
+      "読んではみたが",
+      "読んではみたので"
+    ],
+    "answer": "読んではみたが",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "05_q014",
+    "type": 1,
+    "exam": 5,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "社長が自分のカメラをわたくしに使わせて（　　　）。",
+    "options": [
+      "くださった",
+      "なさった",
+      "いただいた",
+      "あげた"
+    ],
+    "answer": "くださった",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "05_q021",
+    "type": 3,
+    "exam": 5,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "と同じく",
+      "と反対に",
+      "に限って",
+      "にかわって"
+    ],
+    "answer": "と反対に",
+    "source": "PDF",
+    "passageId": "p005",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "05_q023",
+    "type": 3,
+    "exam": 5,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "それとも",
+      "その",
+      "たとえ",
+      "もちろん"
+    ],
+    "answer": "もちろん",
+    "source": "PDF",
+    "passageId": "p005",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "06_q001",
+    "type": 1,
+    "exam": 6,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "わずかの\nふ\n不\nちゅう\n注\nい\n意\n（　　　）大きな\nじ\n事\nこ\n故\nが\nお\n起\nきる\nば\n場\nあい\n合\nもある。",
+    "options": [
+      "さえ",
+      "こそ",
+      "よりも",
+      "から"
+    ],
+    "answer": "から",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "06_q002",
+    "type": 1,
+    "exam": 6,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "奥さんの話では、先生は今朝、めまいがして\nたお\n倒\nれそうになっ\nて今、\nにゅう\n入\nいん\n院\nちゅう\n中\nなんだ（　　　）。",
+    "options": [
+      "ったら",
+      "って",
+      "っきり",
+      "ったって"
+    ],
+    "answer": "って",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "06_q003",
+    "type": 1,
+    "exam": 6,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "プレゼント（　　　）妹に\nおも\n玩\nちゃ\n具\nを買ってやろうと思います。",
+    "options": [
+      "が",
+      "に",
+      "を",
+      "で"
+    ],
+    "answer": "に",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "06_q004",
+    "type": 1,
+    "exam": 6,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "あい\n相\nて\n手\nに、うちの出した\nじょう\n条\nけん\n件\nを（　　　）かどうか、わた\nしたちの\nど\n努\nりょく\n力\nにかかっている。",
+    "options": [
+      "受けされる",
+      "受けてもらう",
+      "受けさせられる",
+      "受けてくれる"
+    ],
+    "answer": "受けさせられる",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "06_q006",
+    "type": 1,
+    "exam": 6,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "それは（　　　）ことだから、わざわざ言わなくてもいいじ\nゃないか。",
+    "options": [
+      "分かり掛けた",
+      "分かりはした",
+      "分かり切った",
+      "分かりはあった"
+    ],
+    "answer": "分かり切った",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "06_q007",
+    "type": 1,
+    "exam": 6,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "あき\n秋\nば\n晴\nれだ（　　　）、\nこう\n高\nそく\n速\nりょう\n料\nきん\n金\nの\nわり\n割\nびき\n引\nはある（　　　\n）、今日は\nだい\n大\nじゅう\n渋\nたい\n滞\nが\nよ\n予\nそう\n想\nされるとテレビで言ってたよ。",
+    "options": [
+      "し／しで",
+      "から／からで",
+      "って／って",
+      "や／や"
+    ],
+    "answer": "し／しで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "06_q011",
+    "type": 1,
+    "exam": 6,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "そんなに\nねっ\n熱\nしん\n心\nに言う（　　　）じゃありませんか。わたし\nたちといっしょに行かせてあげてくださいよ。",
+    "options": [
+      "のではだめ",
+      "のならいい",
+      "にすぎない",
+      "に違いない"
+    ],
+    "answer": "のならいい",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "06_q012",
+    "type": 1,
+    "exam": 6,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "「これから決して授業に\nおく\n遅\nれ（　　　）しません。」と彼\nは\nけっ\n決\nしん\n心\nをしたそうだ。",
+    "options": [
+      "を",
+      "へ",
+      "で",
+      "は"
+    ],
+    "answer": "は",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "06_q014",
+    "type": 1,
+    "exam": 6,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "A：わたくしにもそのグループにご\nさん\n参\nか\n加\n（　　　）。\nB：ぜひ参加したいんなら、参加してもらいましょう。",
+    "options": [
+      "していただけませんか",
+      "してもらえませんか",
+      "させてくださいませんか",
+      "させてさしあげませんか"
+    ],
+    "answer": "させてくださいませんか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "06_q015",
+    "type": 1,
+    "exam": 6,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "A：だれ（　　　）クラブに\nはい\n入\nれますか。\nB：いいえ。会員でなければ\nはい\n入\nれません。",
+    "options": [
+      "も",
+      "が",
+      "でも",
+      "と"
+    ],
+    "answer": "でも",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "06_q021",
+    "type": 3,
+    "exam": 6,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "そして",
+      "それに",
+      "そのまま",
+      "それで"
+    ],
+    "answer": "それで",
+    "source": "PDF",
+    "passageId": "p006",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "06_q022",
+    "type": 3,
+    "exam": 6,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "十年間も",
+      "十年間なら",
+      "十年間だと",
+      "十年間に"
+    ],
+    "answer": "十年間も",
+    "source": "PDF",
+    "passageId": "p006",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "06_q024",
+    "type": 3,
+    "exam": 6,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "言ってもいい",
+      "言えなくなった",
+      "ばかり思っている",
+      "思うしかない"
+    ],
+    "answer": "言えなくなった",
+    "source": "PDF",
+    "passageId": "p006",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q002",
+    "type": 1,
+    "exam": 7,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "今度の旅行（　　　）、たいへん楽しい\nおも\n思\nい\nで\n出\nができました。",
+    "options": [
+      "には",
+      "へは",
+      "では",
+      "からは"
+    ],
+    "answer": "では",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q003",
+    "type": 1,
+    "exam": 7,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "日本にはじめて来た時、物が何でも高い（　　　）\nおどろ\n驚\nかされた。",
+    "options": [
+      "のは",
+      "のを",
+      "のに",
+      "のが"
+    ],
+    "answer": "のに",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q004",
+    "type": 1,
+    "exam": 7,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "おなかが痛くて病院へ行ったら、1時間も（　　　）。たいへんだ\nった。",
+    "options": [
+      "待とうとした",
+      "待たれた",
+      "待たずだった",
+      "待たされた"
+    ],
+    "answer": "待たされた",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q005",
+    "type": 1,
+    "exam": 7,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "そ\n祖\nぼ\n母\nは数え（　　　）ぐらい多くの\nく\n苦\nろう\n労\nを\nかさ\n重\nねてきたとい\nう。",
+    "options": [
+      "切らない",
+      "切れない",
+      "しまわない",
+      "しまえない"
+    ],
+    "answer": "切れない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q006",
+    "type": 1,
+    "exam": 7,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "電車も止まったし、タクシーもないので、ちょっと遠いけど、歩\nいて帰る（　　　）。",
+    "options": [
+      "きりがない",
+      "わけがない",
+      "しかない",
+      "だけない"
+    ],
+    "answer": "しかない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q007",
+    "type": 1,
+    "exam": 7,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "こう雪が（　　　）たまらない。来週の旅行はどうしようかし\nら。",
+    "options": [
+      "降っているのに",
+      "降るだけでも",
+      "降ったけど",
+      "降っていては"
+    ],
+    "answer": "降っていては",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q010",
+    "type": 1,
+    "exam": 7,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "自分のことなら（　　　）、人のことをそんなに心配しても仕方\nがないだろう。",
+    "options": [
+      "話は",
+      "話は別だが",
+      "話は話だから",
+      "話は話だが"
+    ],
+    "answer": "話は別だが",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q013",
+    "type": 1,
+    "exam": 7,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "彼はなつかしそうに昔のことをいろいろ（　　　）くれました。",
+    "options": [
+      "聞かせて",
+      "聞かされて",
+      "聞かれて",
+      "聞いて"
+    ],
+    "answer": "聞かせて",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q014",
+    "type": 1,
+    "exam": 7,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "A：（　　　）ことがあるんですが、よろしいでしょうか。\nB：はい、うかがいます。",
+    "options": [
+      "伝えていただきたい",
+      "伝えていきたい",
+      "伝えてもかまわない",
+      "伝えようとしない"
+    ],
+    "answer": "伝えていただきたい",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q015",
+    "type": 1,
+    "exam": 7,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "よ\n四\nつ\nかど\n角\nを（　　　）、すぐ彼のマンションが見えた。",
+    "options": [
+      "曲がるように",
+      "曲がるなら",
+      "曲がるには",
+      "曲がると"
+    ],
+    "answer": "曲がると",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q021",
+    "type": 3,
+    "exam": 7,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "開けるなら",
+      "開けると",
+      "開けても",
+      "開けようと"
+    ],
+    "answer": "開けると",
+    "source": "PDF",
+    "passageId": "p007",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q023",
+    "type": 3,
+    "exam": 7,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "にかけて",
+      "につけて",
+      "を",
+      "を"
+    ],
+    "answer": "にかけて",
+    "source": "PDF",
+    "passageId": "p007",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q024",
+    "type": 3,
+    "exam": 7,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "うえで",
+      "うえに"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p007",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "07_q025",
+    "type": 3,
+    "exam": 7,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "またとないよね",
+      "二度とないよね",
+      "またおいでね",
+      "二度と来るなよ"
+    ],
+    "answer": "またおいでね",
+    "source": "PDF",
+    "passageId": "p007",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q002",
+    "type": 1,
+    "exam": 8,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "さい\n最\nきん\n近\n（　　　）、そういうデザインの\nふく\n服\nそう\n装\nが\nふたた\n再\nびはやる\nようになったようだ。",
+    "options": [
+      "には",
+      "とは",
+      "では",
+      "のは"
+    ],
+    "answer": "では",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q003",
+    "type": 1,
+    "exam": 8,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "せつ\n説\nめい\n明\nかい\n会\nは、\nく\n区\nやく\n役\nしょ\n所",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q004",
+    "type": 1,
+    "exam": 8,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "あの人の\nさく\n作\nひん\n品\nが\nちゅう\n注\nもく\n目\nされ始めた原因は、テレビのコマー\nシャルによって\nじょう\n情\nほう\n報\nが全国に\nつた\n伝\nわった（　　　）。",
+    "options": [
+      "なんなのでだろう",
+      "なんだからだろう",
+      "のでであろう",
+      "からであろう"
+    ],
+    "answer": "からであろう",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q005",
+    "type": 1,
+    "exam": 8,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "どんな人と付き合うか（　　　）、自分の\nじん\n人\nせい\n生\nが変わって\nくることがある。",
+    "options": [
+      "に",
+      "で",
+      "と",
+      "から"
+    ],
+    "answer": "で",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q006",
+    "type": 1,
+    "exam": 8,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "かい\n階\nの\nかい\n会\nぎ\n議\nしつ\n室\n（　　　）\nおこな\n行\nわれ\nる。",
+    "options": [
+      "なんか",
+      "にて",
+      "には",
+      "について"
+    ],
+    "answer": "には",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q007",
+    "type": 1,
+    "exam": 8,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "ぼくは君（　　　）、こちらもお金を使うところがいろいろ\nとあるから、\nれい\n例\nの\nしゃっ\n借\nきん\n金\nは……。",
+    "options": [
+      "を困らせるわけじゃないが",
+      "を困らせるわけだから",
+      "が困っているわけじゃないが",
+      "が困っているわけだから"
+    ],
+    "answer": "を困らせるわけじゃないが",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q008",
+    "type": 1,
+    "exam": 8,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "なんだ、この\nさい\n細\nく\n工\n、\nそ\n粗\nまつ\n末\nすぎる（　　　）。こんなもの\n売るなんて、\nさい\n最\nてい\n低\nだよ。",
+    "options": [
+      "んじゃないかしら",
+      "んじゃないかなあ",
+      "じゃないよな",
+      "じゃないか"
+    ],
+    "answer": "じゃないか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q009",
+    "type": 1,
+    "exam": 8,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "A：明日は会社が休みになる。\nB：つまり、会社に行かなくてもいい（　　　）ね。",
+    "options": [
+      "とかいう",
+      "と聞くのだ",
+      "と思える",
+      "ということだ"
+    ],
+    "answer": "ということだ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q010",
+    "type": 1,
+    "exam": 8,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "しゃ\n社\nない\n内\nうん\n運\nどう\n動\nかい\n会\nはこれから1年に2回（　　　）が、どうで\nしょうか。",
+    "options": [
+      "を",
+      "が",
+      "をします",
+      "とします"
+    ],
+    "answer": "とします",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q011",
+    "type": 1,
+    "exam": 8,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "とう\n当\nこう\n校\nでは今回の\nじゅ\n受\nけん\n験\nしゃ\n者\nは大学の\nえい\n英\nぶん\n文\nがく\n学\nぶ\n部\nそつ\n卒\nぎょう\n業\nい\n以\nじょう\n上\nの\nかた\n方\nに（　　　）いただきます。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q014",
+    "type": 1,
+    "exam": 8,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "A：\nいち\n一\nにち\n日\nでよろしいですから、\nかい\n会\nぎ\n議\nしつ\n室\nを（　　　）。\nB：それなら、どうぞ使ってください。",
+    "options": [
+      "使わせてくれませんか",
+      "使わせてくれませんね",
+      "使ってくださいませんか",
+      "使ってくださいませんね"
+    ],
+    "answer": "使わせてくれませんか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q015",
+    "type": 1,
+    "exam": 8,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "日曜日に家で\nせん\n洗\nたく\n濯\nを（　　　）、ご飯を（　　　）で忙\nしかったです。",
+    "options": [
+      "するとか／作るとか",
+      "するや／作るや",
+      "しよう／作ろう",
+      "しても／しても"
+    ],
+    "answer": "するとか／作るとか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q021",
+    "type": 3,
+    "exam": 8,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "少ないと言われている",
+      "珍しくないと言われている",
+      "少ないと言わせている",
+      "珍しくないと言わせている"
+    ],
+    "answer": "少ないと言われている",
+    "source": "PDF",
+    "passageId": "p008",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q022",
+    "type": 3,
+    "exam": 8,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "しまうものだ",
+      "しまうことだ",
+      "おくものだ",
+      "おくことだ"
+    ],
+    "answer": "しまうことだ",
+    "source": "PDF",
+    "passageId": "p008",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q023",
+    "type": 3,
+    "exam": 8,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p008",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "08_q024",
+    "type": 3,
+    "exam": 8,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "大丈夫だろう"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p008",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q002",
+    "type": 1,
+    "exam": 9,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "しょう\n消\nぼう\n防\nしょ\n署\n（　　　）、\nさく\n昨\nや\n夜\nの\nか\n火\nじ\n事\nの\nげん\n原\nいん\n因\nを\nちょう\n調\nさ\n査\nして\nいる。",
+    "options": [
+      "には",
+      "では",
+      "へは",
+      "よりは"
+    ],
+    "answer": "では",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q003",
+    "type": 1,
+    "exam": 9,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "人の\nがい\n外\nけん\n見\n（　　　）人を\nはん\n判\nだん\n断\nすべきではない。",
+    "options": [
+      "だから",
+      "なのに",
+      "にて",
+      "なんか"
+    ],
+    "answer": "にて",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q006",
+    "type": 1,
+    "exam": 9,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "ね\n値\nだん\n段\nが高いと言ったって、1万円ぐらい（　　　）しかたが\nないさ。",
+    "options": [
+      "をも",
+      "ものだから",
+      "だって",
+      "なら"
+    ],
+    "answer": "なら",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q007",
+    "type": 1,
+    "exam": 9,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "勉強の\nつ\n都\nごう\n合\n（　　　）、学校の近くにアパートを\nさが\n探\nして\nひ\n引\nっ\nこ\n越\nすことにした。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q008",
+    "type": 1,
+    "exam": 9,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "A：一人で\nく\n暮\nらしているね。それじゃ、この部屋はちょっと\n広すぎる（　　　）？\nB：それはそうですけれど、広いほうが好きなんです。",
+    "options": [
+      "べきじゃない",
+      "んじゃない",
+      "んだって",
+      "んだもの"
+    ],
+    "answer": "んじゃない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q009",
+    "type": 1,
+    "exam": 9,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "君が遊びに来たい（　　　）、今度の日曜日は\nよ\n予\nてい\n定\nを\nあ\n空\nけ\nておいたよ。",
+    "options": [
+      "というと",
+      "というより",
+      "というのに",
+      "というので"
+    ],
+    "answer": "というので",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q011",
+    "type": 1,
+    "exam": 9,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "A：もう80歳になる（　　　）のはむりでしょう。\nB：そうだね。じゃ、\nおお\n大\nまわ\n回\nりしても車でおばあさんを家まで\n送ってあげることにしよう。\nA：そうね。そうしたほうがいいわね。",
+    "options": [
+      "おばあさんに",
+      "おばあさんを山道を歩かされる",
+      "おばあさんに山道を歩かせる",
+      "おばあさんを山道を歩かせる"
+    ],
+    "answer": "おばあさんに山道を歩かせる",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q013",
+    "type": 1,
+    "exam": 9,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "君の気持ちが分からないわけではないが、彼女の気持ちを\nむ\n無\nし\n視\nする（　　　）。",
+    "options": [
+      "わけだから",
+      "というわけだ",
+      "わけでもない",
+      "わけにもいかない"
+    ],
+    "answer": "わけにもいかない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q014",
+    "type": 1,
+    "exam": 9,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "A：その日は、ぜひ妹さんをパーティーへ（　　　）。\nB：ありがとうございます。それじゃ、そうさせていただきま\nす。",
+    "options": [
+      "連れておいででしょうか",
+      "連れてご覧なさいませんか",
+      "連れてきてください",
+      "連れてご覧ください"
+    ],
+    "answer": "連れてきてください",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q015",
+    "type": 1,
+    "exam": 9,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "スポーツ（　　　）、彼はテニスもピンポンも何でもできる\nが、私は何もできない。",
+    "options": [
+      "なら",
+      "ほど",
+      "には",
+      "のに"
+    ],
+    "answer": "なら",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q022",
+    "type": 3,
+    "exam": 9,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "とばかりは言えない",
+      "とばかりは思わない",
+      "と考えられるだろうか",
+      "と言えるだろう"
+    ],
+    "answer": "と言えるだろう",
+    "source": "PDF",
+    "passageId": "p009",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q023",
+    "type": 3,
+    "exam": 9,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "今でも",
+      "今までは",
+      "今では",
+      "今も"
+    ],
+    "answer": "今までは",
+    "source": "PDF",
+    "passageId": "p009",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q024",
+    "type": 3,
+    "exam": 9,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "a考えない／bない",
+      "a考える／bある",
+      "a考えない／bある",
+      "a考える／bない"
+    ],
+    "answer": "a考えない／bない",
+    "source": "PDF",
+    "passageId": "p009",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "09_q025",
+    "type": 3,
+    "exam": 9,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "にかぎらず",
+      "につれて",
+      "よりも",
+      "ほかは"
+    ],
+    "answer": "よりも",
+    "source": "PDF",
+    "passageId": "p009",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "10_q002",
+    "type": 1,
+    "exam": 10,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "鳥が\nいち\n一\nわ\n羽\n、また一羽（　　　）木の\nえだ\n枝\nに飛んできている。",
+    "options": [
+      "と",
+      "に",
+      "へ",
+      "や"
+    ],
+    "answer": "と",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "10_q003",
+    "type": 1,
+    "exam": 10,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "しょう\n奨\nがく\n学\nきん\n金\nの\nもう\n申\nし\nこ\n込\nみは4月3日（　　　）\nし\n締\nめ\nき\n切\nらせてい\nただきます。",
+    "options": [
+      "にまで",
+      "にさえ",
+      "にも",
+      "にて"
+    ],
+    "answer": "にて",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "10_q005",
+    "type": 1,
+    "exam": 10,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "なぜいつも弁当を持ってきて食べる（　　　）、「\nあい\n愛\nさい\n妻\n弁\n当」だからです。",
+    "options": [
+      "かとすると",
+      "かとやると",
+      "かと言えば",
+      "かと思えば"
+    ],
+    "answer": "かと言えば",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "10_q007",
+    "type": 1,
+    "exam": 10,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "A：21\nせい\n世\nき\n紀\nには、これまでの\nせん\n先\nしん\n進\nしょ\n諸\nこく\n国\nのかわりに、中国\nが\nせ\n世\nかい\n界\nをリードするようになる（　　　）と思う。\nB：きっとそうなるに決まっている。GDPからして、中国はも\nう世界の第二経済大国となり、そのうちにアメリカを越えるだろ\nう。",
+    "options": [
+      "のではないだろうか",
+      "とはいえないだろう",
+      "のではあるだろうか",
+      "とはかぎらないだろう"
+    ],
+    "answer": "のではないだろうか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "10_q012",
+    "type": 1,
+    "exam": 10,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "妹に\nえん\n鉛\nぴつ\n筆\nや\nけ\n消\nしゴム（　　　）\nぶん\n文\nぼう\n房\nぐ\n具\nをやりました。",
+    "options": [
+      "とかんがえた",
+      "ときいた",
+      "とおもった",
+      "といった"
+    ],
+    "answer": "といった",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "10_q015",
+    "type": 1,
+    "exam": 10,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "A：このような大きさの家を建てるのに、どのくらいお金が\nかかりますか。\nB：少なくとも8千万円（　　　）かかるでしょう。",
+    "options": [
+      "で",
+      "を",
+      "は",
+      "が"
+    ],
+    "answer": "は",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "10_q021",
+    "type": 3,
+    "exam": 10,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "aとこそ／bとこそ",
+      "aとかで／bとかで",
+      "aにこそ／bにこそ",
+      "aとか／bとか"
+    ],
+    "answer": "aとか／bとか",
+    "source": "PDF",
+    "passageId": "p010",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "10_q024",
+    "type": 3,
+    "exam": 10,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "と言ったら",
+      "を言うと",
+      "に言われても",
+      "かと言えば"
+    ],
+    "answer": "と言ったら",
+    "source": "PDF",
+    "passageId": "p010",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "10_q025",
+    "type": 3,
+    "exam": 10,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p010",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q001",
+    "type": 1,
+    "exam": 11,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "日本での\nせい\n生\nかつ\n活\nがつらくて、すぐに（　　　）ぐらいだっ\nた。",
+    "options": [
+      "帰りたがり",
+      "帰ろう",
+      "帰りたい",
+      "帰れる"
+    ],
+    "answer": "帰りたい",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q002",
+    "type": 1,
+    "exam": 11,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "はい\n配\nたつ\n達\nく\n区\nぶん\n分\nごとに\nいち\n一\nぶ\n部\n、二部、三部（　　　）\nぶ\n部\nすう\n数\nを\nかぞ\n数\nえる。",
+    "options": [
+      "と",
+      "や",
+      "は",
+      "が"
+    ],
+    "answer": "と",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q003",
+    "type": 1,
+    "exam": 11,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "このカレーは（　　　）、肉や野菜の味がしない。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q004",
+    "type": 1,
+    "exam": 11,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "この絵を見ると、友だちの\nさ\n佐\nとう\n藤\nさんのことが思い（　　\n）。",
+    "options": [
+      "出さされる",
+      "出される",
+      "出せれる",
+      "出られる"
+    ],
+    "answer": "出される",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q008",
+    "type": 1,
+    "exam": 11,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "た\n多\nすう\n数\nの意見だからと言って、\nしょう\n少\nすう\n数\nの意見を\nむ\n無\nし\n視\n（　　　\n）。",
+    "options": [
+      "してはならない",
+      "しなくてはいけない",
+      "してならない",
+      "しなければいけない"
+    ],
+    "answer": "してはならない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q009",
+    "type": 1,
+    "exam": 11,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "風邪を引いている（　　　）、彼は\nむ\n無\nり\n理\nをして働いてい\nる。",
+    "options": [
+      "ようでは",
+      "ようには",
+      "というだけで",
+      "というのに"
+    ],
+    "answer": "というのに",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q010",
+    "type": 1,
+    "exam": 11,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "A：夏休みにぼくも旅行に行きますよ。\nB：そうですか。君も（　　　）、いつ\nしゅっ\n出\nぱつ\n発\nしますか。",
+    "options": [
+      "行っていたら",
+      "行くとすると",
+      "行っていては",
+      "行くようでは"
+    ],
+    "answer": "行くとすると",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q011",
+    "type": 1,
+    "exam": 11,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "あの人は英語で人と話しているときにも、ときどき「はい、\nはい」と言っている。きっと日本人（　　　）。",
+    "options": [
+      "だけしかない",
+      "だけでもない",
+      "に決まっている",
+      "に決めている"
+    ],
+    "answer": "に決まっている",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q012",
+    "type": 1,
+    "exam": 11,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "A：\nかっ\n各\nこく\n国\nの\nはた\n旗\nを作るのだから、\nちょう\n長\nほう\n方\nけい\n形\nの布が（　　\n）と思うのだけど、\nせい\n正\nほう\n方\nけい\n形\nのしかない。\nB：正方形のを長方形に切ればいいじゃない。",
+    "options": [
+      "あっては",
+      "あるぐらい",
+      "あったら",
+      "あるだけに"
+    ],
+    "answer": "あったら",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q014",
+    "type": 1,
+    "exam": 11,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "わたくしの意見だけでなく、ほかの人の意見も（　　　）。",
+    "options": [
+      "聞いてみてください",
+      "聞いてくれてください",
+      "聞かせてくださいませんか",
+      "聞かせてさしあげませんか"
+    ],
+    "answer": "聞いてみてください",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q015",
+    "type": 1,
+    "exam": 11,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "だい\n大\nと\n都\nかい\n会\nの人口がますます増えているのとは反対に、\nやま\n山\nおく\n奥\nの\nむら\n村\nでは人口の\nげん\n減\nしょう\n少\n（　　　）\nなや\n悩\nんでいる。",
+    "options": [
+      "を",
+      "が",
+      "と",
+      "に"
+    ],
+    "answer": "に",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q022",
+    "type": 3,
+    "exam": 11,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "たとえば",
+      "つまり",
+      "もしも",
+      "できたら"
+    ],
+    "answer": "つまり",
+    "source": "PDF",
+    "passageId": "p011",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q024",
+    "type": 3,
+    "exam": 11,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "男性か女性が働いています",
+      "男性も女性も働いています",
+      "男性か女性が働いていません",
+      "男性も女性も働いていません"
+    ],
+    "answer": "男性も女性も働いています",
+    "source": "PDF",
+    "passageId": "p011",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "11_q025",
+    "type": 3,
+    "exam": 11,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "ぐらいに",
+      "どおりに",
+      "と",
+      "に"
+    ],
+    "answer": "と",
+    "source": "PDF",
+    "passageId": "p011",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q001",
+    "type": 1,
+    "exam": 12,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "ゆう\n夕\nしょく\n食\nご\n後\n、好きな音楽を\nき\n聴\nきながら、本を読むぐらい（　　　\n）。",
+    "options": [
+      "楽しいことはない",
+      "楽しいものはない",
+      "楽しくないことはあるか",
+      "楽しくないものはあるか"
+    ],
+    "answer": "楽しいことはない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q002",
+    "type": 1,
+    "exam": 12,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "そんな\nしん\n信\nらい\n頼\nできない人とは二度（　　　）\nつ\n付\nき\nあ\n合\nわないこと\nにする。",
+    "options": [
+      "に",
+      "と",
+      "で",
+      "も"
+    ],
+    "answer": "と",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q004",
+    "type": 1,
+    "exam": 12,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "あの\nぎ\n議\nいん\n員\nの\nえん\n演\nぜつ\n説\n（　　　）、彼に\nとう\n投\nひょう\n票\nすることにしたの\nだ。",
+    "options": [
+      "を心を打っていて",
+      "を心を打たれて",
+      "に心を打っていて",
+      "に心を打たれて"
+    ],
+    "answer": "に心を打たれて",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q005",
+    "type": 1,
+    "exam": 12,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "はい\n俳\nゆう\n優\nはみんなきれいなのかというと、（　　　）。\nび\n美\nじん\n人\nでも\nなく、ハンサムでもない人もいる。",
+    "options": [
+      "そうでもない",
+      "そうではないか",
+      "それだけでもない",
+      "それだけではないか"
+    ],
+    "answer": "そうでもない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q006",
+    "type": 1,
+    "exam": 12,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "じっ\n実\nけん\n験\n（　　　）、この\nかい\n回\nてん\n転\nしながら\nい\n移\nどう\n動\nする自動\nそう\n掃\nじ\n除\nき\n機\nは\nじつ\n実\nよう\n用\nか\n化\nが\nか\n可\nのう\n能\nと\nはん\n判\nだん\n断\nされた。",
+    "options": [
+      "する",
+      "の結果",
+      "している結果",
+      "し結果"
+    ],
+    "answer": "の結果",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q007",
+    "type": 1,
+    "exam": 12,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "どう\n道\nろ\n路\nが悪い（　　　）、この辺りの\nじゅう\n住\nたく\n宅\nはトラックが\nとお\n通\nる\nたびに、\nじょう\n上\nげ\n下\nの\nゆ\n揺\nれがすごい。",
+    "options": [
+      "なかに",
+      "なかで",
+      "せいで",
+      "せいに"
+    ],
+    "answer": "せいで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q008",
+    "type": 1,
+    "exam": 12,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "A：すみませんが、パソコンの\nそう\n操\nさ\n作\nで（　　　）ことがあるん\nですが。\nB：パソコンなら教えてあげよう。",
+    "options": [
+      "教えてさしあげたい",
+      "教えておきたい",
+      "教えてあげてほしい",
+      "教えてほしい"
+    ],
+    "answer": "教えてほしい",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q009",
+    "type": 1,
+    "exam": 12,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "日本で\nはな\n花\nみ\n見\nという（　　　）、桜の花を見ることだけではな\nく、花を見ながら酒を飲んだり、\nおど\n踊\nりを\nおど\n踊\nったりすることだ。",
+    "options": [
+      "のは",
+      "ものは",
+      "はずは",
+      "ところは"
+    ],
+    "answer": "のは",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q010",
+    "type": 1,
+    "exam": 12,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "かかり\n係\nいん\n員\nによって\nごう\n合\nがく\n格\nしゃ\n者\nし\n氏\nめい\n名\nが\nはっ\n発\nぴょう\n表\nされる（　　　）\nおう\n応\nぼ\n募\nしゃ\n者\nの\nひょう\n表\nじょう\n情\nが\nかた\n固\nくなった。",
+    "options": [
+      "ついでに",
+      "きっかけで",
+      "と同時に",
+      "とは別に"
+    ],
+    "answer": "と同時に",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q011",
+    "type": 1,
+    "exam": 12,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "うれ\n嬉\nしいことに、去年（　　　）、今年の\nもう\n儲\nけは\nばい\n倍\nになった。",
+    "options": [
+      "に",
+      "というより",
+      "ほどでもなく",
+      "にすぎなく"
+    ],
+    "answer": "に",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q013",
+    "type": 1,
+    "exam": 12,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "A：よくそこの店で買い物をしますね。安いんですか。\nB：いいえ、安いという（　　　）、ただ便利で……。",
+    "options": [
+      "つもりにはいきません",
+      "つもりではありません",
+      "わけにはいきません",
+      "わけではありません"
+    ],
+    "answer": "わけではありません",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q014",
+    "type": 1,
+    "exam": 12,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "この本、あなたも読んでみて（　　　）な。おもしろいよ。",
+    "options": [
+      "お見ください",
+      "お見いただいて",
+      "ご覧ください",
+      "ご覧いたして"
+    ],
+    "answer": "ご覧ください",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q015",
+    "type": 1,
+    "exam": 12,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "A：私はこのデザインの\nかばん\n鞄\nを買うつもりですが、あなたもこれ\nを買いますか。\nB：ええ。（　　　）私もこれを買おうと思います。",
+    "options": [
+      "あなたが買っていれば",
+      "あなたが買うと",
+      "あなたが買うなら",
+      "あなたが買っても"
+    ],
+    "answer": "あなたが買うなら",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q021",
+    "type": 3,
+    "exam": 12,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "だけでなく",
+      "は別として",
+      "に向かって",
+      "するたびに"
+    ],
+    "answer": "だけでなく",
+    "source": "PDF",
+    "passageId": "p012",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q022",
+    "type": 3,
+    "exam": 12,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "ところが",
+      "だから",
+      "したがって",
+      "または"
+    ],
+    "answer": "ところが",
+    "source": "PDF",
+    "passageId": "p012",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q023",
+    "type": 3,
+    "exam": 12,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "十分ある",
+      "あまりない",
+      "感じる",
+      "感じない"
+    ],
+    "answer": "あまりない",
+    "source": "PDF",
+    "passageId": "p012",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q024",
+    "type": 3,
+    "exam": 12,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "これと比べている",
+      "これをたとえている",
+      "これに似ている",
+      "これと違っている"
+    ],
+    "answer": "これに似ている",
+    "source": "PDF",
+    "passageId": "p012",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "12_q025",
+    "type": 3,
+    "exam": 12,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p012",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "13_q002",
+    "type": 1,
+    "exam": 13,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "しん\n新\nじゅく\n宿\nは毎日\nか\n買\nい\nもの\n物\nきゃく\n客\nや\nかん\n観\nこう\n光\nきゃく\n客\n（　　　）いっぱいで\nす。\nにぎ\n賑\nやかでもあり、うるさくもありますね。",
+    "options": [
+      "を",
+      "と",
+      "に",
+      "で"
+    ],
+    "answer": "で",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "13_q003",
+    "type": 1,
+    "exam": 13,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "私はゆうべ（　　　）起きていました。ですから今朝（　　　\n）起きました。",
+    "options": [
+      "遅くて／遅く",
+      "遅くは／遅くまでは",
+      "遅くまで／遅く",
+      "遅くまでは／遅くは"
+    ],
+    "answer": "遅くまで／遅く",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "13_q004",
+    "type": 1,
+    "exam": 13,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "メンバーはほとんど\nそろ\n揃\nって、あとは田中さん（　　　）なの\nに、なぜか\nよ\n予\nてい\n定\nの\nじ\n時\nこく\n刻\nを\nす\n過\nぎても\nあらわ\n現\nれようとない。",
+    "options": [
+      "など",
+      "だけ",
+      "とか",
+      "もが"
+    ],
+    "answer": "だけ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "13_q005",
+    "type": 1,
+    "exam": 13,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "本当は見たこともないのに、（　　　）自分の目で見たかの\nように話していた。",
+    "options": [
+      "いまにも",
+      "いままだ",
+      "いかにも",
+      "いかなる"
+    ],
+    "answer": "いかにも",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "13_q006",
+    "type": 1,
+    "exam": 13,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "とう\n当\nけん\n研\nきゅう\n究\nじょ\n所\nは\nにち\n日\nべい\n米\nぶん\n文\nか\n化\nこう\n交\nりゅう\n流\nを\nもく\n目\nてき\n的\n（　　　）\nほう\n法\nじん\n人\nだん\n団\nたい\n体\nである。",
+    "options": [
+      "をしての",
+      "とっての",
+      "とした",
+      "させた"
+    ],
+    "answer": "とした",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "13_q007",
+    "type": 1,
+    "exam": 13,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "ボールを\nお\n追\nって\nしゃ\n車\nどう\n道\nに飛び出した\nよう\n幼\nじ\n児\nが、あやうくトラ\nックに（　　　）。",
+    "options": [
+      "はねられてしまった",
+      "はねられないでよかった",
+      "はねられそうになった",
+      "はねられなくてよかった"
+    ],
+    "answer": "はねられそうになった",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "13_q010",
+    "type": 1,
+    "exam": 13,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "しあわ\n幸\nせという（　　　）、みんな\nのぞ\n望\nんでいる（　　　）。",
+    "options": [
+      "のは／ことだ",
+      "ことは／のだ",
+      "ことは／ことだ",
+      "ものは／ものだ"
+    ],
+    "answer": "ものは／ものだ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "13_q011",
+    "type": 1,
+    "exam": 13,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "先生、すみませんが、私の作文を見て（　　　）。",
+    "options": [
+      "さしあげませんか",
+      "もらいませんか",
+      "いただきませんか",
+      "いただけませんか"
+    ],
+    "answer": "いただけませんか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "13_q013",
+    "type": 1,
+    "exam": 13,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "この\nやす\n安\nアパートは風呂はもちろん、\nべん\n便\nじょ\n所\n（　　　）\nきょう\n共\nどう\n同\n使用です。",
+    "options": [
+      "だけ",
+      "ばかり",
+      "かぎり",
+      "まで"
+    ],
+    "answer": "まで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "13_q014",
+    "type": 1,
+    "exam": 13,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "それはとてもおもしろい映画だそうですから、あなたも一度\n行って（　　　）どうですか。",
+    "options": [
+      "ご覧なさい",
+      "ご覧ください",
+      "ご覧すれば",
+      "ご覧になったら"
+    ],
+    "answer": "ご覧になったら",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "13_q021",
+    "type": 3,
+    "exam": 13,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "とちがって",
+      "にちがいなく",
+      "をはじめ",
+      "だけでなく"
+    ],
+    "answer": "とちがって",
+    "source": "PDF",
+    "passageId": "p013",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "13_q022",
+    "type": 3,
+    "exam": 13,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "ということでしかたない",
+      "という感じがする",
+      "と考えがちになる",
+      "とされていない"
+    ],
+    "answer": "という感じがする",
+    "source": "PDF",
+    "passageId": "p013",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q002",
+    "type": 1,
+    "exam": 14,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "学生に本を（　　　）、質問に（　　　）、教えている。",
+    "options": [
+      "読ませるや／答えさせるやで",
+      "読ませるとか／答えさせるとかで",
+      "読ませるや／答えさせるやに",
+      "読ませるとか／答えさせるとかに"
+    ],
+    "answer": "読ませるとか／答えさせるとかで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q004",
+    "type": 1,
+    "exam": 14,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "（　　　）寒さに\nこご\n凍\nえ、\nし\n死\nんだ\nひつじ\n羊\nが出た。",
+    "options": [
+      "あまりの",
+      "あまりに",
+      "どのほどの",
+      "どのほどに"
+    ],
+    "answer": "あまりの",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q005",
+    "type": 1,
+    "exam": 14,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "10月から11月に（　　　）\nだい\n第\nいち\n一\nじ\n次\n、第二次試験が行なわれ\nる。",
+    "options": [
+      "つけて",
+      "ついて",
+      "かけて",
+      "かいて"
+    ],
+    "answer": "かけて",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q006",
+    "type": 1,
+    "exam": 14,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "てい\n定\nねん\n年\nたい\n退\nしょく\n職\n（　　　）なって、父は\nほん\n本\nかく\n格\nてき\n的\nにボランティア\n活動に参加するようになった。",
+    "options": [
+      "が中心に",
+      "を中心に",
+      "がきっかけに",
+      "をきっかけに"
+    ],
+    "answer": "がきっかけに",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q007",
+    "type": 1,
+    "exam": 14,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "今度のパーティー（　　　）、いつ、どこでやるかご意見を聞\nきたいです。",
+    "options": [
+      "のことですから",
+      "のことですが",
+      "のつもりですから",
+      "のつもりですが"
+    ],
+    "answer": "のことですが",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q008",
+    "type": 1,
+    "exam": 14,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "ほかの人ならいいんだけど、君には今の仕事をすぐに（　　\n）なあ。少なくとも来月のすえまでやり続けてほしいんだけど。",
+    "options": [
+      "やめてほしくない",
+      "やめてほしい",
+      "やめきらない",
+      "やめきる"
+    ],
+    "answer": "やめてほしくない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q009",
+    "type": 1,
+    "exam": 14,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "外国語大学なんだから、英語、中国語、\nかん\n韓\nこく\n国\nご\n語\n、ロシア語（　\n）\nがく\n学\nぶ\n部\nがあります。",
+    "options": [
+      "といいそうな",
+      "というほどの",
+      "というふうな",
+      "といったような"
+    ],
+    "answer": "といったような",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q011",
+    "type": 1,
+    "exam": 14,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "きん\n禁\nし\n止\nされている\nせん\n洗\nざい\n剤\nの\nし\n使\nよう\n用\nしゃ\n者\n（　　　）の\nばっ\n罰\nきん\n金\nが\n1,000万円と\nき\n決\nまった。",
+    "options": [
+      "にとって",
+      "に",
+      "に",
+      "に"
+    ],
+    "answer": "に",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q012",
+    "type": 1,
+    "exam": 14,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "山田さんの家に行ったところ、留守でした。家を出る前に電話\nをして（　　　）よかったんですが。",
+    "options": [
+      "おけば",
+      "おくから",
+      "おこうと",
+      "おいたのに"
+    ],
+    "answer": "おけば",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q013",
+    "type": 1,
+    "exam": 14,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "来月の試験に失敗したら\nしん\n進\nきゅう\n級\nできない。今からまじめに（　　\n）。",
+    "options": [
+      "勉強しないわけにはいかない",
+      "勉強しないわけではない",
+      "勉強するわけにはいかない",
+      "勉強するわけではない"
+    ],
+    "answer": "勉強しないわけにはいかない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q014",
+    "type": 1,
+    "exam": 14,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "母：自分の部屋は自分で（　　　）。今、ママは忙しいから。\n娘：分かってるってば。",
+    "options": [
+      "片付けてちょうだい",
+      "片付けてあげなさい",
+      "片付けてやってくれるかしら",
+      "片付けていてください"
+    ],
+    "answer": "片付けてちょうだい",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q015",
+    "type": 1,
+    "exam": 14,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "先生の\nほん\n本\nだな\n棚\nには3,000冊（　　　）本があるそうです。",
+    "options": [
+      "こと",
+      "もの",
+      "ところ",
+      "はず"
+    ],
+    "answer": "もの",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q022",
+    "type": 3,
+    "exam": 14,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "ほとんど",
+      "わずか",
+      "めずらしい",
+      "あまりない"
+    ],
+    "answer": "ほとんど",
+    "source": "PDF",
+    "passageId": "p014",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q023",
+    "type": 3,
+    "exam": 14,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "したら",
+      "するなら",
+      "すれば",
+      "していては"
+    ],
+    "answer": "したら",
+    "source": "PDF",
+    "passageId": "p014",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q024",
+    "type": 3,
+    "exam": 14,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "よい土曜日を",
+      "よい週末を",
+      "やっと土曜日に",
+      "やっと週末に"
+    ],
+    "answer": "よい週末を",
+    "source": "PDF",
+    "passageId": "p014",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "14_q025",
+    "type": 3,
+    "exam": 14,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "だぶっている",
+      "並んでいる"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p014",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q001",
+    "type": 1,
+    "exam": 15,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "A：ぼくはもう\nい\n生\nきている（　　　）いやになった。\nB：そんな\nしょう\n消\nきょく\n極\nてき\n的\nな\nたい\n態\nど\n度\nを取るなよ。",
+    "options": [
+      "のさえ",
+      "のなら",
+      "ものだから",
+      "ことだから"
+    ],
+    "answer": "のさえ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q002",
+    "type": 1,
+    "exam": 15,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "先生の住んでいる所は「\nもり\n森\nの\nさと\n里\n」（　　　）町です。",
+    "options": [
+      "なんか",
+      "なにか",
+      "とかいう",
+      "とかなる"
+    ],
+    "answer": "とかいう",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q004",
+    "type": 1,
+    "exam": 15,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "娘がオリンピックで金メダルを取ったニュースをテレビで聞\nいて、両親はうれしさの（　　　）、\nだ\n抱\nき合って泣いた。",
+    "options": [
+      "あまり",
+      "とおりに",
+      "かぎり",
+      "かわりに"
+    ],
+    "answer": "あまり",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q005",
+    "type": 1,
+    "exam": 15,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "山から川へ、そして川から海へ（　　　）、水の流れは何か\nを人間に教えているかのようだ。",
+    "options": [
+      "に",
+      "は",
+      "が",
+      "と"
+    ],
+    "answer": "と",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q006",
+    "type": 1,
+    "exam": 15,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "まだ用があるから、\nかっ\n勝\nて\n手\nに帰る（　　　）。",
+    "options": [
+      "わけではない",
+      "というわけでもない",
+      "わけにはいかない",
+      "わけにはいけない"
+    ],
+    "answer": "わけにはいかない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q007",
+    "type": 1,
+    "exam": 15,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "われわれは\nいち\n一\nにち\n日\nさん\n三\nしょく\n食\nた\n食\nべますが、この\nよ\n世\nの\nなか\n中\nには\nいっ\n一\nしょく\n食\n（　　　）しか食べられない人がまだいます。",
+    "options": [
+      "だけ",
+      "ばかり",
+      "こそ",
+      "さえ"
+    ],
+    "answer": "だけ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q008",
+    "type": 1,
+    "exam": 15,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "今になって、いくら彼女に\nあやま\n謝\nっても、もう（　　　）だろ\nう。\nあきら\n諦\nめなさいよ。",
+    "options": [
+      "なんとかになる",
+      "どうすることもできない",
+      "なにかに役に立ちそう",
+      "始まらないということでもない"
+    ],
+    "answer": "どうすることもできない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q009",
+    "type": 1,
+    "exam": 15,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "今の\nみず\n水\nぎ\n着\nというのは泳ぐためという（　　　）見せるため\nね。",
+    "options": [
+      "から",
+      "より",
+      "かな",
+      "かしら"
+    ],
+    "answer": "より",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q011",
+    "type": 1,
+    "exam": 15,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "ミルクの入れ物をガラスから\nかみ\n紙\nせい\n製\nに\nか\n換\nえたのは\nけい\n経\nざい\n済\nせい\n性\nを考えたからに（　　　）。",
+    "options": [
+      "しかない",
+      "よりない",
+      "違いない",
+      "限りない"
+    ],
+    "answer": "違いない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q012",
+    "type": 1,
+    "exam": 15,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "A：あの子は（　　　）がいいね。\nB：そうね。でも、うちの子は……。",
+    "options": [
+      "食べっぷり",
+      "食べっぽさ",
+      "食べざかり",
+      "食べかけ"
+    ],
+    "answer": "食べっぷり",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q014",
+    "type": 1,
+    "exam": 15,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "山田さんにお目に（　　　）のは去年の夏でした。",
+    "options": [
+      "会った",
+      "できた",
+      "かけた",
+      "かかった"
+    ],
+    "answer": "かかった",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q015",
+    "type": 1,
+    "exam": 15,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "あの先生が\nせい\n生\n徒と（　　　）\nろう\n廊\nか\n下\nに\nた\n立\nたせるなんて、\nそんなことするはずがない。",
+    "options": [
+      "を",
+      "に",
+      "で",
+      "や"
+    ],
+    "answer": "を",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q021",
+    "type": 3,
+    "exam": 15,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "話せないからではありません",
+      "話せるからではありません",
+      "話せないからです",
+      "話せるからです"
+    ],
+    "answer": "話せないからではありません",
+    "source": "PDF",
+    "passageId": "p015",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q022",
+    "type": 3,
+    "exam": 15,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "行ってもらいたい",
+      "行かれたくもない",
+      "行ってあげたい",
+      "行きたくもない"
+    ],
+    "answer": "行きたくもない",
+    "source": "PDF",
+    "passageId": "p015",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q023",
+    "type": 3,
+    "exam": 15,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "だから",
+      "それに",
+      "その結果",
+      "けれど"
+    ],
+    "answer": "けれど",
+    "source": "PDF",
+    "passageId": "p015",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "15_q024",
+    "type": 3,
+    "exam": 15,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "しなくてもかまわない",
+      "しなくてはいけない",
+      "せずにはいられない",
+      "せずともわかる"
+    ],
+    "answer": "しなくてはいけない",
+    "source": "PDF",
+    "passageId": "p015",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q002",
+    "type": 1,
+    "exam": 16,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "と\n途\nちゅう\n中\n、子どもはおなかが\nす\n空\nいた（　　　）\nさわ\n騒\nいでいた。",
+    "options": [
+      "とかなんとか",
+      "とかなんでも",
+      "などなんとか",
+      "などなんでも"
+    ],
+    "answer": "とかなんとか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q003",
+    "type": 1,
+    "exam": 16,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "先生が（　　　）困るほど、学生はそれをおもしろがった。",
+    "options": [
+      "困れば",
+      "困っては",
+      "困ると",
+      "困ったら"
+    ],
+    "answer": "困れば",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q004",
+    "type": 1,
+    "exam": 16,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "ね\n値\nだん\n段\nは\nそう\n想\nぞう\n像\nした（　　　）高いので、買うのをやめた。",
+    "options": [
+      "うえに",
+      "うえで",
+      "以上に",
+      "以上で"
+    ],
+    "answer": "以上に",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q005",
+    "type": 1,
+    "exam": 16,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "じつ\n実\nよう\n用\nの点（　　　）、コンクリート\nづく\n作\nりの建物はずっと\n丈夫です。",
+    "options": [
+      "とおもえて",
+      "にかわって",
+      "の際に",
+      "からいえば"
+    ],
+    "answer": "からいえば",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q007",
+    "type": 1,
+    "exam": 16,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "去年の旅行は思い出が多かった。今、思い出した（　　　）\n楽しく思う。",
+    "options": [
+      "だけでも",
+      "だけでは",
+      "さえで",
+      "さえでは"
+    ],
+    "answer": "だけでも",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q008",
+    "type": 1,
+    "exam": 16,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "A：いつがご\nつ\n都\nごう\n合\nがよろしいですか。\nB：いつ（　　　）、\nあそ\n遊\nびに\nき\n来\nてください。",
+    "options": [
+      "でもいいから",
+      "でもいいなら",
+      "ならいいか",
+      "からいいか"
+    ],
+    "answer": "でもいいから",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q009",
+    "type": 1,
+    "exam": 16,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "子供が病気になった（　　　）、山田さんは会社を休んだそ\nうだ。",
+    "options": [
+      "とすれば",
+      "としても",
+      "というわけで",
+      "というほどで"
+    ],
+    "answer": "というわけで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q013",
+    "type": 1,
+    "exam": 16,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "かく\n各\nち\n地\nの\nか\n河\nせん\n川\nの\nつ\n釣\nり\nじょう\n情\nほう\n報\nを\nとく\n特\nしゅう\n集\nき\n記\nじ\n事\n（　　　）\nことに\nき\n決\nめた。",
+    "options": [
+      "にかわる",
+      "にする",
+      "以来の",
+      "以下の"
+    ],
+    "answer": "にする",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q014",
+    "type": 1,
+    "exam": 16,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "せい\n生\nと\n徒\nの\nがく\n学\nげい\n芸\nかい\n会\nを\nほ\n保\nご\n護\nしゃ\n者\nのみなさまに（　　　）と思\nっております。",
+    "options": [
+      "ご"
+    ],
+    "answer": "ご",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q015",
+    "type": 1,
+    "exam": 16,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "今日、日本語の授業で、ぼくは先生に長くて難しい\nぶん\n文\nしょう\n章\nを（　　　）いやだった。",
+    "options": [
+      "読ませて",
+      "読まれて",
+      "読まされて",
+      "読んで"
+    ],
+    "answer": "読まされて",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q022",
+    "type": 3,
+    "exam": 16,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "暗いでしょうか",
+      "暗くないでしょうか",
+      "暗いに違いありません",
+      "明るいに違いありません"
+    ],
+    "answer": "暗いでしょうか",
+    "source": "PDF",
+    "passageId": "p016",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q023",
+    "type": 3,
+    "exam": 16,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "よりも",
+      "さえも",
+      "から",
+      "まで"
+    ],
+    "answer": "から",
+    "source": "PDF",
+    "passageId": "p016",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q024",
+    "type": 3,
+    "exam": 16,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "ほど",
+      "ぐらい",
+      "だけ",
+      "しか"
+    ],
+    "answer": "だけ",
+    "source": "PDF",
+    "passageId": "p016",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "16_q025",
+    "type": 3,
+    "exam": 16,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "あってはいけない",
+      "なくてはいけない",
+      "増えてくる",
+      "なくなる"
+    ],
+    "answer": "なくなる",
+    "source": "PDF",
+    "passageId": "p016",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q001",
+    "type": 1,
+    "exam": 17,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "社長の弟だから、部長になっている（　　　）、春には社長が\nや\n辞\nめるから、彼もいなくなるわけだ。",
+    "options": [
+      "たびに",
+      "ところに",
+      "ことだし",
+      "だけで"
+    ],
+    "answer": "だけで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q002",
+    "type": 1,
+    "exam": 17,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "分からないところがあるので、先生に（　　　）、「ごめん、\n私にもわからない」というお答えでした。",
+    "options": [
+      "聞けば",
+      "聞くなら",
+      "聞いたのでは",
+      "聞いたところ"
+    ],
+    "answer": "聞いたところ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q003",
+    "type": 1,
+    "exam": 17,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "じっ\n実\nけん\n験\nが\nせい\n成\nこう\n功\nする（　　　）、この\nじっ\n実\nけん\n験\nしつ\n室\nを出ないと彼は\nそう言った。",
+    "options": [
+      "までで",
+      "までは",
+      "までを",
+      "までも"
+    ],
+    "answer": "までは",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q004",
+    "type": 1,
+    "exam": 17,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "つ\n梅\nゆ\n雨\nに入って（　　　）、毎日\nこ\n小\nさめ\n雨\nがしとしとと降ってい\nる。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q005",
+    "type": 1,
+    "exam": 17,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "あの人の言い方（　　　）\nき\n気\nに\nい\n入\nらない。",
+    "options": [
+      "までして",
+      "からして",
+      "までになって",
+      "からになって"
+    ],
+    "answer": "からして",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q006",
+    "type": 1,
+    "exam": 17,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "家を借りたが、\nか\n家\nぐ\n具\nなんか何もない。友だちの田中さんは今\n使わないから（　　　）、机といすをくれました。",
+    "options": [
+      "と言って",
+      "言って",
+      "みれば",
+      "とすれば"
+    ],
+    "answer": "と言って",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q008",
+    "type": 1,
+    "exam": 17,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "親が自分の考え方を\nお\n押\nし\nつ\n付\nける（　　　）、子どもたちは\nなっ\n納\nとく\n得\nしないことがある。",
+    "options": [
+      "とともに",
+      "につれて",
+      "だけでは",
+      "だけしか"
+    ],
+    "answer": "だけでは",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q009",
+    "type": 1,
+    "exam": 17,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "もう\nす\n済\nんだことだ。いまさらあれこれ言っても（　　　）よ。",
+    "options": [
+      "知らない",
+      "知れない",
+      "始めない",
+      "始まらない"
+    ],
+    "answer": "始まらない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q010",
+    "type": 1,
+    "exam": 17,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "明日の\nしゅっ\n出\nぱつ\n発\nは、朝6時となっています。\nおく\n遅\nれる（　　\n）、\nめ\n目\nざ\n覚\nまし時計を二つ\nよう\n用\nい\n意\nしておきました。",
+    "options": [
+      "ようだったら",
+      "といけないから",
+      "心配があるのに",
+      "ようになってから"
+    ],
+    "answer": "といけないから",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q011",
+    "type": 1,
+    "exam": 17,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "理由なく会社を休むとすれば、\nしょ\n処\nばつ\n罰\nの\nたい\n対\nしょう\n象\n（　　　）な\nる。",
+    "options": [
+      "が",
+      "は",
+      "を",
+      "と"
+    ],
+    "answer": "と",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q013",
+    "type": 1,
+    "exam": 17,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "つまらないものですが、\nかん\n感\nしゃ\n謝\nの\nしるし\n印\nにこれをさしあげたいと\n（　　　）。",
+    "options": [
+      "お存じします",
+      "お存じ上げします",
+      "存じます",
+      "存じてございます"
+    ],
+    "answer": "存じます",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q014",
+    "type": 1,
+    "exam": 17,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "大学の\nきょう\n教\nじゅ\n授\nでも（　　　）問題だから、ぼくは\nむ\n無\nり\n理\nだ\nよ。",
+    "options": [
+      "できても知らない",
+      "できても分からない",
+      "できそうになった",
+      "できそうもない"
+    ],
+    "answer": "できそうもない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q015",
+    "type": 1,
+    "exam": 17,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "A：彼女にEメールを送ったのに、\nへん\n返\nじ\n事\nが来ないのは（　　　\n）。\nB：たぶん忙しいからでしょう。",
+    "options": [
+      "どうなるだろうか",
+      "いかがでしょうね",
+      "どうしてだろうか",
+      "どうやってでしょうね"
+    ],
+    "answer": "どうしてだろうか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q022",
+    "type": 3,
+    "exam": 17,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "といった",
+      "にある"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p017",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q024",
+    "type": 3,
+    "exam": 17,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "ではないか",
+      "ではないだろう",
+      "ではない",
+      "なのではない"
+    ],
+    "answer": "ではないか",
+    "source": "PDF",
+    "passageId": "p017",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "17_q025",
+    "type": 3,
+    "exam": 17,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "どうした",
+      "どういう",
+      "どうなる",
+      "どう"
+    ],
+    "answer": "どうなる",
+    "source": "PDF",
+    "passageId": "p017",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q001",
+    "type": 1,
+    "exam": 18,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "メニューの写真を（　　　）だけで、食べたくなる。",
+    "options": [
+      "見たい",
+      "見るなら",
+      "見た",
+      "見よう"
+    ],
+    "answer": "見た",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q002",
+    "type": 1,
+    "exam": 18,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "いそ\n急\nいで\nかい\n会\nじょう\n場\nへ行ってみたところ、（　　　）。ぼくが日\nにちを間違えたのだった。",
+    "options": [
+      "だれもいた",
+      "だれもいるのだろう",
+      "だれもいなかった",
+      "だれもいないのだろう"
+    ],
+    "answer": "だれもいなかった",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q003",
+    "type": 1,
+    "exam": 18,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "そんなことをすると、子供に（　　　）笑われるよ。",
+    "options": [
+      "にて",
+      "とは",
+      "まで",
+      "ほど"
+    ],
+    "answer": "まで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q004",
+    "type": 1,
+    "exam": 18,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "外国語\nじょう\n上\nたつ\n達\nの（　　　）、電子辞書はかなり\nゆう\n有\nこう\n効\nであ\nる。",
+    "options": [
+      "うえで",
+      "うちで",
+      "ことで",
+      "もので"
+    ],
+    "answer": "うえで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q005",
+    "type": 1,
+    "exam": 18,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "こんな\nふ\n不\nけい\n景\nき\n気\nの今では、まじめに働いた（　　　）、生\n活が楽になるわけではない。",
+    "options": [
+      "からといって",
+      "からいって",
+      "からして",
+      "からみて"
+    ],
+    "answer": "からといって",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q007",
+    "type": 1,
+    "exam": 18,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "もしあなたが\nもく\n目\nひょう\n標\nを持っているなら、そのことを\nゆめ\n夢\nみ\n見\nて\nいる（　　　）。目標の\nたっ\n達\nせい\n成\nのためにがんばらなければなりま\nせん。",
+    "options": [
+      "だけではいけません",
+      "わけではありません",
+      "ようにはなりません",
+      "ことにはなりません"
+    ],
+    "answer": "だけではいけません",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q010",
+    "type": 1,
+    "exam": 18,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "長い間の\nど\n努\nりょく\n力\nも\nみず\n水\nの\nあわ\n泡\n（　　　）、残念でたまらな\nい。",
+    "options": [
+      "となってしまって",
+      "といってしまって",
+      "となっておいて",
+      "といっておいて"
+    ],
+    "answer": "となってしまって",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q011",
+    "type": 1,
+    "exam": 18,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "A：この\nか\n家\nぐ\n具\nはあなたが作ったんですか。\nB：いや、（　　　）。「日曜\nだい\n大\nく\n工\n」といっても、子供用\nのおもちゃぐらいだ。",
+    "options": [
+      "私にも作れますか",
+      "私には作れないよ",
+      "私とも作れますか",
+      "私とは作れないよ"
+    ],
+    "answer": "私には作れないよ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q012",
+    "type": 1,
+    "exam": 18,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "A：この料理、ちょっと（　　　）が\nた\n足\nりないんじゃな\nい？\nB：そうか。ちょっと\nあじ\n味\nみ\n見\nしてみよう。",
+    "options": [
+      "あまぎみ",
+      "あまぶり",
+      "あまむき",
+      "あまみ"
+    ],
+    "answer": "あまみ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q013",
+    "type": 1,
+    "exam": 18,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "それでは、また会える日（　　　）おります。",
+    "options": [
+      "が楽しみとなって",
+      "を楽しみにやって",
+      "が楽しみになって",
+      "を楽しみにして"
+    ],
+    "answer": "を楽しみにして",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q014",
+    "type": 1,
+    "exam": 18,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "このたびはご\nてい\n丁\nねい\n寧\nなメールをいただき、（　　　）。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q015",
+    "type": 1,
+    "exam": 18,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "人気\nしょく\n職\nぎょう\n業\nのテレビアナウンサーになり（　　　）人が多\nいようです。",
+    "options": [
+      "ほしがっている",
+      "たがっている",
+      "ほしくてはならない",
+      "たくてはいけない"
+    ],
+    "answer": "たがっている",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q021",
+    "type": 3,
+    "exam": 18,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "に",
+      "が",
+      "と",
+      "を"
+    ],
+    "answer": "に",
+    "source": "PDF",
+    "passageId": "p018",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q022",
+    "type": 3,
+    "exam": 18,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "覚えさせようとして",
+      "覚えさせるために",
+      "覚えさせるのでなく",
+      "覚えさせるのであって"
+    ],
+    "answer": "覚えさせるのでなく",
+    "source": "PDF",
+    "passageId": "p018",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q023",
+    "type": 3,
+    "exam": 18,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "覚える",
+      "考える",
+      "教える",
+      "習える"
+    ],
+    "answer": "考える",
+    "source": "PDF",
+    "passageId": "p018",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q024",
+    "type": 3,
+    "exam": 18,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "ということは",
+      "というものは",
+      "になれば",
+      "によれば"
+    ],
+    "answer": "によれば",
+    "source": "PDF",
+    "passageId": "p018",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "18_q025",
+    "type": 3,
+    "exam": 18,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "読みよいことよ",
+      "読みづらいことよ",
+      "読みよいことか",
+      "読みづらいことか"
+    ],
+    "answer": "読みづらいことか",
+    "source": "PDF",
+    "passageId": "p018",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q001",
+    "type": 1,
+    "exam": 19,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "お忙しい（　　　）、お\nこ\n越\nしいただいて、すみません。",
+    "options": [
+      "もの",
+      "ところ",
+      "こと",
+      "とおり"
+    ],
+    "answer": "ところ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q002",
+    "type": 1,
+    "exam": 19,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "や\n痩\nせようと思って\nすい\n水\nえい\n泳\nを（　　　）、お\nなか\n腹\nが\nす\n空\nいてたくさ\nん食べてかえって太ってしまった。",
+    "options": [
+      "始めようとしたところが",
+      "始めるかと思ったら",
+      "始めたところが",
+      "始めたかと思ったら"
+    ],
+    "answer": "始めたところが",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q003",
+    "type": 1,
+    "exam": 19,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "この銀行のATMでは、1回に50万円（　　　）\nお\n下\nろせる。",
+    "options": [
+      "など",
+      "さえ",
+      "こそ",
+      "まで"
+    ],
+    "answer": "まで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q004",
+    "type": 1,
+    "exam": 19,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "野菜はゆでるまえにではなく、五分間ゆでた（　　　）味をつけ\nます。",
+    "options": [
+      "わけで",
+      "なかで",
+      "うえで",
+      "うちで"
+    ],
+    "answer": "うえで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q005",
+    "type": 1,
+    "exam": 19,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "と\n都\nない\n内\nでアパートを\nか\n借\nりる（　　　）、毎月の\nや\n家\nちん\n賃\nとして8万\n円～10万円は\nひつ\n必\nよう\n要\nだ。",
+    "options": [
+      "には",
+      "とは",
+      "では",
+      "かは"
+    ],
+    "answer": "には",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q006",
+    "type": 1,
+    "exam": 19,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "彼の\nきゅう\n給\nりょう\n料\nは1か月40万円だ。それに\nたい\n対\nして私の給料は（　　　\n）安いことか。",
+    "options": [
+      "なんか",
+      "なんと",
+      "なにか",
+      "なにが"
+    ],
+    "answer": "なんと",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q007",
+    "type": 1,
+    "exam": 19,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "日本の\nけい\n経\nざい\n済\n（　　　）、日本の文化に対してもかなり興味を持\nっている留学生が多い。",
+    "options": [
+      "わけか",
+      "わけでなく",
+      "だけか",
+      "だけでなく"
+    ],
+    "answer": "だけでなく",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q008",
+    "type": 1,
+    "exam": 19,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "有名な\nか\n歌\nしゅ\n手\nの彼に会えるなんて思っても（　　　）。だから、\nとてもうれしかった。",
+    "options": [
+      "みせなかった",
+      "みなかった",
+      "やりなかった",
+      "やりえなかった"
+    ],
+    "answer": "みなかった",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q010",
+    "type": 1,
+    "exam": 19,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "ち\n地\nきゅう\n球\nと同じような\nほし\n星\nがあるとしても、人間のような\nせい\n生\nぶつ\n物\nが\n住んでいるとは（　　　）。",
+    "options": [
+      "言わない",
+      "言えない",
+      "限りない",
+      "限れない"
+    ],
+    "answer": "言えない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q011",
+    "type": 1,
+    "exam": 19,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "たい\n退\nくつ\n屈\n（　　　）退屈だが、\nし\n指\nてい\n定\nされた\nこう\n講\nぎ\n義\nだから、\nしゅっ\n出\nせき\n席\nする\nぎ\n義\nむ\n務\nがある。",
+    "options": [
+      "では",
+      "には",
+      "のも",
+      "をも"
+    ],
+    "answer": "には",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q012",
+    "type": 1,
+    "exam": 19,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "A：君のあの事故に関しての話は、まったくのうそだ（　　\n）。\nB：うそだと思うんなら、\nげん\n現\nば\n場\nに行って\nしら\n調\nべてくれよ。",
+    "options": [
+      "と見ている",
+      "とかいう",
+      "と見るなよ",
+      "といえるか"
+    ],
+    "answer": "と見ている",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q014",
+    "type": 1,
+    "exam": 19,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "明日の晩、お\nそ\n粗\nまつ\n末\nですが、わたしの\nて\n手\nづく\n作\nり料理を\nめ\n召\nし\nあ\n上\nがっていただきたいと\nぞん\n存\nじますが、（　　　）。",
+    "options": [
+      "まいってもよろしいでしょうか",
+      "おいでいただけませんか",
+      "まいってございませんか",
+      "おいでになっているのでしょうか"
+    ],
+    "answer": "おいでいただけませんか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q015",
+    "type": 1,
+    "exam": 19,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "風も吹いていませんし、雪も降っていませんので、今日はそれ\nほど（　　　）。",
+    "options": [
+      "寒いのでございません",
+      "寒くはございません",
+      "寒いのでございます",
+      "寒くはございます"
+    ],
+    "answer": "寒くはございません",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q021",
+    "type": 3,
+    "exam": 19,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "のは",
+      "とは",
+      "では",
+      "へは"
+    ],
+    "answer": "とは",
+    "source": "PDF",
+    "passageId": "p019",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q022",
+    "type": 3,
+    "exam": 19,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "おかげで",
+      "せいで",
+      "ためには",
+      "ことから"
+    ],
+    "answer": "ことから",
+    "source": "PDF",
+    "passageId": "p019",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q024",
+    "type": 3,
+    "exam": 19,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "それなのに",
+      "その原因で",
+      "だからこそ",
+      "というのは"
+    ],
+    "answer": "それなのに",
+    "source": "PDF",
+    "passageId": "p019",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "19_q025",
+    "type": 3,
+    "exam": 19,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "譲ったほうがいい",
+      "譲ってもしかたない",
+      "譲らなくていい",
+      "譲らなければならない"
+    ],
+    "answer": "譲らなくていい",
+    "source": "PDF",
+    "passageId": "p019",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q001",
+    "type": 1,
+    "exam": 20,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "お\nまえ\n前\nに\nそう\n相\nだん\n談\n（　　　）始まらないんだけど、\nじつ\n実\nはさ、ぼく\nと彼女のことなんだけど……。",
+    "options": [
+      "するなら",
+      "したら",
+      "したって",
+      "すれば"
+    ],
+    "answer": "したって",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q002",
+    "type": 1,
+    "exam": 20,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "せい\n清\nしゅ\n酒\n（　　　）お\nこめ\n米\nから作った\nに\n日\nほん\n本\nしゅ\n酒\nのことです。",
+    "options": [
+      "って",
+      "には",
+      "ったら",
+      "に対して"
+    ],
+    "answer": "って",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q003",
+    "type": 1,
+    "exam": 20,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "彼女は1,000万円（　　　）あろうかという\nたい\n大\nきん\n金\nをかけてダ\nイヤモンドの\nゆび\n指\nわ\n輪\nを買ったそうだ。",
+    "options": [
+      "に",
+      "を",
+      "が",
+      "も"
+    ],
+    "answer": "も",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q004",
+    "type": 1,
+    "exam": 20,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "きん\n金\nメダルをもらった（　　　）、\nしょう\n賞\nきん\n金\nも手にした。",
+    "options": [
+      "としても",
+      "うえは",
+      "とすれば",
+      "うえに"
+    ],
+    "answer": "うえに",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q006",
+    "type": 1,
+    "exam": 20,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "そう\n漱\nせき\n石\nの『心』という小説は中学校三年生の時以来、何度手に\nした（　　　）。",
+    "options": [
+      "ものか",
+      "わけか",
+      "のみか",
+      "ことか"
+    ],
+    "answer": "ことか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q007",
+    "type": 1,
+    "exam": 20,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "今、あの日のことを思い出す（　　　）、おそろしい感じが\nする。",
+    "options": [
+      "ようなら",
+      "というのに",
+      "だけでも",
+      "よりも"
+    ],
+    "answer": "だけでも",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q008",
+    "type": 1,
+    "exam": 20,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "えい\n栄\nよう\n養\nがたっぷりあるという（　　　）その\nしょく\n食\nひん\n品\nの\nつよ\n強\nみで\nある。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q010",
+    "type": 1,
+    "exam": 20,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "しっかりかぎをかけないと、泥棒に（　　　）から、\nちゅう\n注\nい\n意\nしてください。",
+    "options": [
+      "入られないとも",
+      "入るとは限らない",
+      "入らないとも限る",
+      "入るとは限る"
+    ],
+    "answer": "入られないとも",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q011",
+    "type": 1,
+    "exam": 20,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "どんな仕事をする（　　　）\nちゅう\n注\nい\n意\nしてやらなければならな\nい。",
+    "options": [
+      "には",
+      "にも",
+      "とは",
+      "とも"
+    ],
+    "answer": "にも",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q013",
+    "type": 1,
+    "exam": 20,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "友だち（　　　）彼女と知り合って、そして結婚したのだ。",
+    "options": [
+      "がきっかけで",
+      "が",
+      "を",
+      "をはじめ"
+    ],
+    "answer": "を",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q014",
+    "type": 1,
+    "exam": 20,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "A：お返事を早く（　　　）したいんですが。\nB：はい。できるだけ早く返事をします。",
+    "options": [
+      "ください",
+      "いただき",
+      "しなさい",
+      "ちょうだい"
+    ],
+    "answer": "ちょうだい",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q015",
+    "type": 1,
+    "exam": 20,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "A：おとうさん。この\nむし\n虫\n、何の虫だろう。\nB：うーん、（　　　）。",
+    "options": [
+      "ゴキブリらしいね",
+      "ゴキブリになりそうだね",
+      "ゴキブリになるんだね",
+      "ゴキブリのようだね"
+    ],
+    "answer": "ゴキブリのようだね",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q021",
+    "type": 3,
+    "exam": 20,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "ばかりで",
+      "ことで",
+      "からいうと",
+      "かといえば"
+    ],
+    "answer": "ことで",
+    "source": "PDF",
+    "passageId": "p020",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q022",
+    "type": 3,
+    "exam": 20,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "入ってからも",
+      "入ってからでないと",
+      "入りながらでなければ",
+      "入ることになって"
+    ],
+    "answer": "入ってからも",
+    "source": "PDF",
+    "passageId": "p020",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q024",
+    "type": 3,
+    "exam": 20,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "おこる",
+      "おこす",
+      "なおる",
+      "なおす"
+    ],
+    "answer": "なおす",
+    "source": "PDF",
+    "passageId": "p020",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "20_q025",
+    "type": 3,
+    "exam": 20,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "思ってほしい",
+      "思いがしてほしい",
+      "思ってほしくない",
+      "思わないでほしい"
+    ],
+    "answer": "思ってほしい",
+    "source": "PDF",
+    "passageId": "p020",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q001",
+    "type": 1,
+    "exam": 21,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "ひと\n一\nばん\n晩\n（　　　）いいですから、\nと\n泊\nまらせてもらいたいんです\nが、よろしいですか。",
+    "options": [
+      "までも",
+      "だって",
+      "さえも",
+      "とも"
+    ],
+    "answer": "だって",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q002",
+    "type": 1,
+    "exam": 21,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "彼に\nそう\n相\nだん\n談\n（　　　）、つまんないアイディアが出るぐらいだ\nと思うよ。",
+    "options": [
+      "したところで",
+      "するところへ",
+      "したところ",
+      "するところは"
+    ],
+    "answer": "したところで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q003",
+    "type": 1,
+    "exam": 21,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "ひと\n人\nで\n手\nが\nい\n要\nりますけど、そんなにたくさん要りませんよ。5人\n（　　　）来てくれれば十分だと思いますけど。",
+    "options": [
+      "は",
+      "を",
+      "に",
+      "も"
+    ],
+    "answer": "も",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q005",
+    "type": 1,
+    "exam": 21,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "彼女に\nふ\n振\nられた時の気持ちはどんなに（　　　）分からない。",
+    "options": [
+      "つらいだろう",
+      "つらかったか",
+      "つらくても",
+      "つらいなら"
+    ],
+    "answer": "つらかったか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q006",
+    "type": 1,
+    "exam": 21,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "春に\nはな\n花\nみ\n見\nに行きました。桜はなんというきれいな（　　\n）。",
+    "options": [
+      "花だろう",
+      "花なんだろう",
+      "ものか",
+      "ものなんだろうか"
+    ],
+    "answer": "花だろう",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q008",
+    "type": 1,
+    "exam": 21,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "A：この\nあた\n辺\nりでは最近\nめずら\n珍\nしい\nし\n自\nぜん\n然\nげん\n現\nしょう\n象\nが見られる（　　　\n）。\nB：ほんと？だれから聞いたの？",
+    "options": [
+      "といいますか",
+      "という",
+      "と聞きます",
+      "ことに聞こえる"
+    ],
+    "answer": "という",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q009",
+    "type": 1,
+    "exam": 21,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "しゅう\n周\nい\n囲\nに（　　　）、会議で\nはつ\n発\nげん\n言\nをしないことにした。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q011",
+    "type": 1,
+    "exam": 21,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "そんな\nたい\n態\nど\n度\nで人と付き合うのでは、男性といっしょにいる（　\n）、女性といっしょにいる（　　　）\nきら\n嫌\nわれるに違いない。",
+    "options": [
+      "とは／とは",
+      "とも／とも",
+      "には／には",
+      "にも／にも"
+    ],
+    "answer": "にも／にも",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q012",
+    "type": 1,
+    "exam": 21,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "この本は\nせん\n専\nもん\n門\nか\n家\n（　　　）\nけん\n研\nきゅう\n究\nしょ\n書\nで、\nいっ\n一\nぱん\n般\nの人には分\nかりにくい。",
+    "options": [
+      "向けての",
+      "向けの",
+      "かけての",
+      "かけの"
+    ],
+    "answer": "向けの",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q013",
+    "type": 1,
+    "exam": 21,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "私はその事をテレビのニュース（　　　）、知りました。",
+    "options": [
+      "によると",
+      "によれば",
+      "を通じて",
+      "に通じて"
+    ],
+    "answer": "を通じて",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q014",
+    "type": 1,
+    "exam": 21,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "とう\n当\nしゃ\n社\nとしましては、お客様に、\nかい\n快\nてき\n適\nな\nたび\n旅\nを（　　　）と\n考えています。",
+    "options": [
+      "お楽しみいただきたい",
+      "お楽しみくださりたい",
+      "お楽しみなさいますよう",
+      "お楽しみございますよう"
+    ],
+    "answer": "お楽しみいただきたい",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q015",
+    "type": 1,
+    "exam": 21,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "あんな男といっしょにいると、なんだかいい気持（　　　）し\nません。",
+    "options": [
+      "を",
+      "で",
+      "は",
+      "と"
+    ],
+    "answer": "は",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q021",
+    "type": 3,
+    "exam": 21,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "増えているのでしょうか",
+      "増えるだけではありません",
+      "増える一方です"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p021",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q022",
+    "type": 3,
+    "exam": 21,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "減らしていったらよい",
+      "それ以上にはなる",
+      "それ以下にはならない"
+    ],
+    "answer": "それ以上にはなる",
+    "source": "PDF",
+    "passageId": "p021",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q023",
+    "type": 3,
+    "exam": 21,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "かかります",
+      "かけます",
+      "かかりません",
+      "かけません"
+    ],
+    "answer": "かかります",
+    "source": "PDF",
+    "passageId": "p021",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "21_q025",
+    "type": 3,
+    "exam": 21,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "したら",
+      "してから",
+      "するほかは",
+      "するには"
+    ],
+    "answer": "するには",
+    "source": "PDF",
+    "passageId": "p021",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q001",
+    "type": 1,
+    "exam": 22,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "けっ\n結\nか\n果\nが（　　　）テストが終わったので、うれしい。",
+    "options": [
+      "よくたって悪くたって",
+      "よくにしても悪くにしても",
+      "よくでも悪くでも",
+      "よいにでも悪いにでも"
+    ],
+    "answer": "よくたって悪くたって",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q002",
+    "type": 1,
+    "exam": 22,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "てつ\n徹\nや\n夜\nして\nほん\n翻\nやく\n訳\nしたところで、明日の朝9時の\nし\n締\nめ\nき\n切\nり（　　　\n）だろう。",
+    "options": [
+      "が間に合わない",
+      "には間に合わない",
+      "が間に合う",
+      "には間に合う"
+    ],
+    "answer": "には間に合わない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q003",
+    "type": 1,
+    "exam": 22,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "あい\n相\nて\n手\nが\nよわ\n弱\nすぎなのか、3回（　　　）うちに\nま\n負\nかした。",
+    "options": [
+      "でかからない",
+      "でかかった",
+      "もかからない",
+      "もかかった"
+    ],
+    "answer": "もかからない",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q005",
+    "type": 1,
+    "exam": 22,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "今日は映画を見る（　　　）、うちでテレビを見る。",
+    "options": [
+      "かぎりに",
+      "かわりに",
+      "に限って",
+      "にかわって"
+    ],
+    "answer": "かわりに",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q006",
+    "type": 1,
+    "exam": 22,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "おん\n温\nせん\n泉\nち\n地\nへの\nてつ\n鉄\nどう\n道\nせん\n線\nろ\n路\nが\nかい\n開\nつう\n通\nした（　　　）、この\nち\n地\nほう\n方\nの\nかん\n観\nこう\n光\nきゃく\n客\nが\nきゅう\n急\nそく\n速\nに増えた。",
+    "options": [
+      "はずで",
+      "はずは",
+      "ことで",
+      "ことは"
+    ],
+    "answer": "ことで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q008",
+    "type": 1,
+    "exam": 22,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "分からないところがあって、先生の家に電話したら、旅行中（　　　\n）でした。",
+    "options": [
+      "というもの",
+      "ということ",
+      "というだけ",
+      "というので"
+    ],
+    "answer": "ということ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q009",
+    "type": 1,
+    "exam": 22,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "こく\n黒\nばん\n板\nに\nか\n描\nいた（　　　）描いてみてください。",
+    "options": [
+      "うえに",
+      "とおりに",
+      "ばかりで",
+      "だけでなく"
+    ],
+    "answer": "とおりに",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q012",
+    "type": 1,
+    "exam": 22,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "彼は大学へ行く気も（　　　）、仕事をする気もないらしい。",
+    "options": [
+      "なかったら",
+      "ないと",
+      "なければ",
+      "ないのでは"
+    ],
+    "answer": "なければ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q013",
+    "type": 1,
+    "exam": 22,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "「えっ、パスポートを\nやく\n役\nしょ\n所\nの\nまど\n窓\nぐち\n口\nに置き忘れた（　　　）？\nあき\n呆\nれたね、まったく。」",
+    "options": [
+      "んだって",
+      "けれども",
+      "ばかりだ",
+      "そうだ"
+    ],
+    "answer": "んだって",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q014",
+    "type": 1,
+    "exam": 22,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "客　：すみません。メニューを（　　　）。\n店員：はい、少々お待ちください。どうぞ。",
+    "options": [
+      "くださり",
+      "いただき",
+      "してくれ",
+      "ちょうだい"
+    ],
+    "answer": "ちょうだい",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q015",
+    "type": 1,
+    "exam": 22,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "小さな子どもたちは見るもの、\nさわ\n触\nるもの、なんでも（　　　）。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q021",
+    "type": 3,
+    "exam": 22,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "いそうになった",
+      "いるようです",
+      "ありそうになった",
+      "あるようです"
+    ],
+    "answer": "いるようです",
+    "source": "PDF",
+    "passageId": "p022",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q022",
+    "type": 3,
+    "exam": 22,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "いただいた",
+      "くださった",
+      "さしあげた",
+      "いたした"
+    ],
+    "answer": "いただいた",
+    "source": "PDF",
+    "passageId": "p022",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q024",
+    "type": 3,
+    "exam": 22,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "とも",
+      "ども",
+      "とおり",
+      "どおり"
+    ],
+    "answer": "とも",
+    "source": "PDF",
+    "passageId": "p022",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "22_q025",
+    "type": 3,
+    "exam": 22,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "うまくきませんでした",
+      "よくいきました",
+      "うまくいきませんでした",
+      "よくいませんでした"
+    ],
+    "answer": "うまくいきませんでした",
+    "source": "PDF",
+    "passageId": "p022",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q001",
+    "type": 1,
+    "exam": 23,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "いくら（　　　）起きないんだから、\nね\n寝\nかしておこうよ。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q002",
+    "type": 1,
+    "exam": 23,
+    "number": 2,
+    "grammarId": "unclassified",
+    "prompt": "日本人がよく使っている「あなたのこと、好き」（　　　）\nのは、「あなたを\nあい\n愛\nしている」（　　　）意味もあるよ。",
+    "options": [
+      "をおもう",
+      "っておもう",
+      "をいう",
+      "っていう"
+    ],
+    "answer": "っていう",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q003",
+    "type": 1,
+    "exam": 23,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "A：また、\nにせ\n偽\nブランドのバッグなんか買って！\nB：いいの、いいの。（　　　）。",
+    "options": [
+      "安くても",
+      "安くたって",
+      "安みなの",
+      "安いもん"
+    ],
+    "answer": "安いもん",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q005",
+    "type": 1,
+    "exam": 23,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "私が買い物をする（　　　）、お父さんが家の掃除をしてく\nださい。",
+    "options": [
+      "かぎりで",
+      "なんかで",
+      "かわりに",
+      "ついでに"
+    ],
+    "answer": "かわりに",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q006",
+    "type": 1,
+    "exam": 23,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "みなさまにはお変わりもなくお\nす\n過\nごしのこと（　　　）。",
+    "options": [
+      "と存じます",
+      "とご存じです",
+      "を存じます",
+      "をご存じです"
+    ],
+    "answer": "と存じます",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q007",
+    "type": 1,
+    "exam": 23,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "明るい家庭を作るためには、まず家族がみな（　　　）。",
+    "options": [
+      "健康に向けていろいろしています",
+      "健康なやりかたでやっています",
+      "健康にがんばっています",
+      "健康でなければなりません"
+    ],
+    "answer": "健康でなければなりません",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q008",
+    "type": 1,
+    "exam": 23,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "天気が悪い（　　　）、試合が\nちゅう\n中\nし\n止\nされた。",
+    "options": [
+      "ということで",
+      "というのは",
+      "というはずで",
+      "ということは"
+    ],
+    "answer": "ということで",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q009",
+    "type": 1,
+    "exam": 23,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "ご覧の（　　　）、私の家はこんな古い家です。",
+    "options": [
+      "かのうちに",
+      "かのように",
+      "とおり",
+      "ところ"
+    ],
+    "answer": "とおり",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q010",
+    "type": 1,
+    "exam": 23,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "A：\nしゃっ\n借\nきん\n金\nを\nおそ\n遅\nく\nかえ\n返\nす場合、\nり\n利\nし\n子\n（　　　）\nたい\n滞\nのう\n納\nきん\n金\nも\nし\n支\nはら\n払\nわなければならないことになっている。\nB：利子も滞納金も支払わなくてはいけないということね。\nA：そういう決まりだ。",
+    "options": [
+      "はいいけど",
+      "ならいいけど",
+      "は別として",
+      "とは別に"
+    ],
+    "answer": "とは別に",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q012",
+    "type": 1,
+    "exam": 23,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "インターネットは\nほん\n本\nとう\n当\nにいい（　　　）ですね。",
+    "options": [
+      "こと",
+      "わけ",
+      "せい",
+      "もの"
+    ],
+    "answer": "もの",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q014",
+    "type": 1,
+    "exam": 23,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "このバスは降りるときにお金を（　　　）。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q015",
+    "type": 1,
+    "exam": 23,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "ドラマの中の、\nかな\n悲\nしい\nもの\n物\nがたり\n語\nに\nかん\n感\nどう\n動\nさせられ、（　　\n）\nなみだ\n涙\nが\nなが\n流\nれてきた。",
+    "options": [
+      "どうも",
+      "まるで",
+      "いつのまにか",
+      "ぜひとも"
+    ],
+    "answer": "いつのまにか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q021",
+    "type": 3,
+    "exam": 23,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p023",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q022",
+    "type": 3,
+    "exam": 23,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "抜いたってしかたがない",
+      "抜いたらどう",
+      "抜いたってよろしい",
+      "抜いたらだめ"
+    ],
+    "answer": "抜いたらだめ",
+    "source": "PDF",
+    "passageId": "p023",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q023",
+    "type": 3,
+    "exam": 23,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "a白髪も少なく／b白髪が増え",
+      "a白髪も多く／b白髪が増え",
+      "a白髪も少なく／b白髪が減り",
+      "a白髪も多く／b白髪が減り"
+    ],
+    "answer": "a白髪も少なく／b白髪が増え",
+    "source": "PDF",
+    "passageId": "p023",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q024",
+    "type": 3,
+    "exam": 23,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "つまり",
+      "だから",
+      "でも",
+      "では"
+    ],
+    "answer": "でも",
+    "source": "PDF",
+    "passageId": "p023",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "23_q025",
+    "type": 3,
+    "exam": 23,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "若くなろうと",
+      "若くしようと",
+      "若そうだ",
+      "若がちだ"
+    ],
+    "answer": "若くしようと",
+    "source": "PDF",
+    "passageId": "p023",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q001",
+    "type": 1,
+    "exam": 24,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "どんなに\nけん\n健\nこう\n康\nに\nじ\n自\nしん\n信\nが（　　　）、\nゆ\n油\nだん\n断\nしていると風邪を引\nく。",
+    "options": [
+      "あったら",
+      "あるとすれば",
+      "あると",
+      "あったって"
+    ],
+    "answer": "あったって",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q003",
+    "type": 1,
+    "exam": 24,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "A：どうしてぼくに連絡をしてくれなかったの？\nB：ケータイを忘れちゃった（　　　）。",
+    "options": [
+      "というのに",
+      "というのは",
+      "ものだから",
+      "はずだから"
+    ],
+    "answer": "ものだから",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q004",
+    "type": 1,
+    "exam": 24,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "雨が（　　　）うちに早く買い物を\nす\n済\nましてしまおう。",
+    "options": [
+      "上がる",
+      "上がった",
+      "上がっていた",
+      "上がっている"
+    ],
+    "answer": "上がっている",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q005",
+    "type": 1,
+    "exam": 24,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "ペットは（　　　）、世話をするのはたいへんだ。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q006",
+    "type": 1,
+    "exam": 24,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "この\nしょっ\n食\nき\n器\nあら\n洗\nい\nき\n機\nは、手を（　　　）、\nしょっ\n食\nき\n器\nがきれいに洗え\nる。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q008",
+    "type": 1,
+    "exam": 24,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "彼は両親が日本に来ている（　　　）という理由で学校を休んで\nいます。",
+    "options": [
+      "から",
+      "のに",
+      "けど",
+      "など"
+    ],
+    "answer": "から",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q009",
+    "type": 1,
+    "exam": 24,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "もの\n物\nごと\n事\nは自分の考え（　　　）うまく\nすす\n進\nまない場合が多い。",
+    "options": [
+      "がちには",
+      "どおりには",
+      "ぎみには",
+      "がたく"
+    ],
+    "answer": "どおりには",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q010",
+    "type": 1,
+    "exam": 24,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "ぎ\n技\nじゅつ\n術\nしゃ\n者\nの彼は人々から\nしゃ\n社\nない\n内\nの「人間\nこく\n国\nほう\n宝\n」（　　　）。",
+    "options": [
+      "とまで言う",
+      "とまで言われている",
+      "と言うだけだ",
+      "と言われているだけだ"
+    ],
+    "answer": "とまで言われている",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q012",
+    "type": 1,
+    "exam": 24,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "妻：今度のスケートの試合では、うちの子が\nゆう\n優\nしょう\n勝\nしゃ\n者\nになろう\n（　　　）。うれしい！\n夫：いや、ぼくは「きっと金メダルだぞ」と思っていたんだ。",
+    "options": [
+      "とばかり思っていたわ",
+      "とは思わなかったわ",
+      "とばかり思っていたのね",
+      "とは思わなかったのね"
+    ],
+    "answer": "とは思わなかったわ",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q013",
+    "type": 1,
+    "exam": 24,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "A：ママ、この世界に本当に\nかみ\n神\nさま\n様\nが（　　　）。\nB：そうね……神様はね……いると思えばいる、いないと思えばい\nないって言ってもいいかもねえ。",
+    "options": [
+      "いられますか",
+      "いていられますか",
+      "おられますか",
+      "おっていられますか"
+    ],
+    "answer": "おられますか",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q014",
+    "type": 1,
+    "exam": 24,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "A：あ、そう、そう、山本さんが働いている様子を写真に（　　　\n）んですが、よろしいでしょうか。\nB：そうですか。でも、ちょっとだらしないかっこうですけ\nど……。",
+    "options": [
+      "撮らせていただきたい",
+      "撮っていただきたい",
+      "撮らせてやってくださりたい",
+      "撮ってくれたい"
+    ],
+    "answer": "撮らせていただきたい",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q015",
+    "type": 1,
+    "exam": 24,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "ね\n寝\nてばかりいないで、\nすこ\n少\nしは\nそと\n外\nに（　　　）どう？",
+    "options": [
+      "出ると",
+      "出たら",
+      "出るため",
+      "出る"
+    ],
+    "answer": "出たら",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q021",
+    "type": 3,
+    "exam": 24,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "ほしいと思います",
+      "買いたいと考えます",
+      "さびしがっています",
+      "うらやましがっていました"
+    ],
+    "answer": "うらやましがっていました",
+    "source": "PDF",
+    "passageId": "p024",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q022",
+    "type": 3,
+    "exam": 24,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "書いてあったのです",
+      "書いているところです",
+      "書こうとしているのです",
+      "書いたところです"
+    ],
+    "answer": "書いてあったのです",
+    "source": "PDF",
+    "passageId": "p024",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q023",
+    "type": 3,
+    "exam": 24,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "とのもの",
+      "とのこと",
+      "ようになるの",
+      "ようにするの"
+    ],
+    "answer": "とのこと",
+    "source": "PDF",
+    "passageId": "p024",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q024",
+    "type": 3,
+    "exam": 24,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "それなら",
+      "それでは",
+      "そうすると",
+      "そうすれば"
+    ],
+    "answer": "そうすると",
+    "source": "PDF",
+    "passageId": "p024",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "24_q025",
+    "type": 3,
+    "exam": 24,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "買わなくちゃ",
+      "買っといちゃ",
+      "やめなきゃ",
+      "やめといちゃ"
+    ],
+    "answer": "買わなくちゃ",
+    "source": "PDF",
+    "passageId": "p024",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q001",
+    "type": 1,
+    "exam": 25,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "す\n好\nき\nきら\n嫌\nいがありません。（　　　）大丈夫ですから、食べるも\nのがありませんか。おなかが\nす\n空\nいてたまりませんから。",
+    "options": [
+      "なんですって",
+      "なんだって",
+      "なにより",
+      "なにも"
+    ],
+    "answer": "なんだって",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q003",
+    "type": 1,
+    "exam": 25,
+    "number": 3,
+    "grammarId": "unclassified",
+    "prompt": "それは今（　　　）ずっと昔の話だから、今の\nわか\n若\nもの\n者\nには理解し\nにくいだろう。",
+    "options": [
+      "まで",
+      "より",
+      "こそ",
+      "では"
+    ],
+    "answer": "より",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q004",
+    "type": 1,
+    "exam": 25,
+    "number": 4,
+    "grammarId": "unclassified",
+    "prompt": "赤ちゃんが寝ている（　　　）、大きな音を出さないように。",
+    "options": [
+      "だけでは",
+      "だけで",
+      "うちに",
+      "うちは"
+    ],
+    "answer": "うちは",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q005",
+    "type": 1,
+    "exam": 25,
+    "number": 5,
+    "grammarId": "unclassified",
+    "prompt": "日本で私の\nしゅっ\n出\nしん\n身\nち\n地\nのことを聞かれると、\nなつ\n懐\nかしいと（　　\n）。",
+    "options": [
+      "感じをする",
+      "感じをした",
+      "感じられる",
+      "感じられることができる"
+    ],
+    "answer": "感じられる",
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q006",
+    "type": 1,
+    "exam": 25,
+    "number": 6,
+    "grammarId": "unclassified",
+    "prompt": "この本は終わりまで読む（　　　）読んだが、\nかん\n感\nどう\n動\nさせられる\n本ではないと思う。",
+    "options": [
+      "ものは",
+      "ことは",
+      "ものには",
+      "ことでは"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q007",
+    "type": 1,
+    "exam": 25,
+    "number": 7,
+    "grammarId": "unclassified",
+    "prompt": "三日のうち、（　　　）、昨日やっと目的地に着いた。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q008",
+    "type": 1,
+    "exam": 25,
+    "number": 8,
+    "grammarId": "unclassified",
+    "prompt": "A：自由といえば、何でも思うままに言う、思うままにやる（　　\n）。\nB：というのは、「自由」も条件付きということね。",
+    "options": [
+      "となることではない",
+      "となることだ",
+      "ということではない",
+      "ということだ"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q009",
+    "type": 1,
+    "exam": 25,
+    "number": 9,
+    "grammarId": "unclassified",
+    "prompt": "この二つの言葉は\nに\n似\nているが、\nこま\n細\nかい（　　　）では意味が\nこと\n異\nなる。",
+    "options": [
+      "の",
+      "こと",
+      "かぎり",
+      "ところ"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q010",
+    "type": 1,
+    "exam": 25,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "よる\n夜\nおそ\n遅\nく雨が降った（　　　）、庭が\nぬ\n濡\nれている。",
+    "options": [
+      "ようにみせて",
+      "とみえて",
+      "ようになって",
+      "となって"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q011",
+    "type": 1,
+    "exam": 25,
+    "number": 11,
+    "grammarId": "unclassified",
+    "prompt": "ろう\n老\nじん\n人\nの病気の多くは\nねん\n年\nれい\n齢\nに（　　　）\nろう\n老\nか\n化\nが原因なので、\nかん\n完\nぜん\n全\nには\nなお\n治\nらない。",
+    "options": [
+      "際する",
+      "対する",
+      "むく",
+      "よる"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q012",
+    "type": 1,
+    "exam": 25,
+    "number": 12,
+    "grammarId": "unclassified",
+    "prompt": "わたしが、ちょっと遅く帰る（　　　）、あれこれ親に聞かれ\nる。",
+    "options": [
+      "かわりに",
+      "ようなら",
+      "らしく",
+      "みたいに"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q013",
+    "type": 1,
+    "exam": 25,
+    "number": 13,
+    "grammarId": "unclassified",
+    "prompt": "先生とご家族はテレビ\nとう\n塔\nにお登りになって、東京の\nまち\n街\nな\n並\nみを\n（　　　）。",
+    "options": [
+      "ご覧いただきました",
+      "ご覧くださいました",
+      "ご拝見いただきました",
+      "ご拝見くださいました"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q014",
+    "type": 1,
+    "exam": 25,
+    "number": 14,
+    "grammarId": "unclassified",
+    "prompt": "すみませんが、車をここにしばらく（　　　）。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q015",
+    "type": 1,
+    "exam": 25,
+    "number": 15,
+    "grammarId": "unclassified",
+    "prompt": "A：\nすず\n鈴\nき\n木\nさん、ちょっと\nみち\n道\nを（　　　）んですが、よろしい\nでしょうか。\nB：はい、案内させていただきます。",
+    "options": [],
+    "answer": null,
+    "source": "PDF",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q021",
+    "type": 3,
+    "exam": 25,
+    "number": 21,
+    "grammarId": "unclassified",
+    "options": [
+      "とある",
+      "とおもう",
+      "とする",
+      "という"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p025",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q022",
+    "type": 3,
+    "exam": 25,
+    "number": 22,
+    "grammarId": "unclassified",
+    "options": [
+      "すなわち",
+      "ただし",
+      "したがって",
+      "たとえば"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p025",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q023",
+    "type": 3,
+    "exam": 25,
+    "number": 23,
+    "grammarId": "unclassified",
+    "options": [
+      "受かるには",
+      "受けるには",
+      "受かるのは",
+      "受けるのは"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p025",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q024",
+    "type": 3,
+    "exam": 25,
+    "number": 24,
+    "grammarId": "unclassified",
+    "options": [
+      "合格しても知らない",
+      "合格するわけではない",
+      "合格する",
+      "合格しないといけない"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p025",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  },
+  {
+    "id": "25_q025",
+    "type": 3,
+    "exam": 25,
+    "number": 25,
+    "grammarId": "unclassified",
+    "options": [
+      "祈っております",
+      "祈っておられます",
+      "お祈りでいらっしゃいます",
+      "お祈りでございます"
+    ],
+    "answer": null,
+    "source": "PDF",
+    "passageId": "p025",
+    "classificationNote": "Không thấy mẫu trong đáp án khớp chắc chắn với mục lục 117 mục"
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "04_q024",
+    "type": 3,
+    "exam": 4,
+    "number": 24,
+    "grammarId": "mama",
+    "options": [
+      "そのまま",
+      "そのため",
+      "それほど",
+      "それで"
+    ],
+    "answer": "そのまま",
+    "source": "PDF",
+    "passageId": "p004",
+    "classificationNote": "Đáp án chứa mẫu まま"
+  }
+]

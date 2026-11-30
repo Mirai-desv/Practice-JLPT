@@ -1,0 +1,18 @@
+[
+  {
+    "id": "q008",
+    "type": 1,
+    "grammarId": "ba",
+    "prompt": "日本語は勉強すれば（　）、面白くなる。",
+    "options": [
+      "するほど",
+      "したほど",
+      "するだけ",
+      "するばかり"
+    ],
+    "answer": "するほど",
+    "explanation": "Vば + Vる + ほど: càng ~ càng ~.",
+    "wrongExplanation": "したほど: không dùng thể quá khứ trong mẫu này. だけ: chỉ. ばかり: toàn là.",
+    "translation": "Tiếng Nhật càng học càng thấy thú vị."
+  }
+]

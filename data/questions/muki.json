@@ -1,0 +1,19 @@
+[
+  {
+    "id": "20_q012",
+    "type": 1,
+    "exam": 20,
+    "number": 12,
+    "grammarId": "muki",
+    "prompt": "家の仕事は男の人たち（　　　）ないという意見があります\nが、わたしはそうは思いません。",
+    "options": [
+      "向きでは",
+      "向かいでは",
+      "向きには",
+      "向かいには"
+    ],
+    "answer": "向きでは",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu 向き"
+  }
+]

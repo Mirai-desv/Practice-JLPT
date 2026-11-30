@@ -1,0 +1,19 @@
+[
+  {
+    "id": "05_q024",
+    "type": 3,
+    "exam": 5,
+    "number": 24,
+    "grammarId": "koto_naru",
+    "options": [
+      "ことになっているが",
+      "ことになっているから",
+      "ことにはならないが",
+      "ことにはならないから"
+    ],
+    "answer": "ことになっているが",
+    "source": "PDF",
+    "passageId": "p005",
+    "classificationNote": "Đáp án chứa mẫu ことになって"
+  }
+]

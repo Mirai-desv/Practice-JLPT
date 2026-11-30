@@ -1,0 +1,87 @@
+[
+  {
+    "id": "05_q015",
+    "type": 1,
+    "exam": 5,
+    "number": 15,
+    "grammarId": "temo",
+    "prompt": "あさ\n朝\nはや\n早\nくから\nよる\n夜\nおそ\n遅\nくまで\nひっ\n必\nし\n死\nに（　　　）\nせい\n生\nかつ\n活\nは\nゆた\n豊\nかにならないだろう。",
+    "options": [
+      "働いては",
+      "働いても",
+      "働いたので",
+      "働いて"
+    ],
+    "answer": "働いても",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ても"
+  },
+  {
+    "id": "10_q014",
+    "type": 1,
+    "exam": 10,
+    "number": 14,
+    "grammarId": "temo",
+    "prompt": "社員：母が重い病気で入院して、わたしは\nかん\n看\nびょう\n病\nをしなけれ\nばならないので、どうか一週間ほど仕事を（　　　）。\n課長：一週間か。ちょっと長いけど、しかたがないなあ。",
+    "options": [
+      "休ませてもらいませんか",
+      "休ませてもらえませんか",
+      "休んでくださいませんか",
+      "休んでいただけませんか"
+    ],
+    "answer": "休ませてもらえませんか",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ても"
+  },
+  {
+    "id": "10_q023",
+    "type": 3,
+    "exam": 10,
+    "number": 23,
+    "grammarId": "temo",
+    "options": [
+      "食べさせられていません",
+      "食べさせてもらえません",
+      "食べてあげられません",
+      "食べてやってくれません"
+    ],
+    "answer": "食べさせてもらえません",
+    "source": "PDF",
+    "passageId": "p010",
+    "classificationNote": "Đáp án chứa mẫu ても"
+  },
+  {
+    "id": "20_q005",
+    "type": 1,
+    "exam": 20,
+    "number": 5,
+    "grammarId": "temo",
+    "prompt": "先生の\nたち\n立\nば\n場\n（　　　）やたらに子供に\nこ\n小\nづか\n遣\nいをやるのはい\nいことではない。",
+    "options": [
+      "ということは",
+      "ばかりか",
+      "なのだから",
+      "からみても"
+    ],
+    "answer": "からみても",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ても"
+  },
+  {
+    "id": "21_q007",
+    "type": 1,
+    "exam": 21,
+    "number": 7,
+    "grammarId": "temo",
+    "prompt": "ガールフレンドの作った料理はたとえあんまりおいしく（　　　\n）、全部食べるようにしている。",
+    "options": [
+      "ないと",
+      "なくても",
+      "ないなら",
+      "なければ"
+    ],
+    "answer": "なくても",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ても"
+  }
+]

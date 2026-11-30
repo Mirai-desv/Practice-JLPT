@@ -1,0 +1,18 @@
+[
+  {
+    "id": "q005",
+    "type": 1,
+    "grammarId": "koto",
+    "prompt": "この寮では、夜10時以降は静かにする（　）。",
+    "options": [
+      "ことになっている",
+      "ことにしている",
+      "ものになっている",
+      "ことはない"
+    ],
+    "answer": "ことになっている",
+    "explanation": "ことになっている: quy định do bên ngoài đặt ra.",
+    "wrongExplanation": "ことにしている: quy tắc do chính mình tự đặt. ことはない: không cần phải.",
+    "translation": "Ở ký túc xá này, sau 10 giờ tối phải giữ yên lặng."
+  }
+]

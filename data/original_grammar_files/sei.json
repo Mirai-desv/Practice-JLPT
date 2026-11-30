@@ -1,0 +1,18 @@
+[
+  {
+    "id": "q004",
+    "type": 1,
+    "grammarId": "sei",
+    "prompt": "彼が遅刻した（　）、会議が始められなかった。",
+    "options": [
+      "せいで",
+      "おかげで",
+      "くせに",
+      "つもりで"
+    ],
+    "answer": "せいで",
+    "explanation": "せいで: vì ~ nên dẫn đến kết quả xấu.",
+    "wrongExplanation": "おかげで dùng cho kết quả tốt. くせに: thế mà. つもりで: với ý định.",
+    "translation": "Vì anh ấy đến muộn nên cuộc họp không thể bắt đầu."
+  }
+]

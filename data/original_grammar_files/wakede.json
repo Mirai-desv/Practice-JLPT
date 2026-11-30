@@ -1,0 +1,23 @@
+[
+  {
+    "id": "q009",
+    "type": 2,
+    "grammarId": "wakede",
+    "prefix": "お酒は",
+    "parts": [
+      "嫌い",
+      "というわけでは",
+      "ないが",
+      "あまり飲まない"
+    ],
+    "answerParts": [
+      "嫌い",
+      "というわけでは",
+      "ないが",
+      "あまり飲まない"
+    ],
+    "starIndex": 2,
+    "explanation": "Thứ tự đúng: 嫌い → というわけでは → ないが → あまり飲まない. Ô ★ là 「ないが」.",
+    "translation": "Không hẳn là tôi ghét rượu, nhưng tôi không uống nhiều."
+  }
+]

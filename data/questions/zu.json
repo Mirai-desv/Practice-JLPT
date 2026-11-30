@@ -1,0 +1,155 @@
+[
+  {
+    "id": "06_q025",
+    "type": 3,
+    "exam": 6,
+    "number": 25,
+    "grammarId": "zu",
+    "options": [
+      "来ないはずだった",
+      "来ないはずはない",
+      "来るはずではなかった",
+      "来るはずはない"
+    ],
+    "answer": "来るはずはない",
+    "source": "PDF",
+    "passageId": "p006",
+    "classificationNote": "Đáp án chứa mẫu ず"
+  },
+  {
+    "id": "07_q011",
+    "type": 1,
+    "exam": 7,
+    "number": 11,
+    "grammarId": "zu",
+    "prompt": "みんなは食事の時間や寝る時間を\nお\n惜\nしんで、休み（　　　）3週\n間もやり続けた。",
+    "options": [
+      "はして",
+      "にして",
+      "しかないで",
+      "もせずに"
+    ],
+    "answer": "もせずに",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ず"
+  },
+  {
+    "id": "08_q012",
+    "type": 1,
+    "exam": 8,
+    "number": 12,
+    "grammarId": "zu",
+    "prompt": "なるほど、今日銀行が休みの（　　　）。\nしゅく\n祝\nじつ\n日\nなんだか\nら。",
+    "options": [
+      "わけだ",
+      "はずだ",
+      "ほどだ",
+      "ぐらいだ"
+    ],
+    "answer": "はずだ",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ず"
+  },
+  {
+    "id": "09_q012",
+    "type": 1,
+    "exam": 9,
+    "number": 12,
+    "grammarId": "zu",
+    "prompt": "結婚して半年もたたないうちに\nつま\n妻\nがこの家を出ていってし\nまった。「（　　　）」と思っていたが、しかたがなかった。",
+    "options": [
+      "こんなはずではなかったから",
+      "こんなはずではなかったのに",
+      "こんなつもりではなかったから",
+      "こんなつもりではなかったのに"
+    ],
+    "answer": "こんなはずではなかったのに",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ず"
+  },
+  {
+    "id": "09_q021",
+    "type": 3,
+    "exam": 9,
+    "number": 21,
+    "grammarId": "zu",
+    "options": [
+      "しないですむ",
+      "するわけにはいかない",
+      "せずにはいられない",
+      "させてあげたい"
+    ],
+    "answer": "せずにはいられない",
+    "source": "PDF",
+    "passageId": "p009",
+    "classificationNote": "Đáp án chứa mẫu ず"
+  },
+  {
+    "id": "10_q010",
+    "type": 1,
+    "exam": 10,
+    "number": 10,
+    "grammarId": "zu",
+    "prompt": "ぶ\n部\nか\n下\nの山田さんが会議のことを課長に（　　　）、来なか\nったのはなぜでしょう。",
+    "options": [
+      "知っておくはずなのですが",
+      "知っておいたはずなのですが",
+      "知らせておくはずなのですが",
+      "知らせておいたはずなのですが"
+    ],
+    "answer": "知らせておいたはずなのですが",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ず"
+  },
+  {
+    "id": "11_q007",
+    "type": 1,
+    "exam": 11,
+    "number": 7,
+    "grammarId": "zu",
+    "prompt": "薬を（　　　）、あなたの病気ははやく\nなお\n治\nるはずがないです\nよ。",
+    "options": [
+      "飲めば飲むほど",
+      "飲むのに対して",
+      "飲まずには",
+      "飲まなくたって"
+    ],
+    "answer": "飲まずには",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ず"
+  },
+  {
+    "id": "13_q023",
+    "type": 3,
+    "exam": 13,
+    "number": 23,
+    "grammarId": "zu",
+    "options": [
+      "知らず",
+      "知らないで",
+      "思わず",
+      "思わないで"
+    ],
+    "answer": "思わず",
+    "source": "PDF",
+    "passageId": "p013",
+    "classificationNote": "Đáp án chứa mẫu ず"
+  },
+  {
+    "id": "17_q023",
+    "type": 3,
+    "exam": 17,
+    "number": 23,
+    "grammarId": "zu",
+    "options": [
+      "も",
+      "で",
+      "は",
+      "ずつ"
+    ],
+    "answer": "ずつ",
+    "source": "PDF",
+    "passageId": "p017",
+    "classificationNote": "Đáp án chứa mẫu ず"
+  }
+]

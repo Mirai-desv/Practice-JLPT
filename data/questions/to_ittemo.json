@@ -1,0 +1,36 @@
+[
+  {
+    "id": "02_q023",
+    "type": 3,
+    "exam": 2,
+    "number": 23,
+    "grammarId": "to_ittemo",
+    "options": [
+      "何と言っても",
+      "どうしても",
+      "なににでも",
+      "どうなっても"
+    ],
+    "answer": "何と言っても",
+    "source": "PDF",
+    "passageId": "p002",
+    "classificationNote": "Đáp án chứa mẫu と言っても"
+  },
+  {
+    "id": "19_q009",
+    "type": 1,
+    "exam": 19,
+    "number": 9,
+    "grammarId": "to_ittemo",
+    "prompt": "財布を落とした（　　　）、中には2,000円ぐらいしか入ってい\nなかったし、その財布もわたしが自分で\nさい\n再\nせい\n生\nし\n紙\nで作ったので、そ\nんなに\nかな\n悲\nしんではいません。",
+    "options": [
+      "からには",
+      "といっても",
+      "わけだから",
+      "のはもちろん"
+    ],
+    "answer": "といっても",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu といっても"
+  }
+]

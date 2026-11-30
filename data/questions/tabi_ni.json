@@ -1,0 +1,19 @@
+[
+  {
+    "id": "22_q007",
+    "type": 1,
+    "exam": 22,
+    "number": 7,
+    "grammarId": "tabi_ni",
+    "prompt": "その\nち\n地\nほう\n方\nは\nたい\n台\nふう\n風\nが来る（　　　）、ひどい\nひ\n被\nがい\n害\nを受ける。",
+    "options": [
+      "おきに",
+      "のには",
+      "たびに",
+      "について"
+    ],
+    "answer": "たびに",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu たびに"
+  }
+]

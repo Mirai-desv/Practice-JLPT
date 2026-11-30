@@ -1,0 +1,19 @@
+[
+  {
+    "id": "08_q013",
+    "type": 1,
+    "exam": 8,
+    "number": 13,
+    "grammarId": "wake_nai",
+    "prompt": "こんな難しい\nすう\n数\nがく\n学\nはまだ小学生の息子には（　　　）。",
+    "options": [
+      "できないべきだ",
+      "できることか",
+      "できるわけがない",
+      "できることだろう"
+    ],
+    "answer": "できるわけがない",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu わけがない"
+  }
+]

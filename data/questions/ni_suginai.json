@@ -1,0 +1,19 @@
+[
+  {
+    "id": "13_q012",
+    "type": 1,
+    "exam": 13,
+    "number": 12,
+    "grammarId": "ni_suginai",
+    "prompt": "三ヶ月日本語を勉強したといっても、100\nじ\n字\nてい\n程\nど\n度\nの漢字を\n覚えた（　　　）。",
+    "options": [
+      "ほどのことだ",
+      "とばかり思っている",
+      "にすぎない",
+      "ような気がしている"
+    ],
+    "answer": "にすぎない",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu にすぎない"
+  }
+]

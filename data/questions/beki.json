@@ -1,0 +1,36 @@
+[
+  {
+    "id": "15_q013",
+    "type": 1,
+    "exam": 15,
+    "number": 13,
+    "grammarId": "beki",
+    "prompt": "あく\n握\nしゅ\n手\nは上の人から（　　　）もので、下の人から\nもと\n求\nめる\n（　　　）の。これは\nじょう\n常\nしき\n識\nよ。",
+    "options": [
+      "すべき／べき",
+      "すべきはない／べきもない",
+      "すべき／べきではない",
+      "すべきではない／べき"
+    ],
+    "answer": "すべき／べきではない",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu べき"
+  },
+  {
+    "id": "16_q012",
+    "type": 1,
+    "exam": 16,
+    "number": 12,
+    "grammarId": "beki",
+    "prompt": "ああ、犬の\nせ\n世\nわ\n話\n、たいへんだ。\nか\n飼\nう（　　　）ではなか\nったなあ。",
+    "options": [
+      "つもり",
+      "ばかり",
+      "なんか",
+      "べき"
+    ],
+    "answer": "べき",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu べき"
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "01_q012",
+    "type": 1,
+    "exam": 1,
+    "number": 12,
+    "grammarId": "you_ni",
+    "prompt": "私は彼のことを小さい\nころ\n頃\nから兄の（　　　）\nそん\n尊\nけい\n敬\nしてい\nた。",
+    "options": [
+      "みたいに",
+      "ように",
+      "ことで",
+      "もので"
+    ],
+    "answer": "ように",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ように"
+  },
+  {
+    "id": "02_q011",
+    "type": 1,
+    "exam": 2,
+    "number": 11,
+    "grammarId": "you_ni",
+    "prompt": "A：\nしょう\n賞\nをもらった\nほん\n本\nにん\n人\nが\nよろこ\n喜\nんでいる（　　　）ね。\nB：でも、心の中ではきっと喜んでいるに決まっているのよ。",
+    "options": [
+      "と見えています",
+      "ようには見えません",
+      "に見ています",
+      "ようには見ていません"
+    ],
+    "answer": "ようには見えません",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ように"
+  },
+  {
+    "id": "02_q013",
+    "type": 1,
+    "exam": 2,
+    "number": 13,
+    "grammarId": "you_ni",
+    "prompt": "じ\n次\nなん\n男\nも大学を\nそつ\n卒\nぎょう\n業\nして働き始めた。それで\nかた\n肩\nの\nに\n荷\nが軽くな\nった（　　　）。",
+    "options": [
+      "ように感じた",
+      "ように感じだった",
+      "ような感じをした",
+      "ような感じにした"
+    ],
+    "answer": "ように感じた",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ように"
+  },
+  {
+    "id": "04_q011",
+    "type": 1,
+    "exam": 4,
+    "number": 11,
+    "grammarId": "you_ni",
+    "prompt": "わが\nくに\n国\nの人も、いつか日本人のように一人で自由に外国旅\n行ができる（　　　）。",
+    "options": [
+      "らしくならないかな",
+      "ようにならないかな",
+      "らしくなってきた",
+      "ようになってきた"
+    ],
+    "answer": "ようにならないかな",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ように"
+  },
+  {
+    "id": "04_q013",
+    "type": 1,
+    "exam": 4,
+    "number": 13,
+    "grammarId": "you_ni",
+    "prompt": "よ\n世\nの\nなか\n中\nのことはAかBかとか、プラスかマイナスかとか、\nかみ\n神\nさま\n様\nか\nあく\n悪\nま\n魔\nかという\nもん\n問\nどう\n答\nは意味がない（　　　）思えてく\nる。",
+    "options": [
+      "ように",
+      "らしく",
+      "そうに",
+      "がたく"
+    ],
+    "answer": "ように",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ように"
+  },
+  {
+    "id": "05_q013",
+    "type": 1,
+    "exam": 5,
+    "number": 13,
+    "grammarId": "you_ni",
+    "prompt": "今の会社では日本語はほとんど使いません。このままでは\n日本語が上手に（　　　）。",
+    "options": [
+      "話せるようにはしません",
+      "話すようにはしません",
+      "話せるようにはなりません",
+      "話すようにはなりません"
+    ],
+    "answer": "話せるようにはなりません",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ように"
+  },
+  {
+    "id": "06_q013",
+    "type": 1,
+    "exam": 6,
+    "number": 13,
+    "grammarId": "you_ni",
+    "prompt": "これは\nむし\n虫\nの（　　　）見えるけど、虫ではなく、\nしょく\n植\nぶつ\n物\nの\nいっ\n一\nしゅ\n種\nである。",
+    "options": [
+      "とおりで",
+      "とおりに",
+      "ようで",
+      "ように"
+    ],
+    "answer": "ように",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ように"
+  },
+  {
+    "id": "07_q012",
+    "type": 1,
+    "exam": 7,
+    "number": 12,
+    "grammarId": "you_ni",
+    "prompt": "彼は\nぐう\n偶\nぜん\n然\nの（　　　）ために、\nじ\n事\nこ\n故\nげん\n現\nば\n場\nをごまかした。",
+    "options": [
+      "ほうに見せる",
+      "ほうに見える",
+      "ように見せる",
+      "ように見える"
+    ],
+    "answer": "ように見せる",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ように"
+  },
+  {
+    "id": "09_q004",
+    "type": 1,
+    "exam": 9,
+    "number": 4,
+    "grammarId": "you_ni",
+    "prompt": "そう\n総\nり\n理\nだい\n大\nじん\n臣\nは\nい\n以\nか\n下\nの（　　　）\nの\n述\nべました。",
+    "options": [
+      "ように",
+      "ようで",
+      "ような",
+      "ようが"
+    ],
+    "answer": "ように",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ように"
+  },
+  {
+    "id": "10_q004",
+    "type": 1,
+    "exam": 10,
+    "number": 4,
+    "grammarId": "you_ni",
+    "prompt": "いつも\nねっ\n熱\nしん\n心\nに人の仕事を手伝っている（　　　）、\nせん\n先\nぱい\n輩\nの\n山田さんはわたしのことも\nし\n指\nどう\n導\nしてくださいました。",
+    "options": [
+      "らしく",
+      "ように",
+      "ばかりで",
+      "かぎりで"
+    ],
+    "answer": "ように",
+    "source": "PDF",
+    "classificationNote": "Đáp án chứa mẫu ように"
+  }
+]

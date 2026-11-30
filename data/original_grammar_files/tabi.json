@@ -1,0 +1,23 @@
+[
+  {
+    "id": "q010",
+    "type": 2,
+    "grammarId": "tabi",
+    "prefix": "この歌を",
+    "parts": [
+      "聞く",
+      "たびに",
+      "故郷の",
+      "ことを思い出す"
+    ],
+    "answerParts": [
+      "聞く",
+      "たびに",
+      "故郷の",
+      "ことを思い出す"
+    ],
+    "starIndex": 2,
+    "explanation": "Thứ tự đúng: 聞く → たびに → 故郷の → ことを思い出す. Ô ★ là 「故郷の」.",
+    "translation": "Mỗi lần nghe bài hát này tôi lại nhớ về quê hương."
+  }
+]
