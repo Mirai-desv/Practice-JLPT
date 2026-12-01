@@ -180,113 +180,19 @@ Trên giao diện, phần `どろぼう` sẽ nằm phía trên `泥棒`. Có th
 
 
 ## Server preparation
-Downloaded official setup script. First 100 lines for review:
-#!/bin/sh
-#
-# Bootstrap a self-hosted Supabase project on Linux (Debian/Ubuntu or RHEL/CentOS/Fedora).
-#
-# What it does:
-#   1. Installs prerequisites: git, openssl, jq, ca-certificates
-#   2. Installs Docker Engine + Compose plugin (if missing)
-#   3. Optionally installs the AWS CLI v2 (--with-aws)
-#   4. Sparse-clones the repo to extract the contents of ./docker
-#   5. Creates a project directory in CWD and copies docker/* into it
-#   6. Records the base version the deployment was set up from (.supabase-version)
-#   7. Prompts for the main URLs and writes them to .env
-#   8. Generates secrets and asymmetric API keys via utils/*.sh
-#
-# Usage:
-#   sh setup.sh                            # interactive
-#   sh setup.sh -y                         # accept defaults, no prompts
-#   sh setup.sh --project-dir my-supabase  # name the project directory
-#   sh setup.sh --skip-deps                # skip system-package installation
-#   sh setup.sh --with-aws                 # also install the AWS CLI v2
-#   sh setup.sh --ref self-hosted/v0.7.0   # clone docker/ from a specific git ref
-#   sh setup.sh --head                     # clone docker/ from HEAD (skip tags)
-#
-#   curl -fsSL <url-to-this-script> | sh   # bootstrap from scratch in CWD
-#
-# By default the docker/ sources are cloned from the latest self-hosted release
-# tag (self-hosted/v*), falling back to the default branch (HEAD) if none exist.
-#
+cd ~/supabase-project
 
-set -e
+for item in "api-gw 8000" "studio 3000"; do
+    set -- $item
+    port=$(sudo docker compose port "$1" "$2" 2>/dev/null \
+        | sed -nE 's/.*:([0-9]+)$/\1/p' | head -n1)
 
-PROJECT_DIR="supabase-project"
-SKIP_DEPS=0
-WITH_AWS=0
-ASSUME_YES=0
-SOURCE_REF=""
-FORCE_HEAD=0
-
-print_help() {
-    cat <<EOF
-Usage: setup.sh [options]
-
-Options:
-  -p, --project-dir <name>  Name of the project directory (default: supabase-project)
-      --skip-deps           Skip installation of system packages
-      --with-aws            Install the AWS CLI v2
-      --ref <tag|branch>    Clone docker/ from this git ref instead of the
-                            latest self-hosted tag (no HEAD fallback)
-      --head                Clone docker/ from the default branch (HEAD),
-                            skipping self-hosted tag detection
-  -y, --yes                 Non-interactive: accept defaults, no prompts
-  -h, --help                Show this help and exit
-EOF
-}
-
-while [ $# -gt 0 ]; do
-    case "$1" in
-        -p|--project-dir) PROJECT_DIR="$2"; shift 2 ;;
-        --skip-deps) SKIP_DEPS=1; shift ;;
-        --with-aws) WITH_AWS=1; shift ;;
-        --ref) SOURCE_REF="$2"; shift 2 ;;
-        --head) FORCE_HEAD=1; shift ;;
-        -y|--yes) ASSUME_YES=1; shift ;;
-        -h|--help) print_help; exit 0 ;;
-        *) echo "Unknown option: $1" >&2; print_help; exit 1 ;;
-    esac
-done
-
-# Interactive vs not: -y forces non-interactive; otherwise we're non-interactive
-# when there's no controlling terminal to prompt on (e.g. curl | sh in CI).
-if [ "$ASSUME_YES" = "1" ] || ! ( : < /dev/tty ) 2>/dev/null; then
-    NON_INTERACTIVE=1
-else
-    NON_INTERACTIVE=0
-fi
-
-if [ "$(id -u)" = "0" ]; then
-    SUDO=""
-else
-    SUDO="sudo"
-fi
-
-log()  { printf "===> %s\n" "$*"; }
-warn() { printf "WARNING: %s\n" "$*" >&2; }
-die()  { printf "ERROR: %s\n" "$*" >&2; exit 1; }
-
-# Prompt with a default; echoes the chosen value on stdout.
-# Reads from /dev/tty so prompts work even when stdin is a pipe (curl | sh).
-# Falls back to the default with -y or when no controlling terminal exists.
-ask() {
-    # ask <prompt> <default>  -> echoes chosen value
-    if [ "$NON_INTERACTIVE" = "1" ]; then
-        printf '%s' "$2"
-        return
+    if [ -n "$port" ]; then
+        echo -n "$1: "
+        curl -sS -o /dev/null \
+            -w 'HTTP %{http_code}\n' \
+            --max-time 5 "http://127.0.0.1:$port/"
+    else
+        echo "$1: No published port"
     fi
-    printf "%s [%s]: " "$1" "$2" > /dev/tty
-    read -r reply < /dev/tty
-    [ -z "$reply" ] && reply="$2"
-    printf '%s' "$reply"
-}
-
-If you have reviewed it, type RUN-OFFICIAL-INSTALLER: 
-
-
-
-Components: stable
-Architectures: $(dpkg --print-architecture)
-Signed-By: /etc/apt/keyrings/docker.asc
-EOF
+done
