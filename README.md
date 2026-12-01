@@ -180,205 +180,111 @@ Trên giao diện, phần `どろぼう` sẽ nằm phía trên `泥棒`. Có th
 
 
 ## Server preparation
-# Machine A deployment kit (Ubuntu 24.04)
+Downloaded official setup script. First 100 lines for review:
+#!/bin/sh
+#
+# Bootstrap a self-hosted Supabase project on Linux (Debian/Ubuntu or RHEL/CentOS/Fedora).
+#
+# What it does:
+#   1. Installs prerequisites: git, openssl, jq, ca-certificates
+#   2. Installs Docker Engine + Compose plugin (if missing)
+#   3. Optionally installs the AWS CLI v2 (--with-aws)
+#   4. Sparse-clones the repo to extract the contents of ./docker
+#   5. Creates a project directory in CWD and copies docker/* into it
+#   6. Records the base version the deployment was set up from (.supabase-version)
+#   7. Prompts for the main URLs and writes them to .env
+#   8. Generates secrets and asymmetric API keys via utils/*.sh
+#
+# Usage:
+#   sh setup.sh                            # interactive
+#   sh setup.sh -y                         # accept defaults, no prompts
+#   sh setup.sh --project-dir my-supabase  # name the project directory
+#   sh setup.sh --skip-deps                # skip system-package installation
+#   sh setup.sh --with-aws                 # also install the AWS CLI v2
+#   sh setup.sh --ref self-hosted/v0.7.0   # clone docker/ from a specific git ref
+#   sh setup.sh --head                     # clone docker/ from HEAD (skip tags)
+#
+#   curl -fsSL <url-to-this-script> | sh   # bootstrap from scratch in CWD
+#
+# By default the docker/ sources are cloned from the latest self-hosted release
+# tag (self-hosted/v*), falling back to the default branch (HEAD) if none exist.
+#
 
-This folder is a preparation kit for the dedicated 24/7 server (Machine A).
-It is designed to be copied to Machine A and run there when you have physical or
-remote access to it.
+set -e
 
-## Safety boundary
+PROJECT_DIR="supabase-project"
+SKIP_DEPS=0
+WITH_AWS=0
+ASSUME_YES=0
+SOURCE_REF=""
+FORCE_HEAD=0
 
-- Nothing in the existing `data/` directory was edited, added, renamed, or deleted.
-- All server/database-related files are isolated under `server/`.
-- No real passwords, API keys, JWT secrets, domain names, or Cloudflare tokens are included.
-- No command in this kit has been run on Machine A. Machine A is not connected to this workspace.
-- The install script asks for explicit confirmation and refuses to overwrite an existing
-  `~/supabase-project` directory.
-- Do not expose Supabase to the public Internet until the environment, firewall, HTTPS,
-  authentication, RLS, and backups have been reviewed.
+print_help() {
+    cat <<EOF
+Usage: setup.sh [options]
 
-## Machine A hardware observed from the user's screenshot
+Options:
+  -p, --project-dir <name>  Name of the project directory (default: supabase-project)
+      --skip-deps           Skip installation of system packages
+      --with-aws            Install the AWS CLI v2
+      --ref <tag|branch>    Clone docker/ from this git ref instead of the
+                            latest self-hosted tag (no HEAD fallback)
+      --head                Clone docker/ from the default branch (HEAD),
+                            skipping self-hosted tag detection
+  -y, --yes                 Non-interactive: accept defaults, no prompts
+  -h, --help                Show this help and exit
+EOF
+}
 
-- Ubuntu 24.04.4 LTS, 64-bit
-- Intel Core i7-14700F
-- 16 GiB RAM
-- NVIDIA GeForce RTX 5060
-- 1.5 TB disk capacity (disk type and free space not yet confirmed)
+while [ $# -gt 0 ]; do
+    case "$1" in
+        -p|--project-dir) PROJECT_DIR="$2"; shift 2 ;;
+        --skip-deps) SKIP_DEPS=1; shift ;;
+        --with-aws) WITH_AWS=1; shift ;;
+        --ref) SOURCE_REF="$2"; shift 2 ;;
+        --head) FORCE_HEAD=1; shift ;;
+        -y|--yes) ASSUME_YES=1; shift ;;
+        -h|--help) print_help; exit 0 ;;
+        *) echo "Unknown option: $1" >&2; print_help; exit 1 ;;
+    esac
+done
 
-This is more than adequate CPU/GPU for the JLPT website. Supabase itself does not need
-the RTX GPU. 16 GiB RAM is a reasonable starting point; monitor memory after deployment.
-Confirm whether the 1.5 TB is SSD/NVMe and check free space before installing.
+# Interactive vs not: -y forces non-interactive; otherwise we're non-interactive
+# when there's no controlling terminal to prompt on (e.g. curl | sh in CI).
+if [ "$ASSUME_YES" = "1" ] || ! ( : < /dev/tty ) 2>/dev/null; then
+    NON_INTERACTIVE=1
+else
+    NON_INTERACTIVE=0
+fi
 
-## Folder contents
+if [ "$(id -u)" = "0" ]; then
+    SUDO=""
+else
+    SUDO="sudo"
+fi
 
-- `migrations/202612010001_initial_platform_schema.sql`
-  Application schema: profiles, user_progress, reports, report_replies, notifications,
-  role helpers, triggers, and RLS policies. It does not import or change question JSON.
-- `scripts/00-machine-preflight.sh`
-  Read-only hardware/OS/network/Docker inventory.
-- `scripts/01-install-supabase.sh`
-  Downloads and displays the official Supabase Linux installer for review, then asks for
-  a second explicit confirmation before running it.
-- `scripts/02-check-supabase.sh`
-  Displays container status.
-- `scripts/03-backup-database.sh`
-  Creates a PostgreSQL custom-format dump after the stack is running.
-- `scripts/04-verify-backup.sh`
-  Verifies a backup checksum.
+log()  { printf "===> %s\n" "$*"; }
+warn() { printf "WARNING: %s\n" "$*" >&2; }
+die()  { printf "ERROR: %s\n" "$*" >&2; exit 1; }
 
-## Recommended sequence on Machine A
+# Prompt with a default; echoes the chosen value on stdout.
+# Reads from /dev/tty so prompts work even when stdin is a pipe (curl | sh).
+# Falls back to the default with -y or when no controlling terminal exists.
+ask() {
+    # ask <prompt> <default>  -> echoes chosen value
+    if [ "$NON_INTERACTIVE" = "1" ]; then
+        printf '%s' "$2"
+        return
+    fi
+    printf "%s [%s]: " "$1" "$2" > /dev/tty
+    read -r reply < /dev/tty
+    [ -z "$reply" ] && reply="$2"
+    printf '%s' "$reply"
+}
 
-### 0. Before installing
+If you have reviewed it, type RUN-OFFICIAL-INSTALLER: 
 
-1. Connect Machine A to the router using Ethernet if possible.
-2. Ensure Ubuntu can receive security updates.
-3. Confirm free disk space with `df -h`.
-4. Confirm the disk is SSD/NVMe if possible (`lsblk -o NAME,ROTA,SIZE,MODEL`).
-5. In BIOS/UEFI, enable "Restore AC Power Loss" / "AC Back" if you want it to power on
-   automatically after a power outage. The exact menu label depends on the ASUS BIOS.
-6. Keep a monitor/keyboard available for initial setup and recovery.
 
-### 1. Transfer this project
-
-Copy the project folder to Machine A using a USB drive, local network share, or a trusted
-private transfer method. Do not send secret files through public repositories or chat.
-
-Open a terminal in the project folder and run:
-
-```bash
-chmod +x server/scripts/*.sh
-./server/scripts/00-machine-preflight.sh
-```
-
-This first script is read-only. Review its output before proceeding.
-
-### 2. Prepare Supabase
-
-Run as your normal Ubuntu user, not root:
-
-```bash
-./server/scripts/01-install-supabase.sh
-```
-
-The script fetches Supabase's official Linux setup script, prints its first 100 lines,
-and requires the phrase `RUN-OFFICIAL-INSTALLER` before executing it. Review the complete
-official script/source and documentation before confirming.
-
-The official setup process creates `~/supabase-project`, installs prerequisites and
-Docker when needed, generates secrets, and asks for public URL/domain settings. It may
-pull a substantial set of container images.
-
-Official documentation:
-https://supabase.com/docs/guides/self-hosting/docker
-
-### 3. Configure before first public launch
-
-- Use a real domain you control for public URLs; do not guess a domain.
-- Use strong unique generated secrets. Never use `.env.example` placeholder values.
-- Keep the generated `.env` private and out of Git.
-- Set a strong Studio username/password.
-- Do not expose the database port or Docker socket to the Internet.
-- Do not publish Supabase Studio publicly without an identity-aware access layer/VPN.
-- Prefer Cloudflare Tunnel or a carefully configured reverse proxy with HTTPS.
-- Restrict admin access with Cloudflare Access or Tailscale; use a separate application
-  Admin role as a second layer.
-- Do not put `SUPABASE_SECRET_KEY`, database passwords, JWT signing secrets, or service
-  role credentials in browser JavaScript.
-
-Do not start public access until these settings are reviewed.
-
-### 4. Start and check the stack
-
-Follow the official guide's start command from `~/supabase-project`. After it is started:
-
-```bash
-cd ~/supabase-project
-docker compose ps
-```
-
-All required containers should report healthy. If not, inspect the relevant logs and fix
-the issue before continuing.
-
-### 5. Apply the application migration
-
-Only after the Supabase stack is healthy:
-
-1. Back up the fresh database first.
-2. Connect using a trusted local database-owner session.
-3. Review `server/migrations/202612010001_initial_platform_schema.sql`.
-4. Apply it once.
-5. Create the first user through Supabase Auth.
-6. Promote that user's UUID to `owner` using the database-owner connection:
-
-```sql
-update public.profiles
-set role = 'owner'
-where id = '<AUTH_USER_UUID>';
-```
-
-Replace the placeholder with the real UUID. Never expose database-owner credentials to
-the browser. Do not allow public signup to set `role`.
-
-### 6. Backups
-
-After the stack is running:
-
-```bash
-./server/scripts/03-backup-database.sh
-```
-
-This creates a database dump under `~/jlpt-server-backups/`. It is not a complete disaster
-recovery plan by itself. Copy backups to a separate physical device or encrypted off-site
-storage. Test restore procedures in a separate test environment.
-
-This script backs up PostgreSQL only. It does not back up Supabase Storage files,
-configuration, `.env`, or the website source. Back those up separately and securely.
-
-### 7. Headless operation
-
-After initial setup and successful remote-access testing:
-
-- Enable Docker at boot (`sudo systemctl enable docker`).
-- Use Docker's restart policies from the official Supabase compose stack.
-- Configure BIOS restore-after-AC-loss.
-- Use Ethernet and preferably a UPS.
-- Test rebooting Machine A and confirm services recover.
-- Only then remove the monitor/keyboard.
-
-Do not disable the desktop environment or change boot targets yet. Ubuntu Desktop can run
-headless; removing GUI components is optional and not needed for this project.
-
-## Network and remote administration design
-
-Recommended public endpoints once a domain exists:
-
-- `study.<your-domain>`: public learning website
-- `api.<your-domain>`: Supabase API
-- `admin.<your-domain>`: custom Admin Dashboard, protected by authentication and
-  Cloudflare Access/Tailscale
-
-Do not create a public hostname for PostgreSQL, SSH, Docker, or Supabase Studio.
-Use a private VPN/SSH path for server maintenance. Cloudflare Tunnel creates an outbound
-connection from Machine A, so it can work behind CGNAT, but public DNS/domain ownership
-and tunnel configuration are still required.
-
-## Things that must wait for Machine A / user-provided details
-
-- Installing Docker and Supabase on the actual PC
-- Generating production secrets
-- Applying the migration to the real database
-- Configuring domain, DNS, and Cloudflare Tunnel
-- Configuring firewall rules safely (need to confirm SSH/VPN access first)
-- Setting up scheduled backup and off-machine backup destination
-- Testing boot recovery and 24/7 operation
-
-## Important warnings
-
-- Never run `reset.sh` on a live server unless you intentionally want to delete Supabase
-  database volumes and storage.
-- Never expose ports 5432, Docker API, or Studio directly to the public Internet.
-- Do not commit `.env`, passwords, private keys, or backup files to Git.
-- Do not rely on one copy of backups stored on the same server.
 
 Components: stable
 Architectures: $(dpkg --print-architecture)
