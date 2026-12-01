@@ -182,3 +182,13 @@ Trên giao diện, phần `どろぼう` sẽ nằm phía trên `泥棒`. Có th
 ## Server preparation
 
 See [SERVER_PREPARATION.md](SERVER_PREPARATION.md) and the SQL migration under `supabase/migrations/`. These are preparation files only; no database has been deployed and the `data/` directory is unchanged.
+
+#Xây docker
+sudo tee /etc/apt/sources.list.d/docker.sources <<EOF
+Types: deb
+URIs: https://download.docker.com/linux/ubuntu
+Suites: $(. /etc/os-release && echo "${UBUNTU_CODENAME:-$VERSION_CODENAME}")
+Components: stable
+Architectures: $(dpkg --print-architecture)
+Signed-By: /etc/apt/keyrings/docker.asc
+EOF
