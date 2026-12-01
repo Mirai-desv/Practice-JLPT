@@ -634,3 +634,152 @@ rt {
 .mixed-grammar-item small {
     font-family: "Noto Sans", "Noto Sans JP", "Segoe UI", sans-serif;
 }
+
+
+/* =========================================================
+   12. Home and section navigation
+   ========================================================= */
+.home-page {
+    min-height: min(720px, calc(100vh - 72px));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 42px;
+    padding: 48px 24px;
+    background:
+        radial-gradient(circle at 15% 15%, #eef1e4 0, transparent 32%),
+        radial-gradient(circle at 85% 85%, #e9eddd 0, transparent 30%);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+}
+.home-brand {
+    text-align: center;
+}
+.home-mark {
+    display: inline-grid;
+    place-items: center;
+    width: 76px;
+    height: 76px;
+    margin-bottom: 12px;
+    color: #fff;
+    background: var(--olive);
+    border-radius: 24px;
+    font: 800 28px "Noto Sans", sans-serif;
+    box-shadow: 0 8px 24px #59633a25;
+}
+.home-eyebrow {
+    margin: 0;
+    color: var(--olive);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+.home-brand h1 {
+    margin: 4px 0;
+    font-size: clamp(36px, 6vw, 56px);
+    letter-spacing: -1.5px;
+}
+.home-description {
+    margin: 8px 0 0;
+    color: var(--muted);
+    font-size: 16px;
+}
+.home-navigation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(220px, 300px));
+    gap: 18px;
+    width: min(100%, 620px);
+}
+.home-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 190px;
+    padding: 24px;
+    color: var(--ink);
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    text-align: left;
+    box-shadow: 0 3px 12px #252a1508;
+    transition: transform .15s, box-shadow .15s, border-color .15s;
+}
+.home-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--olive);
+    box-shadow: 0 10px 26px #252a1512;
+}
+.home-card-icon,
+.vocabulary-empty-icon {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    margin-bottom: 18px;
+    color: var(--olive-dark);
+    background: var(--pale);
+    border-radius: 13px;
+    font-size: 24px;
+    font-weight: 700;
+}
+.home-card-title {
+    font-size: 22px;
+    font-weight: 800;
+}
+.home-card-description {
+    margin-top: 3px;
+    color: var(--muted);
+    font-size: 13px;
+}
+.home-card-arrow {
+    position: absolute;
+    right: 22px;
+    bottom: 20px;
+    color: var(--olive);
+    font-size: 24px;
+}
+.hero-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.vocabulary-empty {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.vocabulary-empty-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 0 12px;
+    font-size: 30px;
+}
+.vocabulary-empty h2 {
+    margin: 0;
+}
+.vocabulary-empty p {
+    margin: 6px 0 0;
+}
+@media (max-width: 560px) {
+    .home-page {
+        min-height: calc(100vh - 32px);
+        gap: 30px;
+        padding: 32px 16px;
+    }
+    .home-navigation {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+    }
+    .home-card {
+        min-height: 150px;
+    }
+    .hero-nav {
+        width: 100%;
+    }
+}

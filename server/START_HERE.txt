@@ -1,0 +1,9 @@
+MACHINE A HANDOFF
+
+1) Read MACHINE_A_DEPLOYMENT.md fully.
+2) Run scripts/00-machine-preflight.sh (read-only).
+3) Review official Supabase Docker self-hosting documentation.
+4) Run scripts/01-install-supabase.sh only after review.
+5) Do not expose services publicly until secrets, HTTPS, access controls, RLS and backups are reviewed.
+
+No files in ../data were changed. No secrets are included.

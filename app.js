@@ -24,17 +24,64 @@ async function load(){
 async function check(response){if(!response.ok)throw new Error(`HTTP ${response.status}: ${response.url}`);return response.json();}
 function renderHome(){
   state.session=null;
+  app.innerHTML=`
+    <section class="home-page">
+      <div class="home-brand">
+        <div class="home-mark">N3</div>
+        <p class="home-eyebrow">JAPANESE LEARNING</p>
+        <h1>JLPT N3</h1>
+        <p class="home-description">Chọn nội dung bạn muốn ôn tập hôm nay.</p>
+      </div>
+      <div class="home-navigation">
+        <button class="home-card" id="go-grammar">
+          <span class="home-card-icon">文</span>
+          <span class="home-card-title">Grammar</span>
+          <span class="home-card-description">Luyện tập ngữ pháp</span>
+          <span class="home-card-arrow">→</span>
+        </button>
+        <button class="home-card" id="go-vocabulary">
+          <span class="home-card-icon">語</span>
+          <span class="home-card-title">Vocabulary</span>
+          <span class="home-card-description">Từ vựng · Coming soon</span>
+          <span class="home-card-arrow">→</span>
+        </button>
+      </div>
+    </section>`;
+  $('#go-grammar').onclick=renderGrammarPage;
+  $('#go-vocabulary').onclick=renderVocabularyPage;
+}
+function renderVocabularyPage(){
+  state.session=null;
+  app.innerHTML=`
+    <header class="hero">
+      <button class="back" id="vocabulary-home">← Trang chủ</button>
+      <div>
+        <p>JLPT N3 · VOCABULARY</p>
+        <h1>Từ vựng</h1>
+        <div class="sub">Nội dung đang được chuẩn bị.</div>
+      </div>
+    </header>
+    <section class="panel vocabulary-empty">
+      <div class="vocabulary-empty-icon">語</div>
+      <h2>Coming soon</h2>
+      <p class="muted">Phần luyện tập từ vựng sẽ được cập nhật sau.</p>
+    </section>`;
+  $('#vocabulary-home').onclick=renderHome;
+}
+function renderGrammarPage(){
+  state.session=null;
   const entries=grammars();
   const total=entries.reduce((n,[id])=>n+(state.selected.has(id)?1:0),0);
   const volumes=[...new Set(entries.map(([,g])=>g.volume).filter(Boolean))];
   app.innerHTML=`
-    <header class="hero"><div class="hero-left"><div class="season">N3</div><div><p>CHẶNG 1 · TẬP 1–${volumes.length||1}</p><h1>Danh sách ngữ pháp</h1><div class="sub">${entries.length} mẫu ngữ pháp · mỗi mẫu có bộ câu hỏi riêng</div></div></div><div class="count">Đã chọn: <b>${total}</b> / ${entries.length}</div></header>
+    <header class="hero"><button class="back" id="grammar-home">⌂ Trang chủ</button><div class="hero-left"><div class="season">N3</div><div><p>CHẶNG 1 · TẬP 1–${volumes.length||1}</p><h1>Danh sách ngữ pháp</h1><div class="sub">${entries.length} mẫu ngữ pháp · mỗi mẫu có bộ câu hỏi riêng</div></div></div><div class="count">Đã chọn: <b>${total}</b> / ${entries.length}</div></header>
     <div class="toolbar"><div class="toolbar-left"><span class="muted">Chọn một mẫu để luyện riêng, hoặc chọn nhiều mẫu để tạo đề.</span></div><div class="toolbar-right"><button class="btn secondary" id="clear">Bỏ chọn</button><button class="btn" id="selected" ${total?'':'disabled'}>Luyện mục đã chọn (${total})</button><button class="btn" id="mixed">Luyện tổng hợp tất cả</button><button class="btn secondary" id="mixed-custom">Luyện trộn cấu trúc</button></div></div>
     <section class="grid">${entries.map(([id,g])=>cardHTML(id,g)).join('')}</section>
     <p class="muted" style="text-align:center;margin:28px 0">Dữ liệu ngữ pháp và câu hỏi được lưu tách riêng trong thư mục <code>data/</code>.</p>`;
+  $('#grammar-home').onclick=renderHome;
   app.querySelectorAll('[data-open]').forEach(el=>el.addEventListener('click',e=>{if(e.target.closest('label'))return;start([el.dataset.open],false)}));
-  app.querySelectorAll('[data-select]').forEach(el=>el.addEventListener('change',()=>{const id=el.dataset.select;el.checked?state.selected.add(id):state.selected.delete(id);renderHome()}));
-  $('#clear').onclick=()=>{state.selected.clear();renderHome()};
+  app.querySelectorAll('[data-select]').forEach(el=>el.addEventListener('change',()=>{const id=el.dataset.select;el.checked?state.selected.add(id):state.selected.delete(id);renderGrammarPage()}));
+  $('#clear').onclick=()=>{state.selected.clear();renderGrammarPage()};
   $('#selected').onclick=()=>start([...state.selected],true);
   $('#mixed').onclick=()=>start(entries.map(([id])=>id),true);
   $('#mixed-custom').onclick=renderMixedSetup;
@@ -83,8 +130,9 @@ function mixedEligibleQuestions(){
 }
 async function renderMixedSetup(){
   state.session=null;
-  app.innerHTML=`<header class="hero"><button class="back" id="mixed-back">←</button><div><p>LUYỆN TẬP TÙY CHỌN</p><h1>Luyện trộn cấu trúc ngữ pháp</h1><div class="sub">Chọn các cấu trúc muốn ôn tập. Chỉ những câu có toàn bộ cấu trúc được chọn mới xuất hiện.</div></div></header><section class="panel"><div class="row"><h2>1. Chọn cấu trúc ngữ pháp</h2><div class="toolbar-right"><button class="btn secondary" id="select-all-grammar">Chọn tất cả</button><button class="btn secondary" id="clear-grammar">Bỏ chọn</button></div></div><input id="grammar-search" class="grammar-search" type="search" placeholder="Tìm cấu trúc ngữ pháp..."/><div id="mixed-grammar-list" class="mixed-grammar-list"><p class="muted">Đang tải dữ liệu câu hỏi…</p></div><p class="muted mixed-data-note">Chỉ sử dụng câu hỏi đã được phân loại cấu trúc ngữ pháp. Các câu chưa phân loại hoặc đang chờ kiểm tra sẽ không được đưa vào đề để tránh gán nhầm.</p></section><section class="panel"><div class="row"><h2>2. Chọn số lượng câu hỏi</h2><div class="available-count" id="available-count">Đang tính số câu…</div></div><div class="count-options" id="count-options"></div><p class="muted" id="count-hint">Chọn cấu trúc ngữ pháp để xem số câu có thể luyện.</p></section><div class="mixed-footer"><button class="btn" id="start-mixed" disabled>Bắt đầu luyện tập</button></div>`;
-  $('#mixed-back').onclick=renderHome;
+  app.innerHTML=`<header class="hero"><div class="hero-nav"><button class="back" id="mixed-back">← Ngữ pháp</button><button class="back" id="mixed-home">⌂ Trang chủ</button></div><div><p>LUYỆN TẬP TÙY CHỌN</p><h1>Luyện trộn cấu trúc ngữ pháp</h1><div class="sub">Chọn các cấu trúc muốn ôn tập. Chỉ những câu có toàn bộ cấu trúc được chọn mới xuất hiện.</div></div></header><section class="panel"><div class="row"><h2>1. Chọn cấu trúc ngữ pháp</h2><div class="toolbar-right"><button class="btn secondary" id="select-all-grammar">Chọn tất cả</button><button class="btn secondary" id="clear-grammar">Bỏ chọn</button></div></div><input id="grammar-search" class="grammar-search" type="search" placeholder="Tìm cấu trúc ngữ pháp..."/><div id="mixed-grammar-list" class="mixed-grammar-list"><p class="muted">Đang tải dữ liệu câu hỏi…</p></div><p class="muted mixed-data-note">Chỉ sử dụng câu hỏi đã được phân loại cấu trúc ngữ pháp. Các câu chưa phân loại hoặc đang chờ kiểm tra sẽ không được đưa vào đề để tránh gán nhầm.</p></section><section class="panel"><div class="row"><h2>2. Chọn số lượng câu hỏi</h2><div class="available-count" id="available-count">Đang tính số câu…</div></div><div class="count-options" id="count-options"></div><p class="muted" id="count-hint">Chọn cấu trúc ngữ pháp để xem số câu có thể luyện.</p></section><div class="mixed-footer"><button class="btn" id="start-mixed" disabled>Bắt đầu luyện tập</button></div>`;
+  $('#mixed-back').onclick=renderGrammarPage;
+  $('#mixed-home').onclick=renderHome;
   try{await loadMixedQuestions();}catch(error){$('#mixed-grammar-list').innerHTML=`<p class="muted">Không tải được dữ liệu câu hỏi: ${esc(error.message)}</p>`;return;}
   const renderList=()=>{
     const term=$('#grammar-search').value.trim().toLocaleLowerCase();
@@ -161,7 +209,7 @@ function renderQuestion(){
 
   app.innerHTML = `
     <header class="hero">
-      <button class="back" id="back">←</button>
+      <div class="hero-nav"><button class="back" id="back">← Ngữ pháp</button><button class="back" id="question-home">⌂ Trang chủ</button></div>
       <div>
         <div class="eyebrow">${esc(g.name)}</div>
         <h1>${esc(g.meaning)}</h1>
@@ -234,7 +282,8 @@ function renderQuestion(){
     </main>
   `;
 
-  $('#back').onclick = renderHome;
+  $('#back').onclick = renderGrammarPage;
+  $('#question-home').onclick = renderHome;
 
   if(!done){
     app.querySelectorAll('.option').forEach(button => {
@@ -261,7 +310,8 @@ function renderQuestion(){
 function renderResult(){
   const s=state.session;let correct=0;
   const rows=s.questions.map((q,i)=>{const answer=q.type===2?q.answerParts[q.starIndex??2]:q.answer;const ok=s.answers[i]===answer;if(ok)correct++;return `<div class="option ${ok?'correct':'wrong'}" style="margin:8px 0"><b>${ok?'✓':'✗'} ${esc((q.grammarIds||[q.grammarId]).map(id=>state.grammar[id]?.name||id).join(' · '))}</b><div>${jp(q.prompt||q.prefix||passageFor(q.passageId))}</div><div class="muted">Đáp án: ${jp(answer)}</div></div>`}).join('');
-  app.innerHTML=`<header class="hero"><div><p>HOÀN THÀNH</p><h1>Kết quả luyện tập</h1><div class="sub">${correct} / ${s.questions.length} câu đúng · ${Math.round(correct/s.questions.length*100)}%</div></div></header><section class="panel"><div class="row"><h2>Chi tiết câu trả lời</h2><button class="back back-result" id="home">← ${s.mixed?'Quay lại luyện trộn cấu trúc':'Quay lại danh sách ngữ pháp'}</button></div>${rows}</section>`;
-  $('#home').onclick=()=>s.mixed?renderMixedSetup():renderHome;
+  app.innerHTML=`<header class="hero"><div><p>HOÀN THÀNH</p><h1>Kết quả luyện tập</h1><div class="sub">${correct} / ${s.questions.length} câu đúng · ${Math.round(correct/s.questions.length*100)}%</div></div></header><section class="panel"><div class="row"><h2>Chi tiết câu trả lời</h2><div class="hero-nav"><button class="back back-result" id="home">← ${s.mixed?'Quay lại luyện trộn cấu trúc':'Quay lại danh sách ngữ pháp'}</button><button class="back" id="result-home">⌂ Trang chủ</button></div></div>${rows}</section>`;
+  $('#home').onclick=()=>s.mixed?renderMixedSetup():renderGrammarPage;
+  $('#result-home').onclick=renderHome;
 }
 load().catch(error=>{app.innerHTML=`<section class="panel"><h1>Không tải được dữ liệu</h1><p>${esc(error.message)}</p><p>Hãy chạy ứng dụng bằng local server: <code>python -m http.server 8000</code>, sau đó mở <code>http://localhost:8000</code>.</p></section>`});

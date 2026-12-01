@@ -177,3 +177,8 @@ Không mở trực tiếp `index.html` bằng `file://`, vì trình duyệt có 
 ```
 
 Trên giao diện, phần `どろぼう` sẽ nằm phía trên `泥棒`. Có thể dùng trong `name`, `example`, `prompt`, `options`, `explanation`, `translation` và nội dung passage. Chỉ những chỗ được ghi rõ bằng `漢字《かな》` mới có furigana; ứng dụng không tự đoán cách đọc kanji vì một chữ có thể có nhiều cách đọc tùy ngữ cảnh.
+
+
+## Server preparation
+
+See [SERVER_PREPARATION.md](SERVER_PREPARATION.md) and the SQL migration under `supabase/migrations/`. These are preparation files only; no database has been deployed and the `data/` directory is unchanged.
