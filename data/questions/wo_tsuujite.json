@@ -1,0 +1,20 @@
+[
+  {
+    "id": "21_q013",
+    "type": 1,
+    "exam": 21,
+    "number": 13,
+    "grammarId": "wo_tsuujite",
+    "prompt": "私はその事をテレビのニュース（　　　）、知りました。",
+    "options": [
+      "によると",
+      "によれば",
+      "を通じて",
+      "に通じて"
+    ],
+    "answer": "を通じて",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～を通じて.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

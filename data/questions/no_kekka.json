@@ -1,0 +1,20 @@
+[
+  {
+    "id": "12_q006",
+    "type": 1,
+    "exam": 12,
+    "number": 6,
+    "grammarId": "no_kekka",
+    "prompt": "実《じっ》験《けん》 （　　　）、この回《かい》転《てん》しながら移《い》動《どう》する自動掃《そう》除《じ》機《き》は実《じつ》用《よう》化《か》が可《か》能《のう》と判《はん》断《だん》された。",
+    "options": [
+      "する",
+      "の結果",
+      "している結果",
+      "し結果"
+    ],
+    "answer": "の結果",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～の結果.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

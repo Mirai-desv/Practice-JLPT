@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "11_q011",
+    "type": 1,
+    "exam": 11,
+    "number": 11,
+    "grammarId": "ni_chigainai",
+    "prompt": "あの人は英語で人と話しているときにも、ときどき「はい、はい」と言っている。きっと日本人（　　　）。",
+    "options": [
+      "だけしかない",
+      "だけでもない",
+      "に決まっている",
+      "に決めている"
+    ],
+    "answer": "に決まっている",
+    "source": "PDF",
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
+  },
+  {
+    "id": "15_q011",
+    "type": 1,
+    "exam": 15,
+    "number": 11,
+    "grammarId": "ni_chigainai",
+    "prompt": "ミルクの入れ物をガラスから紙《かみ》製《せい》に換《か》えたのは経《けい》済《ざい》性《せい》を考えたからに（　　　）。",
+    "options": [
+      "しかない",
+      "よりない",
+      "違いない",
+      "限りない"
+    ],
+    "answer": "違いない",
+    "source": "PDF",
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
+  }
+]

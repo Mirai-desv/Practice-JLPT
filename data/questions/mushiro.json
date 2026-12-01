@@ -5,7 +5,7 @@
     "exam": 10,
     "number": 6,
     "grammarId": "mushiro",
-    "prompt": "古いスタイルのものを\nも\n模\nほう\n倣\nするぐらいなら（　　　）、新\nしく\nせっ\n設\nけい\n計\nしたほうがいいんだ。",
+    "prompt": "古いスタイルのものを模《も》倣《ほう》するぐらいなら（　　　）、新しく設《せっ》計《けい》したほうがいいんだ。",
     "options": [
       "これほど",
       "それほど",
@@ -14,6 +14,7 @@
     ],
     "answer": "むしろ",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu むしろ"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   }
 ]

@@ -5,7 +5,7 @@
     "exam": 17,
     "number": 12,
     "grammarId": "ni_totte",
-    "prompt": "私（　　　）一番楽しいのは友達と一緒におしゃべりをして\nいるときだ。",
+    "prompt": "私（　　　）一番楽しいのは友達と一緒におしゃべりをしているときだ。",
     "options": [
       "にとって",
       "に対して",
@@ -14,6 +14,7 @@
     ],
     "answer": "にとって",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu にとって"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   }
 ]

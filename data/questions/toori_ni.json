@@ -1,0 +1,20 @@
+[
+  {
+    "id": "22_q009",
+    "type": 1,
+    "exam": 22,
+    "number": 9,
+    "grammarId": "toori_ni",
+    "prompt": "黒《こく》板《ばん》に描《か》いた（　　　）描いてみてください。",
+    "options": [
+      "うえに",
+      "とおりに",
+      "ばかりで",
+      "だけでなく"
+    ],
+    "answer": "とおりに",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～とおりに.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

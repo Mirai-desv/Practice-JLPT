@@ -1,0 +1,20 @@
+[
+  {
+    "id": "11_q011",
+    "type": 1,
+    "exam": 11,
+    "number": 11,
+    "grammarId": "ni_kimatteiru",
+    "prompt": "あの人は英語で人と話しているときにも、ときどき「はい、 はい」と言っている。きっと日本人（　　　）。",
+    "options": [
+      "だけしかない",
+      "だけでもない",
+      "に決まっている",
+      "に決めている"
+    ],
+    "answer": "に決まっている",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～に決まっている.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

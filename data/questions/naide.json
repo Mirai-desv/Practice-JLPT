@@ -1,28 +1,11 @@
 [
   {
-    "id": "11_q023",
-    "type": 3,
-    "exam": 11,
-    "number": 23,
-    "grammarId": "naide",
-    "options": [
-      "減っていってもしかたがありません",
-      "減るかどうか分かりません",
-      "増え続けていくにちがいありません",
-      "増えてくるのではないでしょうか"
-    ],
-    "answer": "増えてくるのではないでしょうか",
-    "source": "PDF",
-    "passageId": "p011",
-    "classificationNote": "Đáp án chứa mẫu ないで"
-  },
-  {
     "id": "13_q008",
     "type": 1,
     "exam": 13,
     "number": 8,
     "grammarId": "naide",
-    "prompt": "A：たいていの\nじょ\n女\nせい\n性\nは自分の\nねん\n年\nれい\n齢\nを書き（　　　）と言っ\nている。\nB：というのは、自分の年齢を人に知られたくないということ\nだね。",
+    "prompt": "A：たいていの女《じょ》性《せい》は自分の年《ねん》齢《れい》を書き（　　　）と言っている。B：というのは、自分の年齢を人に知られたくないということだね。",
     "options": [
       "入れてもいい気持ちだ",
       "入れない予定だ",
@@ -31,7 +14,9 @@
     ],
     "answer": "入れないでほしい",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ないで"
+    "meaning": "A: Hầu hết phụ nữ đều nói rằng họ không muốn người khác ghi tuổi của mình. B: Ý là họ không muốn người khác biết tuổi của mình, đúng không?",
+    "explanation": "「Vないでほしい」diễn tả mong muốn người khác đừng làm một việc. 入れないでほしい = mong đừng ghi/điền vào.",
+    "annotationStatus": "completed"
   },
   {
     "id": "18_q008",
@@ -39,7 +24,7 @@
     "exam": 18,
     "number": 8,
     "grammarId": "naide",
-    "prompt": "子供に\nた\n足\nし\nざん\n算\nと\nひ\n引\nき\nざん\n算\nを（　　　）、いきなり\nか\n掛\nけ\nざん\n算\n、\nわ\n割\nり\nざん\n算\nをさせても、それは無理よ。",
+    "prompt": "子供に足《た》し算《ざん》と引《ひ》き算《ざん》を（　　　）、いきなり掛《か》け算《ざん》、割《わ》り算《ざん》をさせても、それは無理よ。",
     "options": [
       "させてみてから",
       "させてもみないで",
@@ -48,23 +33,8 @@
     ],
     "answer": "させてもみないで",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ないで"
-  },
-  {
-    "id": "20_q023",
-    "type": 3,
-    "exam": 20,
-    "number": 23,
-    "grammarId": "naide",
-    "options": [
-      "とは言わないでしょうか",
-      "とは思わないでください",
-      "と思わずにはいられない",
-      "と言うしかない"
-    ],
-    "answer": "とは思わないでください",
-    "source": "PDF",
-    "passageId": "p020",
-    "classificationNote": "Đáp án chứa mẫu ないで"
+    "meaning": "Nếu còn chưa cho trẻ thử làm phép cộng và phép trừ mà đã bắt chúng làm phép nhân và phép chia ngay thì thật quá sức.",
+    "explanation": "「Vさせてもみないで」gồm 使役形＋てみる＋ないで: chưa cho thử làm việc đơn giản mà đã yêu cầu việc khó hơn. Câu nhấn mạnh trình tự không hợp lý.",
+    "annotationStatus": "completed"
   }
 ]

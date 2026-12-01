@@ -1,0 +1,20 @@
+[
+  {
+    "id": "10_q007",
+    "type": 1,
+    "exam": 10,
+    "number": 7,
+    "grammarId": "no_dewa_nai_darouka",
+    "prompt": "A：21 世《せい》紀《き》には、これまでの先《せん》進《しん》諸《しょ》国《こく》のかわりに、中国が世《せ》界《かい》をリードするようになる（　　　）と思う。\nB：きっとそうなるに決まっている。GDPからして、中国はもう世界の第二経済大国となり、そのうちにアメリカを越えるだろう。",
+    "options": [
+      "のではないだろうか",
+      "とはいえないだろう",
+      "のではあるだろうか",
+      "とはかぎらないだろう"
+    ],
+    "answer": "のではないだろうか",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～のではないだろうか.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

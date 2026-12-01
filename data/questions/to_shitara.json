@@ -1,11 +1,29 @@
 [
   {
+    "id": "04_q010",
+    "type": 1,
+    "exam": 4,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "私が出かけよう（　　　）、友達が訪《たず》ねてきた。",
+    "options": [
+      "としても",
+      "としたところへ",
+      "とすれば",
+      "とすることは"
+    ],
+    "answer": "としたところへ",
+    "source": "PDF",
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
+  },
+  {
     "id": "10_q008",
     "type": 1,
     "exam": 10,
     "number": 8,
-    "grammarId": "to_shitara",
-    "prompt": "日本語を毎日勉強する（　　　）、1年ぐらいで日常会話がで\nきるはずだ。",
+    "grammarId": "ba",
+    "prompt": "日本語を毎日勉強する（　　　）、1年ぐらいで日常会話ができるはずだ。",
     "options": [
       "としても",
       "かぎりで",
@@ -14,6 +32,25 @@
     ],
     "answer": "とすれば",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu とすれば"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
+  },
+  {
+    "id": "11_q010",
+    "type": 1,
+    "exam": 11,
+    "number": 10,
+    "grammarId": "unclassified",
+    "prompt": "A：夏休みにぼくも旅行に行きますよ。B：そうですか。君も（　　　）、いつ出《しゅっ》発《ぱつ》しますか。",
+    "options": [
+      "行っていたら",
+      "行くとすると",
+      "行っていては",
+      "行くようでは"
+    ],
+    "answer": "行くとすると",
+    "source": "PDF",
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   }
 ]

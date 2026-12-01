@@ -1,0 +1,20 @@
+[
+  {
+    "id": "12_q010",
+    "type": 1,
+    "exam": 12,
+    "number": 10,
+    "grammarId": "to_douji_ni",
+    "prompt": "係《かかり》員《いん》によって合《ごう》格《がく》者《しゃ》氏《し》名《めい》が発《はっ》表《ぴょう》される（　　　） 応《おう》募《ぼ》者《しゃ》の表《ひょう》情《じょう》が固《かた》くなった。",
+    "options": [
+      "ついでに",
+      "きっかけで",
+      "と同時に",
+      "とは別に"
+    ],
+    "answer": "と同時に",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～と同時に.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

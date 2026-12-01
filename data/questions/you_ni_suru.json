@@ -5,7 +5,7 @@
     "exam": 3,
     "number": 13,
     "grammarId": "you_ni_suru",
-    "prompt": "げん\n玄\nかん\n関\nにね、\nうん\n運\nどう\n動\nぐつ\n靴\nと\nぼう\n帽\nし\n子\nを置いておくんですよ。おじい\nちゃんが\nき\n気\nが\nむ\n向\nいたとき、散歩に（　　　）んですよ。",
+    "prompt": "玄《げん》関《かん》にね、 運《うん》動《どう》靴《ぐつ》と帽《ぼう》子《し》を置いておくんですよ。おじいちゃんが気《き》が向《む》いたとき、散歩に（　　　）んですよ。",
     "options": [
       "出られるようにしておく",
       "出るようにしておく",
@@ -14,6 +14,9 @@
     ],
     "answer": "出られるようにしておく",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ようにして"
+    "classificationNote": "Đáp án chứa mẫu ようにして",
+    "meaning": "Ở lối vào, người ta để sẵn giày thể thao và mũ. Để khi ông muốn thì có thể đi dạo.",
+    "explanation": "「Vる／可能形＋ようにしておく」diễn tả việc chuẩn bị hoặc sắp xếp trước để một việc có thể xảy ra. Ở đây 出られるようにしておく nghĩa là chuẩn bị sẵn để ông có thể đi ra ngoài.",
+    "annotationStatus": "completed"
   }
 ]

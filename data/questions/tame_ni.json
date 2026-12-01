@@ -5,7 +5,7 @@
     "exam": 5,
     "number": 4,
     "grammarId": "tame_ni",
-    "prompt": "コンピュータを\nふ\n普\nきゅう\n及\nさせる（　　　）、誰でも買えるよう\nな\nね\n値\nだん\n段\nが\nか\n欠\nかせない。",
+    "prompt": "コンピュータを普《ふ》及《きゅう》させる（　　　）、誰でも買えるような値《ね》段《だん》が欠《か》かせない。",
     "options": [
       "ためには",
       "ためでは",
@@ -14,23 +14,31 @@
     ],
     "answer": "ためには",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ために"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   },
   {
-    "id": "19_q023",
-    "type": 3,
-    "exam": 19,
-    "number": 23,
+    "id": "22_q016",
+    "type": 2,
+    "exam": 22,
+    "number": 16,
     "grammarId": "tame_ni",
-    "options": [
-      "なくては",
-      "あっては",
-      "ないもので",
-      "あるために"
+    "prefix": "N3試験を　______　______　_____　　★　　勉強しています。",
+    "parts": [
+      "通《かよ》って",
+      "受《う》ける",
+      "ために",
+      "夜《や》間《かん》学《がっ》校《こう》に"
     ],
-    "answer": "あるために",
+    "answerParts": [
+      "受《う》ける",
+      "ために",
+      "夜《や》間《かん》学《がっ》校《こう》に",
+      "通《かよ》って"
+    ],
+    "starIndex": 3,
     "source": "PDF",
-    "passageId": "p019",
-    "classificationNote": "Đáp án chứa mẫu ために"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   }
 ]

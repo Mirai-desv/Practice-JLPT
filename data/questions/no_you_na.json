@@ -1,5 +1,24 @@
 [
   {
+    "id": "06_q013",
+    "type": 1,
+    "exam": 6,
+    "number": 13,
+    "grammarId": "you",
+    "prompt": "これは虫《むし》の（　　　）見えるけど、虫ではなく、植《しょく》物《ぶつ》の一《いっ》種《しゅ》である。",
+    "options": [
+      "とおりで",
+      "とおりに",
+      "ようで",
+      "ように"
+    ],
+    "answer": "ように",
+    "source": "PDF",
+    "meaning": "Trông nó giống côn trùng, nhưng không phải côn trùng mà là một loài thực vật.",
+    "explanation": "「Nのように見える」diễn tả vẻ ngoài/cảm giác nhìn có vẻ giống như…; 見える là “trông thấy/có vẻ”.",
+    "annotationStatus": "completed"
+  },
+  {
     "id": "07_q022",
     "type": 3,
     "exam": 7,
@@ -13,24 +32,31 @@
     ],
     "answer": "かのようだった",
     "source": "PDF",
-    "passageId": "p007",
-    "classificationNote": "Đáp án chứa mẫu かのよう"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   },
   {
-    "id": "16_q006",
-    "type": 1,
-    "exam": 16,
-    "number": 6,
+    "id": "13_q016",
+    "type": 2,
+    "exam": 13,
+    "number": 16,
     "grammarId": "no_you_na",
-    "prompt": "A：その\nし\n仕\nごと\n事\nは（　　　）したらいいですか。\nB：さあ、どうやればいいか私にも分かりませんけれど。",
-    "options": [
-      "どういって",
-      "どれほど",
-      "どれぐらい",
-      "どのように"
+    "prefix": "あなたの　_____　　★　　_____　_____　ためにがんばります。",
+    "parts": [
+      "人《ひと》に",
+      "ような",
+      "優《ゆう》秀《しゅう》な",
+      "なる"
     ],
-    "answer": "どのように",
+    "answerParts": [
+      "ような",
+      "優《ゆう》秀《しゅう》な",
+      "人《ひと》に",
+      "なる"
+    ],
+    "starIndex": 1,
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu のように"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   }
 ]

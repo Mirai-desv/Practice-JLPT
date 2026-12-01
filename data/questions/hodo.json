@@ -1,28 +1,11 @@
 [
   {
-    "id": "02_q024",
-    "type": 3,
-    "exam": 2,
-    "number": 24,
-    "grammarId": "hodo",
-    "options": [
-      "できるぐらい",
-      "できないほど",
-      "にしても",
-      "にしなくても"
-    ],
-    "answer": "できないほど",
-    "source": "PDF",
-    "passageId": "p002",
-    "classificationNote": "Đáp án chứa mẫu ほど"
-  },
-  {
     "id": "11_q013",
     "type": 1,
     "exam": 11,
     "number": 13,
-    "grammarId": "hodo",
-    "prompt": "しゅう\n収\nにゅう\n入\nが増えれば、\nぜい\n税\nきん\n金\nも増えるわけですから、\nじっ\n実\nしつ\n質\nしょ\n所\nとく\n得\nは（　　　）。",
+    "grammarId": "ba",
+    "prompt": "収《しゅう》入《にゅう》が増えれば、税《ぜい》金《きん》も増えるわけですから、実《じっ》質《しつ》所《しょ》得《とく》は（　　　）。",
     "options": [
       "あまり多くてはいけません",
       "少し多くならずにはいられません",
@@ -31,15 +14,17 @@
     ],
     "answer": "さほど多くなりません",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ほど"
+    "meaning": "Thu nhập tăng thì thuế cũng tăng, vì vậy thu nhập thực tế không tăng nhiều đến thế.",
+    "explanation": "「さほど～ない」nghĩa là “không … đến thế/không nhiều lắm”, thường đi với phủ định. 多くなりません = không tăng nhiều.",
+    "annotationStatus": "completed"
   },
   {
     "id": "12_q003",
     "type": 1,
     "exam": 12,
     "number": 3,
-    "grammarId": "hodo",
-    "prompt": "じつ\n実\nはあの人は人に（　　　）\nえら\n偉\nい人間ではない。",
+    "grammarId": "ba",
+    "prompt": "実《じつ》はあの人は人に（　　　）偉《えら》い人間ではない。",
     "options": [
       "言いたいだけ",
       "言いたいほど",
@@ -48,15 +33,17 @@
     ],
     "answer": "言われているほど",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ほど"
+    "meaning": "Thực ra người đó không tài giỏi đến mức như mọi người vẫn nói.",
+    "explanation": "「～ほど」dùng để nêu mức độ; 「言われているほど～ない」nghĩa là “không … đến mức người ta vẫn nói”.",
+    "annotationStatus": "completed"
   },
   {
     "id": "13_q009",
     "type": 1,
     "exam": 13,
     "number": 9,
-    "grammarId": "hodo",
-    "prompt": "A：\nかお\n顔\nいろ\n色\nが悪いね。病気じゃない？\nB：いや、病気っていう（　　　）じゃないけど、ちょっと\nい\n胃\nの\nちょう\n調\nし\n子\nが悪いんだ。",
+    "grammarId": "ba",
+    "prompt": "A：顔《かお》色《いろ》が悪いね。病気じゃない？B：いや、病気っていう（　　　）じゃないけど、ちょっと胃《い》の調《ちょう》子《し》が悪いんだ。",
     "options": [
       "ぐらい",
       "ばかり",
@@ -65,15 +52,16 @@
     ],
     "answer": "ほど",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ほど"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   },
   {
     "id": "14_q003",
     "type": 1,
     "exam": 14,
     "number": 3,
-    "grammarId": "hodo",
-    "prompt": "そんなに\nあやま\n謝\nる（　　　）から、気にしないでください。",
+    "grammarId": "ba",
+    "prompt": "そんなに謝《あやま》る（　　　）から、気にしないでください。",
     "options": [
       "わけのことでもない",
       "ほどのことでもない",
@@ -82,15 +70,16 @@
     ],
     "answer": "ほどのことでもない",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ほど"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   },
   {
     "id": "15_q003",
     "type": 1,
     "exam": 15,
     "number": 3,
-    "grammarId": "hodo",
-    "prompt": "物の\nたい\n体\nせき\n積\nが多く、\nじゅう\n重\nりょう\n量\nが（　　　）\nか\n価\nち\n値\nが高いのは\nとう\n当\nぜん\n然\nだ。ダイヤモンドがその\nてん\n典\nけい\n型\nだ。",
+    "grammarId": "ba",
+    "prompt": "物の体《たい》積《せき》が多く、重《じゅう》量《りょう》が（　　　）価《か》値《ち》が高いのは当《とう》然《ぜん》だ。ダイヤモンドがその典《てん》型《けい》だ。",
     "options": [
       "軽いぐらい",
       "重いぐらい",
@@ -99,15 +88,16 @@
     ],
     "answer": "重いほど",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ほど"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   },
   {
     "id": "17_q007",
     "type": 1,
     "exam": 17,
     "number": 7,
-    "grammarId": "hodo",
-    "prompt": "東京の家は高いとは聞いていたが、（　　　）とは思っていな\nかった。",
+    "grammarId": "ba",
+    "prompt": "東京の家は高いとは聞いていたが、（　　　）とは思っていなかった。",
     "options": [
       "これほど",
       "このようだ",
@@ -116,15 +106,16 @@
     ],
     "answer": "これほど",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ほど"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   },
   {
     "id": "18_q006",
     "type": 1,
     "exam": 18,
     "number": 6,
-    "grammarId": "hodo",
-    "prompt": "A：料理がお上手ですね。\nB：いいえ、（　　　）。奥様のほうがわたくしよりずっと\n上手ですよ。",
+    "grammarId": "ba",
+    "prompt": "A：料理がお上手ですね。B：いいえ、（　　　）。奥様上手《のほうがわたくしよりずっと》ですよ。",
     "options": [
       "それほどでもおりません",
       "それほどでもありません",
@@ -133,6 +124,7 @@
     ],
     "answer": "それほどでもありません",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ほど"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   }
 ]

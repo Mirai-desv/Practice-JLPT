@@ -1,0 +1,20 @@
+[
+  {
+    "id": "03_q005",
+    "type": 1,
+    "exam": 3,
+    "number": 5,
+    "grammarId": "kake",
+    "prompt": "ベッドの横《よこ》に読み（　　　）の本が広《ひろ》げられていた。",
+    "options": [
+      "ながら",
+      "がち",
+      "かけ",
+      "むき"
+    ],
+    "answer": "かけ",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～かけ.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

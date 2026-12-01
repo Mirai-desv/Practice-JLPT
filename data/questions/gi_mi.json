@@ -1,0 +1,20 @@
+[
+  {
+    "id": "04_q006",
+    "type": 1,
+    "exam": 4,
+    "number": 6,
+    "grammarId": "gi_mi",
+    "prompt": "A：今日はどうして野菜ばかり食べているのですか。\nB：最近、どうも太《ふと》り（　　　）なので、ダイエットしようと思っているのです。",
+    "options": [
+      "っぽさ",
+      "むき",
+      "ぎみ",
+      "がち"
+    ],
+    "answer": "ぎみ",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～気味（ぎみ）.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

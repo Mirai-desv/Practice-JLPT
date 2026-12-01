@@ -5,7 +5,7 @@
     "exam": 1,
     "number": 5,
     "grammarId": "okage",
-    "prompt": "経済\nせい\n成\nちょう\n長\n（　　　）、国民の生活も\nゆた\n豊\nかになった。",
+    "prompt": "経済成《せい》長《ちょう》（　　　）、国民の生活も豊《ゆた》かになった。",
     "options": [
       "のために",
       "のおかげで",
@@ -14,6 +14,7 @@
     ],
     "answer": "のおかげで",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu おかげで"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   }
 ]

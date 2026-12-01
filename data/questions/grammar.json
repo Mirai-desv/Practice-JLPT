@@ -910,5 +910,213 @@
     "description": "Phủ định một phần/đính chính kết luận.",
     "source": "TỔNG HỢP NGỮ PHÁP TIẾNG NHẬT N3",
     "sourcePageRange": "Mục lục trang 1–6; phần giải thích theo mục lục"
+  },
+  "koto_wa_nai": {
+    "name": "～ことはない",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Không cần phải ~ / không có chuyện ~",
+    "description": "Diễn tả việc không cần thiết phải làm hoặc phủ định khả năng/sự việc tùy ngữ cảnh.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "te_wa": {
+    "name": "～ては",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Nếu cứ ~ thì (kết quả không tốt)",
+    "description": "Diễn tả điều kiện dẫn đến kết quả không mong muốn; thường đi với câu cảnh báo.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "to_iu_koto_wa": {
+    "name": "～ということは",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Điều đó có nghĩa là ~",
+    "description": "Dùng một sự việc làm căn cứ để suy luận hoặc diễn giải kết luận.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "sai_ni": {
+    "name": "～際に",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Khi / nhân dịp ~",
+    "description": "Cách nói trang trọng chỉ thời điểm thực hiện một hành động.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "kake": {
+    "name": "～かけ",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Đang làm dở ~",
+    "description": "Diễn tả hành động đã bắt đầu nhưng chưa hoàn thành.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "to_iu_dake_de": {
+    "name": "～というだけで",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Chỉ vì ~",
+    "description": "Nêu một lý do đơn thuần dẫn đến kết quả hoặc đánh giá.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "gi_mi": {
+    "name": "～気味（ぎみ）",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Có vẻ hơi ~ / có xu hướng ~",
+    "description": "Diễn tả trạng thái hơi nghiêng về một tình trạng, thường mang sắc thái không tích cực.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "to_shita_tokoro": {
+    "name": "～としたところ",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Vừa định ~ thì ~",
+    "description": "Diễn tả thời điểm ngay khi chuẩn bị làm một việc thì sự việc khác xảy ra.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "to_iu_wake_dewa_nai": {
+    "name": "～というわけではない",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Không có nghĩa là ~",
+    "description": "Phủ định một cách hiểu hoặc kết luận tuyệt đối.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "to_itta": {
+    "name": "～といった",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Như là ~",
+    "description": "Đưa ra ví dụ tiêu biểu hoặc liệt kê đại diện.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "ka_to_ieba": {
+    "name": "～かと言えば",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Nếu hỏi có phải ~ không thì…",
+    "description": "Dùng khi nêu nhận định có sắc thái đối chiếu hoặc không hoàn toàn đồng ý.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "no_dewa_nai_darouka": {
+    "name": "～のではないだろうか",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Có lẽ là ~ / chẳng phải là ~ sao",
+    "description": "Diễn tả suy đoán hoặc ý kiến một cách dè dặt.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "ni_kimatteiru": {
+    "name": "～に決まっている",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Chắc chắn là ~",
+    "description": "Khẳng định mạnh phán đoán của người nói.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "ue_de": {
+    "name": "～上で",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Sau khi ~ / trong việc ~",
+    "description": "Chỉ trình tự sau khi hoàn tất hành động hoặc phương diện/điều kiện cần thiết.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "kara_to_itte": {
+    "name": "～からといって",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Dù chỉ vì ~ thì cũng không có nghĩa là ~",
+    "description": "Phủ định kết luận đơn giản dựa trên một lý do.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "to_douji_ni": {
+    "name": "～と同時に",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Đồng thời với ~",
+    "description": "Diễn tả hai sự việc xảy ra cùng lúc hoặc một sự việc kéo theo sự việc khác.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "no_kekka": {
+    "name": "～の結果",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Kết quả của ~",
+    "description": "Danh từ hóa sự việc làm nguyên nhân dẫn đến kết quả.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "sei_de": {
+    "name": "～せいで",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Tại vì ~ (kết quả xấu)",
+    "description": "Nêu nguyên nhân dẫn đến kết quả không mong muốn.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "mono_wa": {
+    "name": "～ものは",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Cái gọi là ~ / ~ thì…",
+    "description": "Dùng trong cách diễn đạt khái quát; cần xét ngữ cảnh cụ thể.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "to_ka_iu": {
+    "name": "～とかいう",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Cái gọi là ~ / ~ gì đó",
+    "description": "Dẫn tên gọi hoặc cách gọi với sắc thái không xác định/khẩu ngữ.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "kawari_ni": {
+    "name": "～かわりに",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Thay vì ~ / đổi lại ~",
+    "description": "Diễn tả sự thay thế hoặc quan hệ trao đổi/bù đắp.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "to_wa_betsu_ni": {
+    "name": "～とは別に",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Ngoài ~ ra / tách biệt với ~",
+    "description": "Chỉ một đối tượng/sự việc riêng biệt với điều vừa nêu.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "wo_tsuujite": {
+    "name": "～を通じて",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Thông qua ~ / suốt ~",
+    "description": "Diễn tả phương tiện trung gian hoặc khoảng thời gian kéo dài.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "mono_dakara": {
+    "name": "～ものだから",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Bởi vì ~",
+    "description": "Nêu nguyên nhân mang tính giải thích, thường dùng để biện minh.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "uchi_wa": {
+    "name": "～うちは",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Trong khi / chừng nào còn ~",
+    "description": "Diễn tả khoảng thời gian một trạng thái còn tiếp diễn.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
+  },
+  "toori_ni": {
+    "name": "～とおりに",
+    "category": "Ngữ pháp N3 bổ sung",
+    "meaning": "Theo đúng như ~",
+    "description": "Diễn tả hành động thực hiện đúng theo mẫu, chỉ dẫn hoặc dự đoán.",
+    "source": "Bổ sung qua rà soát câu hỏi trong ngân hàng đề N3",
+    "sourcePageRange": "Chưa có số trang nguồn riêng"
   }
 }

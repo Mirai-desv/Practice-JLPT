@@ -1,11 +1,54 @@
 [
   {
+    "id": "08_q004",
+    "type": 1,
+    "exam": 8,
+    "number": 4,
+    "grammarId": "ni_yotte",
+    "prompt": "あの人の作《さく》品《ひん》が注《ちゅう》目《もく》され始めた原因は、テレビのコマーシャルによって情《じょう》報《ほう》が全国に伝《つた》わった（　　　）。",
+    "options": [
+      "なんなのでだろう",
+      "なんだからだろう",
+      "のでであろう",
+      "からであろう"
+    ],
+    "answer": "からであろう",
+    "source": "PDF",
+    "meaning": "Nguyên nhân tác phẩm của người đó bắt đầu được chú ý có lẽ là vì thông tin đã được truyền đi khắp cả nước nhờ quảng cáo trên truyền hình.",
+    "explanation": "「からであろう」nêu nguyên nhân mang sắc thái suy đoán, tương đương “có lẽ là vì…”. 「によって」ở đây chỉ phương tiện/nguyên nhân trung gian: nhờ quảng cáo.",
+    "annotationStatus": "completed"
+  },
+  {
+    "id": "08_q018",
+    "type": 2,
+    "exam": 8,
+    "number": 18,
+    "grammarId": "ni_yotte",
+    "prefix": "室《しつ》内《ない》の気《き》温《おん》や湿《しつ》度《ど》が高いか　　★　　_____　______　_____　に差《さ》が出る。",
+    "parts": [
+      "できあがり",
+      "漬《つけ》物《もの》の",
+      "によって",
+      "低いか"
+    ],
+    "answerParts": [
+      "低《ひく》いか",
+      "によって",
+      "漬《つけ》物《もの》の",
+      "できあがり"
+    ],
+    "starIndex": 0,
+    "source": "PDF",
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
+  },
+  {
     "id": "09_q005",
     "type": 1,
     "exam": 9,
     "number": 5,
     "grammarId": "ni_yotte",
-    "prompt": "ちん\n賃\nぎん\n金\n上げをしようとするときは、\nしょく\n職\nいん\n員\nが男か女か（　　　\n）\nちが\n違\nった\nき\n基\nじゅん\n準\nを取るべきではない。",
+    "prompt": "賃《ちん》金《ぎん》上げをしようとするときは、職《しょく》員《いん》が男か女か（　　　）違《ちが》った基《き》準《じゅん》を取るべきではない。",
     "options": [
       "に分けて",
       "にして",
@@ -14,24 +57,33 @@
     ],
     "answer": "によって",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu によって"
+    "meaning": "Khi muốn tăng lương, không nên đặt ra tiêu chuẩn khác nhau tùy theo nhân viên là nam hay nữ.",
+    "explanation": "「Nによって」diễn tả sự khác biệt tùy theo đối tượng/điều kiện. Ở đây giới tính là căn cứ làm thay đổi tiêu chuẩn.",
+    "annotationStatus": "completed"
   },
   {
-    "id": "16_q021",
-    "type": 3,
-    "exam": 16,
-    "number": 21,
+    "id": "09_q020",
+    "type": 2,
+    "exam": 9,
+    "number": 20,
     "grammarId": "ni_yotte",
-    "options": [
+    "prefix": "今、車の　______　______　_____　　★　　自《じ》家《か》用《よう》車《しゃ》同《どう》士《し》の衝《しょう》突《とつ》事《じ》故《こ》は減《げん》少《しょう》している。",
+    "parts": [
       "によって",
-      "によったら",
-      "によれば",
-      "によると"
+      "センサー",
+      "機《き》能《のう》の",
+      "進《しん》歩《ぽ》"
     ],
-    "answer": "によって",
+    "answerParts": [
+      "センサー",
+      "機《き》能《のう》の",
+      "進《しん》歩《ぽ》",
+      "によって"
+    ],
+    "starIndex": 3,
     "source": "PDF",
-    "passageId": "p016",
-    "classificationNote": "Đáp án chứa mẫu によって"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   },
   {
     "id": "22_q011",
@@ -39,7 +91,7 @@
     "exam": 22,
     "number": 11,
     "grammarId": "ni_yotte",
-    "prompt": "新しい\nりゅう\n流\nこう\n行\nご\n語\nは若い人たち（　　　）どんどん作られてい\nる。",
+    "prompt": "新しい流《りゅう》行《こう》語《ご》は若い人たち（　　　）どんどん作られている。",
     "options": [
       "にとって",
       "に対して",
@@ -48,7 +100,28 @@
     ],
     "answer": "によって",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu によって"
+    "meaning": "Những từ ngữ thịnh hành mới liên tục được giới trẻ tạo ra.",
+    "explanation": "「Nによって」đánh dấu tác nhân trong câu bị động hoặc chủ thể tạo ra một sự việc. 若い人たちによって = do những người trẻ tạo ra.",
+    "annotationStatus": "completed"
+  },
+  {
+    "id": "22_q011",
+    "type": 1,
+    "exam": 22,
+    "number": 11,
+    "grammarId": "ni_yotte",
+    "prompt": "新しい流《りゅう》行《こう》語《ご》は若い人たち（　　　）どんどん作られている。",
+    "options": [
+      "にとって",
+      "に対して",
+      "によって",
+      "にかけて"
+    ],
+    "answer": "によって",
+    "source": "PDF",
+    "meaning": "Những từ ngữ thịnh hành mới liên tục được giới trẻ tạo ra.",
+    "explanation": "「Nによって」đánh dấu tác nhân trong câu bị động hoặc chủ thể tạo ra một sự việc. 若い人たちによって = do những người trẻ tạo ra.",
+    "annotationStatus": "completed"
   },
   {
     "id": "23_q011",
@@ -56,7 +129,7 @@
     "exam": 23,
     "number": 11,
     "grammarId": "ni_yotte",
-    "prompt": "しな\n品\nもの\n物\nを\nそく\n速\nたつ\n達\nで送る場合、\nめ\n目\nかた\n方\nと距離（　　　）\nそう\n送\nりょう\n料\nが\nそう\n相\nとう\n当\n違ってくるから、注意してください。",
+    "prompt": "品《しな》物《もの》を速《そく》達《たつ》で送る場合、目《め》方《かた》と距離（　　　）送《そう》料《りょう》が相《そう》当《とう》違ってくるから、注意してください。",
     "options": [
       "によっては",
       "については",
@@ -65,7 +138,9 @@
     ],
     "answer": "によっては",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu によって"
+    "meaning": "Khi gửi hàng chuyển phát nhanh, phí vận chuyển sẽ khác nhau đáng kể tùy theo trọng lượng và khoảng cách, vì vậy hãy chú ý.",
+    "explanation": "「Nによっては」diễn tả “tùy trường hợp/tùy vào… mà…”. Ở đây phí thay đổi theo trọng lượng và khoảng cách.",
+    "annotationStatus": "completed"
   },
   {
     "id": "24_q011",
@@ -73,7 +148,7 @@
     "exam": 24,
     "number": 11,
     "grammarId": "ni_yotte",
-    "prompt": "母が病気なので、場合（　　　）、\nけん\n研\nしゅう\n修\n旅行には参加できない\nかもしれない。",
+    "prompt": "母が病気なので、場合（　　　）、研《けん》修《しゅう》旅行には参加できないかもしれない。",
     "options": [
       "にとって",
       "に対して",
@@ -82,6 +157,8 @@
     ],
     "answer": "によっては",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu によって"
+    "meaning": "Vì mẹ tôi đang bị bệnh nên tùy tình hình, có thể tôi sẽ không tham gia chuyến đi研修.",
+    "explanation": "「場合によっては」là cách nói cố định, nghĩa là “tùy trường hợp/tùy tình hình có thể…”.",
+    "annotationStatus": "completed"
   }
 ]

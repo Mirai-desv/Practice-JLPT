@@ -2,9 +2,9 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-with (ROOT / 'data/grammar.json').open(encoding='utf-8') as f:
+with (ROOT / 'data/questions/grammar.json').open(encoding='utf-8') as f:
     grammar = json.load(f)
-with (ROOT / 'data/passages.json').open(encoding='utf-8') as f:
+with (ROOT / 'data/questions/passages.json').open(encoding='utf-8') as f:
     passages = {p['id'] for p in json.load(f)}
 
 errors = []

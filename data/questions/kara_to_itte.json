@@ -1,0 +1,20 @@
+[
+  {
+    "id": "18_q005",
+    "type": 1,
+    "exam": 18,
+    "number": 5,
+    "grammarId": "kara_to_itte",
+    "prompt": "こんな不《ふ》景《けい》気《き》の今では、まじめに働いた（　　　）、生活が楽になるわけではない。",
+    "options": [
+      "からといって",
+      "からいって",
+      "からして",
+      "からみて"
+    ],
+    "answer": "からといって",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～からといって.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

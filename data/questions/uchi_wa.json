@@ -1,0 +1,20 @@
+[
+  {
+    "id": "25_q004",
+    "type": 1,
+    "exam": 25,
+    "number": 4,
+    "grammarId": "uchi_wa",
+    "prompt": "赤ちゃんが寝ている（　　　）、大きな音を出さないように。",
+    "options": [
+      "だけでは",
+      "だけで",
+      "うちに",
+      "うちは"
+    ],
+    "answer": "うちは",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～うちは.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

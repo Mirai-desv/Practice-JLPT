@@ -1,0 +1,32 @@
+{
+  "updatedUniqueQuestionIds": 24,
+  "updatedIds": [
+    "03_q013",
+    "04_q007",
+    "05_q008",
+    "06_q013",
+    "07_q001",
+    "08_q001",
+    "08_q004",
+    "09_q001",
+    "09_q005",
+    "10_q001",
+    "11_q001",
+    "11_q003",
+    "11_q006",
+    "11_q013",
+    "12_q003",
+    "13_q008",
+    "13_q015",
+    "18_q008",
+    "20_q009",
+    "21_q010",
+    "22_q010",
+    "22_q011",
+    "23_q011",
+    "24_q011"
+  ],
+  "meaning": "Vietnamese translation of the completed sentence",
+  "explanation": "Grammar and answer rationale",
+  "remainingNote": "Other questions remain unannotated; passage-based items require their original passage text, and ordering questions require recovered answer order."
+}

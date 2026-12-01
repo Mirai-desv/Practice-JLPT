@@ -1,0 +1,38 @@
+[
+  {
+    "id": "01_q008",
+    "type": 1,
+    "exam": 1,
+    "number": 8,
+    "grammarId": "te_wa",
+    "prompt": "テレビばかり見て（　　　）目が悪くなってしまうよ。",
+    "options": [
+      "いるのに",
+      "いるけれど",
+      "いても",
+      "いては"
+    ],
+    "answer": "いては",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ては.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "07_q007",
+    "type": 1,
+    "exam": 7,
+    "number": 7,
+    "grammarId": "te_wa",
+    "prompt": "こう雪が（　　　）たまらない。来週の旅行はどうしようかしら。",
+    "options": [
+      "降っているのに",
+      "降るだけでも",
+      "降ったけど",
+      "降っていては"
+    ],
+    "answer": "降っていては",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ては.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

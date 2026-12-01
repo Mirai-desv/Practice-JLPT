@@ -1,0 +1,38 @@
+[
+  {
+    "id": "22_q005",
+    "type": 1,
+    "exam": 22,
+    "number": 5,
+    "grammarId": "kawari_ni",
+    "prompt": "今日は映画を見る（　　　）、うちでテレビを見る。",
+    "options": [
+      "かぎりに",
+      "かわりに",
+      "に限って",
+      "にかわって"
+    ],
+    "answer": "かわりに",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～かわりに.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "23_q005",
+    "type": 1,
+    "exam": 23,
+    "number": 5,
+    "grammarId": "kawari_ni",
+    "prompt": "私が買い物をする（　　　）、お父さんが家の掃除をしてください。",
+    "options": [
+      "かぎりで",
+      "なんかで",
+      "かわりに",
+      "ついでに"
+    ],
+    "answer": "かわりに",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～かわりに.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

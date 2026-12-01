@@ -1,0 +1,20 @@
+[
+  {
+    "id": "10_q005",
+    "type": 1,
+    "exam": 10,
+    "number": 5,
+    "grammarId": "ka_to_ieba",
+    "prompt": "なぜいつも弁当を持ってきて食べる（　　　）、「愛《あい》妻《さい》弁当」だからです。",
+    "options": [
+      "かとすると",
+      "かとやると",
+      "かと言えば",
+      "かと思えば"
+    ],
+    "answer": "かと言えば",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～かと言えば.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

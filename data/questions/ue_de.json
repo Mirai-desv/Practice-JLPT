@@ -1,0 +1,38 @@
+[
+  {
+    "id": "18_q004",
+    "type": 1,
+    "exam": 18,
+    "number": 4,
+    "grammarId": "ue_de",
+    "prompt": "外国語上《じょう》達《たつ》の（　　　）、電子辞書はかなり有《ゆう》効《こう》である。",
+    "options": [
+      "うえで",
+      "うちで",
+      "ことで",
+      "もので"
+    ],
+    "answer": "うえで",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～上で.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "19_q004",
+    "type": 1,
+    "exam": 19,
+    "number": 4,
+    "grammarId": "ue_de",
+    "prompt": "野菜はゆでるまえにではなく、五分間ゆでた（　　　）味をつけます。",
+    "options": [
+      "わけで",
+      "なかで",
+      "うえで",
+      "うちで"
+    ],
+    "answer": "うえで",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～上で.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

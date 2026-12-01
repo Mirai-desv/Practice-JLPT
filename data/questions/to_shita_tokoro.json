@@ -1,0 +1,20 @@
+[
+  {
+    "id": "04_q010",
+    "type": 1,
+    "exam": 4,
+    "number": 10,
+    "grammarId": "to_shita_tokoro",
+    "prompt": "私が出かけよう（　　　）、友達が訪《たず》ねてきた。",
+    "options": [
+      "としても",
+      "としたところへ",
+      "とすれば",
+      "とすることは"
+    ],
+    "answer": "としたところへ",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～としたところ.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

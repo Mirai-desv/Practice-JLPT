@@ -1,0 +1,32 @@
+{
+  "newGrammarCount": 27,
+  "newlyClassified": 30,
+  "unclassifiedRemaining": 253,
+  "needsContextType3": 97,
+  "newGrammarBreakdown": {
+    "koto_wa_nai": 4,
+    "te_wa": 2,
+    "to_iu_koto_wa": 1,
+    "sai_ni": 1,
+    "kake": 1,
+    "to_iu_dake_de": 1,
+    "gi_mi": 1,
+    "to_shita_tokoro": 1,
+    "to_itta": 1,
+    "ka_to_ieba": 1,
+    "no_dewa_nai_darouka": 1,
+    "ni_kimatteiru": 1,
+    "ue_de": 2,
+    "kara_to_itte": 1,
+    "to_douji_ni": 1,
+    "no_kekka": 1,
+    "sei_de": 1,
+    "to_ka_iu": 1,
+    "kawari_ni": 2,
+    "to_wa_betsu_ni": 1,
+    "wo_tsuujite": 1,
+    "mono_dakara": 1,
+    "uchi_wa": 1,
+    "toori_ni": 1
+  }
+}

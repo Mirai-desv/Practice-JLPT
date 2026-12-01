@@ -1,19 +1,26 @@
 [
   {
-    "id": "04_q024",
-    "type": 3,
-    "exam": 4,
-    "number": 24,
-    "grammarId": "mama",
-    "options": [
-      "そのまま",
-      "そのため",
-      "それほど",
-      "それで"
+    "id": "23_q018",
+    "type": 2,
+    "exam": 23,
+    "number": 18,
+    "grammarId": "unclassified",
+    "prefix": "彼には一度　　★　　______　______　_____　していません。",
+    "parts": [
+      "もう五年も",
+      "まま",
+      "連絡を",
+      "連絡した"
     ],
-    "answer": "そのまま",
+    "answerParts": [
+      "連絡《れんらく》した",
+      "まま",
+      "もう五年《ごねん》も",
+      "連絡《れんらく》を"
+    ],
+    "starIndex": 0,
     "source": "PDF",
-    "passageId": "p004",
-    "classificationNote": "Đáp án chứa mẫu まま"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   }
 ]

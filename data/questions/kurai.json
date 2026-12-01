@@ -4,8 +4,8 @@
     "type": 1,
     "exam": 7,
     "number": 1,
-    "grammarId": "kurai",
-    "prompt": "せめて月1回（　　　）\nやき\n焼\nにく\n肉\nや\n屋\nで\nどう\n同\nりょう\n僚\nと\nかん\n乾\nぱい\n杯\nできる（　　　\n）の\nよ\n余\nゆう\n裕\nがほしい。",
+    "grammarId": "ba",
+    "prompt": "せめて月1回（　　　）焼《やき》肉《にく》屋《や》で同《どう》僚《りょう》と乾《かん》杯《ぱい》できる（　　　）の余《よ》裕《ゆう》がほしい。",
     "options": [
       "ほど／ぐらい",
       "ほど／なんて",
@@ -14,15 +14,17 @@
     ],
     "answer": "ほど／ぐらい",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ぐらい"
+    "meaning": "Tôi muốn có đủ điều kiện để ít nhất mỗi tháng một lần có thể cụng ly với đồng nghiệp ở quán yakiniku.",
+    "explanation": "「Nほど／ぐらいの余裕」diễn tả mức độ/khả năng đủ để làm một việc. せめて nhấn mạnh mức tối thiểu mà người nói mong muốn.",
+    "annotationStatus": "completed"
   },
   {
     "id": "08_q001",
     "type": 1,
     "exam": 8,
     "number": 1,
-    "grammarId": "kurai",
-    "prompt": "あんなばかな女の人を好きになるのは、\nやま\n山\nだ\n田\n（　　　）の\nものだ。",
+    "grammarId": "unclassified",
+    "prompt": "あんなばかな女の人を好きになるのは、山《やま》田《だ》（　　　）のものだ。",
     "options": [
       "ほど",
       "くらい",
@@ -31,15 +33,17 @@
     ],
     "answer": "くらい",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu くらい"
+    "meaning": "Yamada là kiểu người lại đi thích một người phụ nữ ngốc nghếch như thế.",
+    "explanation": "「Nくらい」có thể biểu thị mức độ hoặc phạm vi; trong cấu trúc 「～くらいのものだ」có sắc thái nhấn mạnh/đánh giá, cần hiểu theo ngữ cảnh câu.",
+    "annotationStatus": "completed"
   },
   {
     "id": "09_q001",
     "type": 1,
     "exam": 9,
     "number": 1,
-    "grammarId": "kurai",
-    "prompt": "せん\n千\nメートル泳ぐ（　　　）\nすい\n水\nえい\n泳\nせん\n選\nしゅ\n手\nだった彼には\nよう\n容\nい\n易\nなことだ。",
+    "grammarId": "unclassified",
+    "prompt": "千《せん》メートル泳ぐ（　　　）水《すい》泳《えい》選《せん》手《しゅ》だった彼には容《よう》易《い》なことだ。",
     "options": [
       "ならいいが",
       "ならいいから",
@@ -48,15 +52,17 @@
     ],
     "answer": "ぐらいのことは",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ぐらい"
+    "meaning": "Đối với anh ấy, người từng là vận động viên bơi lội có thể bơi 1.000 mét, thì việc bơi chừng đó là chuyện dễ dàng.",
+    "explanation": "「Vるぐらいのこと」diễn tả việc ở mức độ đơn giản/không đáng kể đối với người được nói đến. 彼には容易なことだ củng cố ý “chuyện dễ”.",
+    "annotationStatus": "completed"
   },
   {
     "id": "10_q001",
     "type": 1,
     "exam": 10,
     "number": 1,
-    "grammarId": "kurai",
-    "prompt": "たとえマンションの\nや\n家\nちん\n賃\nは\nはら\n払\nえたとしても、\nしょく\n食\nたく\n卓\nに\nの\n載\nるのは\nなっ\n納\nとう\n豆\nと\nみ\n味\nそ\n噌\nしる\n汁\n（　　　）。",
+    "grammarId": "unclassified",
+    "prompt": "たとえマンションの家《や》賃《ちん》は払《はら》えたとしても、食《しょく》卓《たく》に載《の》るのは納《なっ》豆《とう》と味《み》噌《そ》汁《しる》（　　　）。",
     "options": [
       "と見える",
       "みたいだ",
@@ -65,15 +71,36 @@
     ],
     "answer": "ぐらいだ",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ぐらい"
+    "meaning": "Dù có trả được tiền thuê căn hộ đi nữa thì bữa ăn cũng chỉ có natto và canh miso mà thôi.",
+    "explanation": "「Nぐらいだ」nhấn mạnh giới hạn hoặc tình trạng chỉ đến mức đó. Câu nêu hoàn cảnh thiếu thốn: bữa ăn chỉ có natto và canh miso.",
+    "annotationStatus": "completed"
+  },
+  {
+    "id": "11_q001",
+    "type": 1,
+    "exam": 11,
+    "number": 1,
+    "grammarId": "unclassified",
+    "prompt": "日本での生《せい》活《かつ》がつらくて、すぐに（　　　）ぐらいだった。",
+    "options": [
+      "帰りたがり",
+      "帰ろう",
+      "帰りたい",
+      "帰れる"
+    ],
+    "answer": "帰りたい",
+    "source": "PDF",
+    "meaning": "Cuộc sống ở Nhật vất vả đến mức tôi chỉ muốn về nước ngay lập tức.",
+    "explanation": "「Vたいぐらいだ」diễn tả mức độ cảm xúc mạnh đến mức muốn làm một việc. 帰りたいぐらいだった = đến mức muốn trở về.",
+    "annotationStatus": "completed"
   },
   {
     "id": "11_q006",
     "type": 1,
     "exam": 11,
     "number": 6,
-    "grammarId": "kurai",
-    "prompt": "公園を散歩するだけで（　　　）、山に登ったら病気になっ\nてしまうだろう。",
+    "grammarId": "unclassified",
+    "prompt": "公園を散歩するだけで（　　　）、山に登ったら病気になってしまうだろう。",
     "options": [
       "疲れるからといって",
       "疲れそうになったから",
@@ -82,32 +109,17 @@
     ],
     "answer": "疲れるぐらいなら",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ぐらい"
-  },
-  {
-    "id": "13_q025",
-    "type": 3,
-    "exam": 13,
-    "number": 25,
-    "grammarId": "kurai",
-    "options": [
-      "ぐらい",
-      "ばかり",
-      "なんか",
-      "なんて"
-    ],
-    "answer": "ぐらい",
-    "source": "PDF",
-    "passageId": "p013",
-    "classificationNote": "Đáp án chứa mẫu ぐらい"
+    "meaning": "Chỉ đi dạo trong công viên thôi mà đã mệt thì nếu leo núi có lẽ sẽ đổ bệnh mất.",
+    "explanation": "「Vるぐらいなら」đưa ra lựa chọn so sánh: nếu phải đến mức làm A thì thà/chọn B còn hơn. Câu nhấn mạnh việc leo núi còn gây hậu quả nặng hơn.",
+    "annotationStatus": "completed"
   },
   {
     "id": "20_q009",
     "type": 1,
     "exam": 20,
     "number": 9,
-    "grammarId": "kurai",
-    "prompt": "私は日本語が話せるといってもあいさつ（　　　）、たいし\nたものではないよ。",
+    "grammarId": "unclassified",
+    "prompt": "私は日本語が話せるといってもあいさつ（　　　）、たいしたものではないよ。",
     "options": [
       "おかげで",
       "なんかで",
@@ -116,6 +128,8 @@
     ],
     "answer": "ぐらいで",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ぐらい"
+    "meaning": "Dù nói là tôi biết tiếng Nhật, nhưng cũng chỉ ở mức chào hỏi thôi, chẳng có gì đáng kể.",
+    "explanation": "「Nぐらい」ở đây giới hạn mức độ: chỉ đến mức chào hỏi. たいしたものではない = không có gì đáng kể.",
+    "annotationStatus": "completed"
   }
 ]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "10_q012",
+    "type": 1,
+    "exam": 10,
+    "number": 12,
+    "grammarId": "to_itta",
+    "prompt": "妹に鉛《えん》筆《ぴつ》や消《け》しゴム（　　　） 文《ぶん》房《ぼう》具《ぐ》をやりました。",
+    "options": [
+      "とかんがえた",
+      "ときいた",
+      "とおもった",
+      "といった"
+    ],
+    "answer": "といった",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～といった.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

@@ -1,20 +1,70 @@
 [
   {
-    "id": "05_q025",
-    "type": 3,
-    "exam": 5,
-    "number": 25,
+    "id": "07_q017",
+    "type": 2,
+    "exam": 7,
+    "number": 17,
     "grammarId": "bakari",
-    "options": [
-      "遊ぶ暇がない",
-      "少しも勉強しない",
-      "遊んでばかりいる",
-      "勉強ばかりしている"
+    "prefix": "そんなに　_____　　★　　_____　_____　成《せい》績《せき》が落《お》ちるよ。",
+    "parts": [
+      "ばかり",
+      "して",
+      "いては",
+      "テレビゲーム"
     ],
-    "answer": "遊んでばかりいる",
+    "answerParts": [
+      "テレビゲーム",
+      "ばかり",
+      "して",
+      "いては"
+    ],
+    "starIndex": 1,
     "source": "PDF",
-    "passageId": "p005",
-    "classificationNote": "Đáp án chứa mẫu ばかり"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
+  },
+  {
+    "id": "10_q019",
+    "type": 2,
+    "exam": 10,
+    "number": 19,
+    "grammarId": "bakari",
+    "prefix": "主《しゅ》人《じん》が失《しつ》業《ぎょう》　_____　　★　　_____　_____　ばかりだ。",
+    "parts": [
+      "して以来《いらい》",
+      "わが家《や》の",
+      "貯《ちょ》金《きん》は",
+      "減《へ》る"
+    ],
+    "answerParts": [
+      "して以来《いらい》",
+      "わが家《や》の",
+      "貯《ちょ》金《きん》は",
+      "減《へ》る"
+    ],
+    "starIndex": 1,
+    "source": "PDF",
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
+  },
+  {
+    "id": "11_q003",
+    "type": 1,
+    "exam": 11,
+    "number": 3,
+    "grammarId": "bakari",
+    "prompt": "このカレーは（　　　）、肉や野菜の味がしない。",
+    "options": [
+      "辛《から》いかぎりで",
+      "辛《から》いばかりで",
+      "辛《から》そうで",
+      "辛《から》いらしい"
+    ],
+    "answer": "辛《から》いばかりで",
+    "source": "PDF",
+    "meaning": "Món cà ri này chỉ toàn vị cay, chứ không có vị thịt hay rau.",
+    "explanation": "「～ばかりで」nhấn mạnh chỉ có một đặc điểm/sự việc, thường hàm ý thiếu yếu tố cần có hoặc kết quả không như mong đợi. 辛いばかりで = chỉ cay mà thôi.",
+    "annotationStatus": "completed"
   },
   {
     "id": "13_q015",
@@ -22,7 +72,7 @@
     "exam": 13,
     "number": 15,
     "grammarId": "bakari",
-    "prompt": "自分のこと（　　　）考えてはいけません。つまり、自分の\nこと（　　　）でなく、\nた\n他\nにん\n人\nのことも考えなければなりませ\nん。",
+    "prompt": "自分のこと（　　　）考えてはいけません。つまり、自分のこと（　　　）でなく、他《た》人《にん》のことも考えなければなりません。",
     "options": [
       "について／だけ",
       "ほど／だけ",
@@ -31,7 +81,9 @@
     ],
     "answer": "ばかり／だけ",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ばかり"
+    "meaning": "Không được chỉ nghĩ đến bản thân. Nói cách khác, không chỉ nghĩ đến mình mà còn phải nghĩ đến người khác nữa.",
+    "explanation": "「Nばかり」nhấn mạnh sự tập trung vào một đối tượng; 「Nだけでなく」mang nghĩa “không chỉ… mà còn…”. Cặp đáp án phân biệt ý “chỉ nghĩ cho mình” và “không chỉ mình mà cả người khác”.",
+    "annotationStatus": "completed"
   },
   {
     "id": "13_q024",
@@ -47,8 +99,32 @@
     ],
     "answer": "ばかりか",
     "source": "PDF",
-    "passageId": "p013",
-    "classificationNote": "Đáp án chứa mẫu ばかり"
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
+  },
+  {
+    "id": "14_q016",
+    "type": 2,
+    "exam": 14,
+    "number": 16,
+    "grammarId": "bakari",
+    "prefix": "ダイエットのためだからって、ご飯の量《りょう》を　_____　　★　　_____　_____よ。",
+    "parts": [
+      "いては",
+      "ばかり",
+      "いけません",
+      "減《へ》らして"
+    ],
+    "answerParts": [
+      "減《へ》らして",
+      "ばかり",
+      "いては",
+      "いけません"
+    ],
+    "starIndex": 1,
+    "source": "PDF",
+    "meaning": "Nghĩa tiếng Việt của câu",
+    "explanation": "Giải thích vì sao đáp án này phù hợp"
   },
   {
     "id": "21_q010",
@@ -56,7 +132,7 @@
     "exam": 21,
     "number": 10,
     "grammarId": "bakari",
-    "prompt": "A：ゆうべはどうして先生の\nそう\n送\nべつ\n別\nかい\n会\nに来なかったんですか。\nB：えっ、ゆうべだったんですか。今晩だ（　　　）けど。",
+    "prompt": "A：ゆうべはどうして先生の送《そう》別《べつ》会《かい》に来なかったんですか。B：えっ、ゆうべだったんですか。今晩だ（　　　）けど。",
     "options": [
       "とだけは思っていました",
       "とばかり思っていました",
@@ -65,7 +141,9 @@
     ],
     "answer": "とばかり思っていました",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ばかり"
+    "meaning": "A: Tối qua sao bạn không đến buổi tiệc chia tay thầy/cô? B: Hả, là tối qua à? Tôi cứ nghĩ là tối nay cơ.",
+    "explanation": "「～とばかり思っていた」diễn tả cứ đinh ninh/nghĩ rằng là như vậy. Người nói đã hiểu nhầm ngày tổ chức.",
+    "annotationStatus": "completed"
   },
   {
     "id": "22_q010",
@@ -73,7 +151,7 @@
     "exam": 22,
     "number": 10,
     "grammarId": "bakari",
-    "prompt": "学校で\nせい\n成\nせき\n績\nがよくない生徒は大人になっても\nえら\n偉\nい人間になれな\nいと（　　　）言えない。",
+    "prompt": "学校で成《せい》績《せき》がよくない生徒は大人になっても偉《えら》い人間になれないと（　　　）言えない。",
     "options": [
       "ばかりは",
       "ばかりが",
@@ -82,6 +160,8 @@
     ],
     "answer": "ばかりは",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ばかり"
+    "meaning": "Không thể nói rằng học sinh có thành tích kém ở trường thì khi lớn lên cũng nhất định không thể trở thành người xuất chúng.",
+    "explanation": "「～ばかりは」ở đây kết hợp với 言えない để phủ định việc khẳng định tuyệt đối; cần hiểu cả cụm theo ngữ cảnh: không thể chỉ dựa vào thành tích ở trường mà kết luận như vậy.",
+    "annotationStatus": "completed"
   }
 ]

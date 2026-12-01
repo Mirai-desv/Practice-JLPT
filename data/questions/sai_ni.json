@@ -1,0 +1,20 @@
+[
+  {
+    "id": "03_q007",
+    "type": 1,
+    "exam": 3,
+    "number": 7,
+    "grammarId": "sai_ni",
+    "prompt": "これは恵《え》美《み》さんが帰《き》国《こく》の（　　　）私にくれたプレゼントです。",
+    "options": [
+      "あたりに",
+      "結果",
+      "際に",
+      "ぐらい"
+    ],
+    "answer": "際に",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～際に.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

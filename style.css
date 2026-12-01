@@ -1,3 +1,636 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,600&display=swap');
-:root{--ink:#30342d;--muted:#74786e;--olive:#667044;--olive-dark:#59633a;--paper:#f7f8f0;--line:#d9ddce;--pale:#eef1e4;--white:#fff;--good:#e7f3e8;--bad:#fae9e6}
-*{box-sizing:border-box}body{margin:0;background:#f5f6ef;color:var(--ink);font:15px/1.55 "Noto Sans JP","Segoe UI",sans-serif}.shell{max-width:1240px;margin:36px auto;padding:0 24px}.hero{background:#eef1e4;border-left:12px solid var(--olive);border-radius:14px;padding:22px 30px;margin-bottom:18px;display:flex;align-items:center;justify-content:space-between;gap:20px}.hero p{margin:0;color:var(--olive);font-size:12px;font-weight:700;letter-spacing:2px}.hero h1{font-family:Georgia,serif;font-size:29px;margin:2px 0 0}.hero .sub{color:var(--muted);margin:4px 0 0}.hero-left{display:flex;align-items:center;gap:28px}.season{font:italic 36px "Playfair Display",Georgia,serif;color:var(--olive)}.count{white-space:nowrap;color:#505547}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0}.toolbar-left,.toolbar-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.muted{color:var(--muted)}button{font:inherit;cursor:pointer;border:0}.btn{background:var(--olive);color:#fff;padding:10px 16px;border-radius:9px;font-weight:600}.btn.secondary{background:#e7eadc;color:#424a30}.btn:disabled{opacity:.45;cursor:not-allowed}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.grammar-card{background:#fff;border:1px solid var(--line);border-top:8px solid var(--olive);border-radius:12px;padding:13px 15px 14px;min-height:260px;display:flex;flex-direction:column;cursor:pointer;box-shadow:0 1px 2px #252a1510;transition:transform .15s,box-shadow .15s}.grammar-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px #252a1515}.card-top{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:13px}.card-top label{display:flex;align-items:center;gap:8px;cursor:pointer}.card-top input{width:22px;height:22px;accent-color:var(--olive)}.grammar-name{font-size:23px;font-weight:500;margin:5px 0 4px;line-height:1.35}.meaning{color:#555b52;margin:0 0 10px;white-space:pre-line}.formation{font-size:13px;color:var(--muted);padding-top:8px;border-top:1px dashed var(--line);margin-top:auto}.example{font-size:16px;margin:8px 0 2px;font-weight:500}.translation{font-size:13px;color:var(--muted)}.pill{font-size:12px;color:var(--olive-dark);background:var(--pale);border-radius:30px;padding:3px 9px}.section-title{font-size:16px;color:var(--olive-dark);margin:24px 0 10px}.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:16px 0}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.question{font-size:22px;line-height:1.8;margin:20px 0}.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.option{background:#f6f7f1;border:1px solid var(--line);border-radius:10px;padding:13px;text-align:left;color:var(--ink)}.option:hover{border-color:var(--olive)}.option.correct{background:var(--good);border-color:#8bb991}.option.wrong{background:var(--bad);border-color:#d99b92}.option:disabled{cursor:default}.explain{background:#f7f8f2;border-radius:10px;padding:14px;margin-top:16px}.notice{padding:10px 12px;border-radius:8px;margin-top:12px}.notice.ok{background:var(--good)}.notice.ng{background:var(--bad)}.progress{height:7px;background:#e7eadc;border-radius:8px;overflow:hidden;margin-top:12px}.progress span{display:block;height:100%;background:var(--olive)}.back{background:transparent;color:var(--olive-dark);padding:8px 0}.empty{text-align:center;padding:30px;color:var(--muted)}@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{align-items:flex-start}.season{display:none}}@media(max-width:560px){.shell{padding:0 12px;margin:16px auto}.grid{grid-template-columns:1fr}.hero{padding:17px 18px}.hero h1{font-size:24px}.options{grid-template-columns:1fr}.grammar-card{min-height:220px}}
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,600&display=swap');
+
+/* =========================================================
+   1. Design tokens and base styles
+   ========================================================= */
+:root {
+    --ink: #30342d;
+    --muted: #74786e;
+    --olive: #667044;
+    --olive-dark: #59633a;
+    --paper: #f7f8f0;
+    --line: #d9ddce;
+    --pale: #eef1e4;
+    --white: #fff;
+    --good: #e7f3e8;
+    --bad: #fae9e6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5f6ef;
+    color: var(--ink);
+    font: 15px/1.55 "Noto Sans", "Noto Sans JP", "Segoe UI", sans-serif;
+}
+
+button {
+    border: 0;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+
+.shell {
+    max-width: 1240px;
+    margin: 36px auto;
+    padding: 0 24px;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+/* =========================================================
+   2. Header
+   ========================================================= */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 18px;
+    padding: 22px 30px;
+    background: #eef1e4;
+    border-left: 12px solid var(--olive);
+    border-radius: 14px;
+}
+
+.hero p {
+    margin: 0;
+    color: var(--olive);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    margin: 2px 0 0;
+    font-family: "Noto Sans", "Noto Sans JP", "Segoe UI", sans-serif;
+    font-weight: 800;
+    font-size: 29px;
+}
+
+.hero .sub {
+    margin: 4px 0 0;
+    color: var(--muted);
+}
+
+.hero-left {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.season {
+    color: var(--olive);
+    font: italic 36px "Playfair Display", Georgia, serif;
+}
+
+.count {
+    color: #505547;
+    white-space: nowrap;
+}
+
+/* =========================================================
+   3. Toolbar and buttons
+   ========================================================= */
+.toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.toolbar-left,
+.toolbar-right {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.btn {
+    padding: 10px 16px;
+    color: #fff;
+    background: var(--olive);
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.btn.secondary {
+    color: #424a30;
+    background: #e7eadc;
+}
+
+.back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    color: var(--olive-dark);
+    background: #f7f8f2;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.back:hover {
+    background: var(--pale);
+}
+
+.back-result {
+    margin: 0;
+}
+
+/* =========================================================
+   4. Grammar library cards
+   ========================================================= */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.grammar-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 260px;
+    padding: 13px 15px 14px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-top: 8px solid var(--olive);
+    border-radius: 12px;
+    box-shadow: 0 1px 2px #252a1510;
+    cursor: pointer;
+    transition: transform .15s, box-shadow .15s;
+}
+
+.grammar-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px #252a1515;
+}
+
+.card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.card-top label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.card-top input {
+    width: 22px;
+    height: 22px;
+    accent-color: var(--olive);
+}
+
+.grammar-name {
+    margin: 5px 0 4px;
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+.meaning {
+    margin: 0 0 10px;
+    color: #555b52;
+    white-space: pre-line;
+}
+
+.formation {
+    margin-top: auto;
+    padding-top: 8px;
+    color: var(--muted);
+    border-top: 1px dashed var(--line);
+    font-size: 13px;
+}
+
+.example {
+    margin: 8px 0 2px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.translation {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+.pill {
+    padding: 3px 9px;
+    color: var(--olive-dark);
+    background: var(--pale);
+    border-radius: 30px;
+    font-size: 12px;
+}
+
+.section-title {
+    margin: 24px 0 10px;
+    color: var(--olive-dark);
+    font-size: 16px;
+}
+
+/* =========================================================
+   5. Panels and shared layout
+   ========================================================= */
+.panel {
+    margin: 16px 0;
+    padding: 22px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.empty {
+    padding: 30px;
+    color: var(--muted);
+    text-align: center;
+}
+
+/* =========================================================
+   6. Question and answer options
+
+   Important:
+   .question is a wrapper around several block elements.
+   Do NOT use white-space: pre-line on this wrapper, because
+   template-literal indentation/newlines become large blank
+   vertical gaps between the prompt, options and feedback.
+   Preserve line breaks only inside .question-prompt.
+   ========================================================= */
+.question {
+    margin: 20px 0;
+    font-size: 22px;
+    line-height: 1.8;
+    white-space: normal;
+}
+
+.question-prompt {
+    white-space: pre-line;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    white-space: normal;
+}
+
+.option {
+    padding: 13px;
+    color: var(--ink);
+    background: #f6f7f1;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    text-align: left;
+    white-space: normal;
+}
+
+.option:hover {
+    border-color: var(--olive);
+}
+
+.option.correct {
+    background: var(--good);
+    border-color: #8bb991;
+}
+
+.option.wrong {
+    background: var(--bad);
+    border-color: #d99b92;
+}
+
+.option:disabled {
+    cursor: default;
+}
+
+/* =========================================================
+   7. Answer feedback and explanation
+   ========================================================= */
+.notice {
+    display: block;
+    height: auto;
+    min-height: 0;
+    margin: 8px 0 0;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 17px;
+    line-height: 1.4;
+    white-space: normal;
+}
+
+.notice.ok {
+    background: var(--good);
+}
+
+.notice.ng {
+    background: var(--bad);
+}
+
+.explain {
+    display: block;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    margin-top: 8px;
+    padding: 14px;
+    overflow: visible;
+    background: #f7f8f2;
+    border-radius: 10px;
+    font-size: 15px;
+    line-height: 1.55;
+    white-space: normal;
+}
+
+.explain .question-meaning p,
+.explain .question-explanation p {
+    margin: 4px 0 0;
+    font-size: inherit;
+    line-height: 1.55;
+    white-space: normal;
+}
+
+/* =========================================================
+   8. Progress indicator
+   ========================================================= */
+.progress {
+    height: 7px;
+    margin-top: 12px;
+    overflow: hidden;
+    background: #e7eadc;
+    border-radius: 8px;
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    background: var(--olive);
+}
+
+/* =========================================================
+   9. Furigana / ruby annotations
+   ========================================================= */
+ruby {
+    ruby-align: center;
+    ruby-position: over;
+    white-space: nowrap;
+}
+
+rt {
+    color: #68734a;
+    font-size: .52em;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: 0;
+}
+
+.grammar-name ruby rt {
+    font-size: .48em;
+}
+
+.question ruby rt,
+.example ruby rt,
+.option ruby rt {
+    font-size: .55em;
+}
+
+/* =========================================================
+   10. Mixed-grammar practice setup
+   ========================================================= */
+.grammar-search {
+    width: 100%;
+    margin: 12px 0 14px;
+    padding: 11px 13px;
+    background: #fbfcf8;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    font: inherit;
+}
+
+.mixed-grammar-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-height: 460px;
+    gap: 9px;
+    overflow: auto;
+    padding: 2px;
+}
+
+.mixed-grammar-item {
+    display: flex;
+    align-items: flex-start;
+    min-width: 0;
+    gap: 10px;
+    padding: 10px 12px;
+    background: #fbfcf8;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.mixed-grammar-item:has(input:checked) {
+    background: var(--pale);
+    border-color: var(--olive);
+}
+
+.mixed-grammar-item input {
+    flex: none;
+    width: 17px;
+    height: 17px;
+    margin-top: 3px;
+    accent-color: var(--olive);
+}
+
+.mixed-grammar-item span {
+    min-width: 0;
+}
+
+.mixed-grammar-item b {
+    display: block;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.mixed-grammar-item small {
+    display: block;
+    margin-top: 3px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.available-count {
+    color: var(--olive-dark);
+    font-weight: 700;
+}
+
+.count-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.count-option {
+    padding: 12px 22px;
+    color: var(--ink);
+    background: #f7f8f2;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    font-weight: 700;
+}
+
+.count-option.active {
+    color: #fff;
+    background: var(--olive);
+    border-color: var(--olive);
+}
+
+.count-option:disabled {
+    opacity: .35;
+    color: #777;
+    background: #eceee7;
+    cursor: not-allowed;
+}
+
+.mixed-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin: 18px 0 30px;
+}
+
+.mixed-footer .btn {
+    padding: 13px 24px;
+}
+
+.mixed-footer .btn:disabled {
+    opacity: .42;
+}
+
+/* =========================================================
+   11. Responsive layout
+   ========================================================= */
+@media (max-width: 850px) {
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero {
+        align-items: flex-start;
+    }
+
+    .season {
+        display: none;
+    }
+
+    .mixed-grammar-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .shell {
+        margin: 16px auto;
+        padding: 0 12px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 17px 18px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .options {
+        grid-template-columns: 1fr;
+    }
+
+    .grammar-card {
+        min-height: 220px;
+    }
+
+    .mixed-grammar-list {
+        grid-template-columns: 1fr;
+    }
+
+    .count-options {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .count-option {
+    padding: 12px;
+}
+}
+
+/* Per-grammar question count */
+.question-count {
+    margin-top: 10px;
+    color: var(--olive-dark);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* Visible question count on each grammar card */
+.card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    flex-wrap: wrap;
+    text-align: right;
+}
+.question-count {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: #eef0e7;
+    color: var(--olive-dark);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Vietnamese text: use a full Vietnamese-capable sans font to avoid detached accents. */
+.hero h1,
+.grammar-name,
+.meaning,
+.formation,
+.translation,
+.section-title,
+.practice h1,
+.mixed-grammar-item small {
+    font-family: "Noto Sans", "Noto Sans JP", "Segoe UI", sans-serif;
+}

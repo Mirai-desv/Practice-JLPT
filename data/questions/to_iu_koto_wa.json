@@ -1,0 +1,20 @@
+[
+  {
+    "id": "01_q009",
+    "type": 1,
+    "exam": 1,
+    "number": 9,
+    "grammarId": "to_iu_koto_wa",
+    "prompt": "彼女の部屋の電気が消えている（　　　）、たぶんもう寝たのでしょう。",
+    "options": [
+      "からすれば",
+      "からみれば",
+      "ということは",
+      "というものは"
+    ],
+    "answer": "ということは",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ということは.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

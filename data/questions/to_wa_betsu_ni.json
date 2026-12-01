@@ -1,0 +1,20 @@
+[
+  {
+    "id": "23_q010",
+    "type": 1,
+    "exam": 23,
+    "number": 10,
+    "grammarId": "to_wa_betsu_ni",
+    "prompt": "A：借《しゃっ》金《きん》を遅《おそ》く返《かえ》す場合、 利《り》子《し》 （　　　） 滞《たい》納《のう》金《きん》も支《し》払《はら》わなければならないことになっている。\nB：利子も滞納金も支払わなくてはいけないということね。\nA：そういう決まりだ。",
+    "options": [
+      "はいいけど",
+      "ならいいけど",
+      "は別として",
+      "とは別に"
+    ],
+    "answer": "とは別に",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～とは別に.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

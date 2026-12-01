@@ -1,28 +1,11 @@
 [
   {
-    "id": "06_q025",
-    "type": 3,
-    "exam": 6,
-    "number": 25,
-    "grammarId": "zu",
-    "options": [
-      "来ないはずだった",
-      "来ないはずはない",
-      "来るはずではなかった",
-      "来るはずはない"
-    ],
-    "answer": "来るはずはない",
-    "source": "PDF",
-    "passageId": "p006",
-    "classificationNote": "Đáp án chứa mẫu ず"
-  },
-  {
     "id": "07_q011",
     "type": 1,
     "exam": 7,
     "number": 11,
     "grammarId": "zu",
-    "prompt": "みんなは食事の時間や寝る時間を\nお\n惜\nしんで、休み（　　　）3週\n間もやり続けた。",
+    "prompt": "みんなは食事の時間や寝る時間を惜《お》しんで、休み（　　　）3週間もやり続けた。",
     "options": [
       "はして",
       "にして",
@@ -31,7 +14,8 @@
     ],
     "answer": "もせずに",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ず"
+    "meaning": "Mọi người đã tiếc cả thời gian ăn uống và ngủ nghỉ, không hề nghỉ ngơi mà tiếp tục làm việc suốt 3 tuần.",
+    "explanation": "もせずに là cách diễn đạt nhấn mạnh việc không thực hiện một hành động nào đó. ～ずに mang nghĩa 'không làm gì mà...'. する chuyển thành せずに, kết hợp với も để nhấn mạnh rằng ngay cả việc nghỉ ngơi cũng không được thực hiện. 休みもせずに nghĩa là không nghỉ ngơi chút nào."
   },
   {
     "id": "08_q012",
@@ -39,7 +23,7 @@
     "exam": 8,
     "number": 12,
     "grammarId": "zu",
-    "prompt": "なるほど、今日銀行が休みの（　　　）。\nしゅく\n祝\nじつ\n日\nなんだか\nら。",
+    "prompt": "なるほど、今日銀行が休みの（　　　）。祝《しゅく》日《じつ》なんだから。",
     "options": [
       "わけだ",
       "はずだ",
@@ -48,58 +32,8 @@
     ],
     "answer": "はずだ",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ず"
-  },
-  {
-    "id": "09_q012",
-    "type": 1,
-    "exam": 9,
-    "number": 12,
-    "grammarId": "zu",
-    "prompt": "結婚して半年もたたないうちに\nつま\n妻\nがこの家を出ていってし\nまった。「（　　　）」と思っていたが、しかたがなかった。",
-    "options": [
-      "こんなはずではなかったから",
-      "こんなはずではなかったのに",
-      "こんなつもりではなかったから",
-      "こんなつもりではなかったのに"
-    ],
-    "answer": "こんなはずではなかったのに",
-    "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ず"
-  },
-  {
-    "id": "09_q021",
-    "type": 3,
-    "exam": 9,
-    "number": 21,
-    "grammarId": "zu",
-    "options": [
-      "しないですむ",
-      "するわけにはいかない",
-      "せずにはいられない",
-      "させてあげたい"
-    ],
-    "answer": "せずにはいられない",
-    "source": "PDF",
-    "passageId": "p009",
-    "classificationNote": "Đáp án chứa mẫu ず"
-  },
-  {
-    "id": "10_q010",
-    "type": 1,
-    "exam": 10,
-    "number": 10,
-    "grammarId": "zu",
-    "prompt": "ぶ\n部\nか\n下\nの山田さんが会議のことを課長に（　　　）、来なか\nったのはなぜでしょう。",
-    "options": [
-      "知っておくはずなのですが",
-      "知っておいたはずなのですが",
-      "知らせておくはずなのですが",
-      "知らせておいたはずなのですが"
-    ],
-    "answer": "知らせておいたはずなのですが",
-    "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ず"
+    "meaning": "Thì ra hôm nay ngân hàng đóng cửa cũng phải thôi. Dù sao hôm nay cũng là ngày lễ mà.",
+    "explanation": "はずだ diễn tả sự phán đoán có căn cứ, mang nghĩa 'chắc chắn là', 'đáng lẽ phải'. Trong câu này, người nói nhận ra hôm nay là ngày lễ nên suy luận rằng ngân hàng chắc chắn sẽ đóng cửa. ～のはずだ được sử dụng sau danh từ hoặc tính từ な để diễn tả điều được cho là đương nhiên dựa trên căn cứ đã biết."
   },
   {
     "id": "11_q007",
@@ -107,7 +41,7 @@
     "exam": 11,
     "number": 7,
     "grammarId": "zu",
-    "prompt": "薬を（　　　）、あなたの病気ははやく\nなお\n治\nるはずがないです\nよ。",
+    "prompt": "薬を（　　　）、あなたの病気ははやく治《なお》るはずがないですよ。",
     "options": [
       "飲めば飲むほど",
       "飲むのに対して",
@@ -116,40 +50,49 @@
     ],
     "answer": "飲まずには",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ず"
+    "meaning": "Nếu không uống thuốc thì bệnh của bạn chắc chắn không thể nhanh chóng khỏi được đâu.",
+    "explanation": "飲まずには được tạo thành từ động từ thể ない bỏ ない, chuyển thành ずには. Mẫu ～ずには mang nghĩa 'nếu không làm... thì không thể...'. Trong câu này, 飲まずには nghĩa là nếu không uống thuốc. Cấu trúc phía sau はやく治るはずがない nhấn mạnh rằng bệnh không thể khỏi nhanh nếu thiếu hành động uống thuốc."
   },
   {
-    "id": "13_q023",
-    "type": 3,
-    "exam": 13,
-    "number": 23,
+    "id": "10_q010",
+    "type": 1,
+    "exam": 10,
+    "number": 10,
     "grammarId": "zu",
+    "prompt": "部《ぶ》下《か》の山田さんが会議のことを課長に（　　　）、来なかったのはなぜでしょう。",
     "options": [
-      "知らず",
-      "知らないで",
-      "思わず",
-      "思わないで"
+      "知っておくはずなのですが",
+      "知っておいたはずなのですが",
+      "知らせておくはずなのですが",
+      "知らせておいたはずなのですが"
     ],
-    "answer": "思わず",
+    "answer": "知らせておいたはずなのですが",
     "source": "PDF",
-    "passageId": "p013",
-    "classificationNote": "Đáp án chứa mẫu ず"
+    "meaning": "Anh Yamada, cấp dưới của tôi, đáng lẽ đã thông báo trước cho trưởng phòng về cuộc họp rồi, vậy tại sao anh ấy lại không đến nhỉ?",
+    "explanation": "知らせておいた là dạng ～ておく ở quá khứ, diễn tả việc đã thực hiện trước một hành động để chuẩn bị cho việc sau này. はずだ diễn tả sự phán đoán có căn cứ hoặc kỳ vọng rằng một việc đáng lẽ phải xảy ra. 知らせておいたはずなのですが nghĩa là 'đáng lẽ đã thông báo trước rồi, thế nhưng...'."
   },
   {
-    "id": "17_q023",
-    "type": 3,
-    "exam": 17,
-    "number": 23,
+    "id": "11_q016",
+    "type": 2,
+    "exam": 11,
+    "number": 16,
     "grammarId": "zu",
-    "options": [
-      "も",
-      "で",
-      "は",
-      "ずつ"
+    "prefix": "彼《かれ》はあいさつ　_____　_____　　★　　_____　いった。",
+    "parts": [
+      "みんなの",
+      "前《まえ》を",
+      "もせずに",
+      "通《とお》って"
     ],
-    "answer": "ずつ",
+    "answerParts": [
+      "もせずに",
+      "みんなの",
+      "前《まえ》を",
+      "通《とお》って"
+    ],
+    "starIndex": 2,
     "source": "PDF",
-    "passageId": "p017",
-    "classificationNote": "Đáp án chứa mẫu ず"
+    "meaning": "Anh ấy không chào hỏi gì cả mà cứ thế đi ngang qua trước mặt mọi người.",
+    "explanation": "もせずに là dạng nhấn mạnh của ～ずに, diễn tả việc không thực hiện một hành động nào đó. する chuyển thành せずに, kết hợp với も để nhấn mạnh rằng ngay cả hành động chào hỏi cũng không được thực hiện. Cấu trúc câu là あいさつもせずに (không chào hỏi) + みんなの前を通っていった (đi ngang qua trước mặt mọi người)."
   }
 ]

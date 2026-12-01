@@ -1,0 +1,20 @@
+[
+  {
+    "id": "12_q007",
+    "type": 1,
+    "exam": 12,
+    "number": 7,
+    "grammarId": "sei_de",
+    "prompt": "道《どう》路《ろ》が悪い（　　　）、この辺りの住《じゅう》宅《たく》はトラックが通《とお》るたびに、 上《じょう》下《げ》の揺《ゆ》れがすごい。",
+    "options": [
+      "なかに",
+      "なかで",
+      "せいで",
+      "せいに"
+    ],
+    "answer": "せいで",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～せいで.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

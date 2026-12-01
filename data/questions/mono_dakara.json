@@ -1,0 +1,20 @@
+[
+  {
+    "id": "24_q003",
+    "type": 1,
+    "exam": 24,
+    "number": 3,
+    "grammarId": "mono_dakara",
+    "prompt": "A：どうしてぼくに連絡をしてくれなかったの？\nB：ケータイを忘れちゃった（　　　）。",
+    "options": [
+      "というのに",
+      "というのは",
+      "ものだから",
+      "はずだから"
+    ],
+    "answer": "ものだから",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ものだから.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

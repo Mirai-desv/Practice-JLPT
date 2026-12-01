@@ -5,7 +5,7 @@
     "exam": 1,
     "number": 1,
     "grammarId": "nado_nanka_nante",
-    "prompt": "妹の家は\nどろ\n泥\nぼう\n棒\nに入られ、\nほう\n宝\nせき\n石\nか（　　　）が\nな\n無\nくなっ\nているそうよ。",
+    "prompt": "妹の家は泥《どろ》棒《ぼう》に入られ、 宝《ほう》石《せき》か（　　　）が無《な》くなっているそうよ。",
     "options": [
       "どうか",
       "いかがか",
@@ -22,7 +22,7 @@
     "exam": 1,
     "number": 3,
     "grammarId": "nado_nanka_nante",
-    "prompt": "私は\nせい\n政\nじ\n治\nか\n家\nになる気持ち（　　　）、まったく持ってい\nない。",
+    "prompt": "私は政《せい》治《じ》家《か》になる気持ち（　　　）、まったく持っていない。",
     "options": [
       "よりも",
       "からは",
@@ -39,7 +39,7 @@
     "exam": 1,
     "number": 5,
     "grammarId": "okage",
-    "prompt": "経済\nせい\n成\nちょう\n長\n（　　　）、国民の生活も\nゆた\n豊\nかになった。",
+    "prompt": "経済成《せい》長《ちょう》 （　　　）、国民の生活も豊《ゆた》かになった。",
     "options": [
       "のために",
       "のおかげで",
@@ -56,7 +56,7 @@
     "exam": 1,
     "number": 12,
     "grammarId": "you_ni",
-    "prompt": "私は彼のことを小さい\nころ\n頃\nから兄の（　　　）\nそん\n尊\nけい\n敬\nしてい\nた。",
+    "prompt": "私は彼のことを小さい頃《ころ》から兄の（　　　） 尊《そん》敬《けい》していた。",
     "options": [
       "みたいに",
       "ように",
@@ -90,7 +90,7 @@
     "exam": 2,
     "number": 11,
     "grammarId": "you_ni",
-    "prompt": "A：\nしょう\n賞\nをもらった\nほん\n本\nにん\n人\nが\nよろこ\n喜\nんでいる（　　　）ね。\nB：でも、心の中ではきっと喜んでいるに決まっているのよ。",
+    "prompt": "A：賞《しょう》をもらった本《ほん》人《にん》が喜《よろこ》んでいる（　　　）ね。\nB：でも、心の中ではきっと喜んでいるに決まっているのよ。",
     "options": [
       "と見えています",
       "ようには見えません",
@@ -107,7 +107,7 @@
     "exam": 2,
     "number": 13,
     "grammarId": "you_ni",
-    "prompt": "じ\n次\nなん\n男\nも大学を\nそつ\n卒\nぎょう\n業\nして働き始めた。それで\nかた\n肩\nの\nに\n荷\nが軽くな\nった（　　　）。",
+    "prompt": "次《じ》男《なん》も大学を卒《そつ》業《ぎょう》して働き始めた。それで肩《かた》の荷《に》が軽くなった（　　　）。",
     "options": [
       "ように感じた",
       "ように感じだった",
@@ -175,7 +175,7 @@
     "exam": 3,
     "number": 3,
     "grammarId": "nado_nanka_nante",
-    "prompt": "あの人が\nしん\n親\nせつ\n切\nだ（　　　）、とんでもない話だ。",
+    "prompt": "あの人が親《しん》切《せつ》だ（　　　）、とんでもない話だ。",
     "options": [
       "から",
       "もの",
@@ -192,7 +192,7 @@
     "exam": 3,
     "number": 4,
     "grammarId": "nado_nanka_nante",
-    "prompt": "今日は\nだい\n代\nひょう\n表\nかい\n会\nぎ\n議\nだぞ。あいつ（　　　）に\nし\n司\nかい\n会\nを\nまか\n任\nせて\nいいのか。",
+    "prompt": "今日は代《だい》表《ひょう》会《かい》議《ぎ》だぞ。あいつ（　　　）に司《し》会《かい》を任《まか》せていいのか。",
     "options": [
       "なんて",
       "なんか",
@@ -209,7 +209,7 @@
     "exam": 3,
     "number": 13,
     "grammarId": "you_ni_suru",
-    "prompt": "げん\n玄\nかん\n関\nにね、\nうん\n運\nどう\n動\nぐつ\n靴\nと\nぼう\n帽\nし\n子\nを置いておくんですよ。おじい\nちゃんが\nき\n気\nが\nむ\n向\nいたとき、散歩に（　　　）んですよ。",
+    "prompt": "玄《げん》関《かん》にね、 運《うん》動《どう》靴《ぐつ》と帽《ぼう》子《し》を置いておくんですよ。おじいちゃんが気《き》が向《む》いたとき、散歩に（　　　）んですよ。",
     "options": [
       "出られるようにしておく",
       "出るようにしておく",
@@ -218,7 +218,10 @@
     ],
     "answer": "出られるようにしておく",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ようにして"
+    "classificationNote": "Đáp án chứa mẫu ようにして",
+    "meaning": "Ở lối vào, người ta để sẵn giày thể thao và mũ. Để khi ông muốn thì có thể đi dạo.",
+    "explanation": "「Vる／可能形＋ようにしておく」diễn tả việc chuẩn bị hoặc sắp xếp trước để một việc có thể xảy ra. Ở đây 出られるようにしておく nghĩa là chuẩn bị sẵn để ông có thể đi ra ngoài.",
+    "annotationStatus": "completed"
   },
   {
     "id": "04_q003",
@@ -226,7 +229,7 @@
     "exam": 4,
     "number": 3,
     "grammarId": "nado_nanka_nante",
-    "prompt": "私の作った料理を食べもしないで、まずい（　　　）言わな\nいでよ。",
+    "prompt": "私の作った料理を食べもしないで、まずい（　　　）言わないでよ。",
     "options": [
       "さえも",
       "までも",
@@ -243,7 +246,7 @@
     "exam": 4,
     "number": 11,
     "grammarId": "you_ni",
-    "prompt": "わが\nくに\n国\nの人も、いつか日本人のように一人で自由に外国旅\n行ができる（　　　）。",
+    "prompt": "わが国《くに》の人も、いつか日本人のように一人で自由に外国旅行ができる（　　　）。",
     "options": [
       "らしくならないかな",
       "ようにならないかな",
@@ -260,7 +263,7 @@
     "exam": 4,
     "number": 13,
     "grammarId": "you_ni",
-    "prompt": "よ\n世\nの\nなか\n中\nのことはAかBかとか、プラスかマイナスかとか、\nかみ\n神\nさま\n様\nか\nあく\n悪\nま\n魔\nかという\nもん\n問\nどう\n答\nは意味がない（　　　）思えてく\nる。",
+    "prompt": "世《よ》の中《なか》のことはAかBかとか、プラスかマイナスかとか、 神《かみ》様《さま》か悪《あく》魔《ま》かという問《もん》答《どう》は意味がない（　　　）思えてくる。",
     "options": [
       "ように",
       "らしく",
@@ -294,7 +297,7 @@
     "exam": 5,
     "number": 3,
     "grammarId": "nado_nanka_nante",
-    "prompt": "あの人が一番だ（　　　）驚いてしまいました。クラスでは\nせい\n成\nせき\n績\nがびりですよ。",
+    "prompt": "あの人が一番だ（　　　）驚いてしまいました。クラスでは成《せい》績《せき》がびりですよ。",
     "options": [
       "かのように",
       "かどうか",
@@ -311,7 +314,7 @@
     "exam": 5,
     "number": 4,
     "grammarId": "tame_ni",
-    "prompt": "コンピュータを\nふ\n普\nきゅう\n及\nさせる（　　　）、誰でも買えるよう\nな\nね\n値\nだん\n段\nが\nか\n欠\nかせない。",
+    "prompt": "コンピュータを普《ふ》及《きゅう》させる（　　　）、誰でも買えるような値《ね》段《だん》が欠《か》かせない。",
     "options": [
       "ためには",
       "ためでは",
@@ -328,7 +331,7 @@
     "exam": 5,
     "number": 8,
     "grammarId": "te_hajimete",
-    "prompt": "先生に教えて（　　　）\nすう\n数\nがく\n学\nのおもしろさが分かりまし\nた。",
+    "prompt": "先生に教えて（　　　） 数《すう》学《がく》のおもしろさが分かりました。",
     "options": [
       "いただいてはじめて",
       "さしあげてはじめて",
@@ -337,7 +340,10 @@
     ],
     "answer": "いただいてはじめて",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu てはじめて"
+    "classificationNote": "Đáp án chứa mẫu てはじめて",
+    "meaning": "Chỉ sau khi được thầy/cô dạy, tôi mới hiểu được sự thú vị của môn toán.",
+    "explanation": "「Vてはじめて」nhấn mạnh rằng nhờ trải qua hành động phía trước thì trạng thái/nhận thức phía sau mới có được. いただいて là cách khiêm nhường/lịch sự của もらって.",
+    "annotationStatus": "completed"
   },
   {
     "id": "05_q009",
@@ -345,7 +351,7 @@
     "exam": 5,
     "number": 9,
     "grammarId": "to_ieba",
-    "prompt": "せき\n石\nゆ\n油\nや\nせき\n石\nたん\n炭\nを\nげん\n原\nりょう\n料\nとする\nせい\n製\nひん\n品\n（　　　）、すぐ思い\n出すのはペットボトルだが、そのほかにも着る物から飲む薬まで\nいろいろある。",
+    "prompt": "石《せき》油《ゆ》や石《せき》炭《たん》を原《げん》料《りょう》とする製《せい》品《ひん》 （　　　）、すぐ思い出すのはペットボトルだが、そのほかにも着る物から飲む薬までいろいろある。",
     "options": [
       "といえば",
       "かぎり",
@@ -362,7 +368,7 @@
     "exam": 5,
     "number": 13,
     "grammarId": "you_ni",
-    "prompt": "今の会社では日本語はほとんど使いません。このままでは\n日本語が上手に（　　　）。",
+    "prompt": "今の会社では日本語はほとんど使いません。このままでは日本語が上手に（　　　）。",
     "options": [
       "話せるようにはしません",
       "話すようにはしません",
@@ -379,7 +385,7 @@
     "exam": 5,
     "number": 15,
     "grammarId": "temo",
-    "prompt": "あさ\n朝\nはや\n早\nくから\nよる\n夜\nおそ\n遅\nくまで\nひっ\n必\nし\n死\nに（　　　）\nせい\n生\nかつ\n活\nは\nゆた\n豊\nかにならないだろう。",
+    "prompt": "朝《あさ》早《はや》くから夜《よる》遅《おそ》くまで必《ひっ》死《し》に（　　　） 生《せい》活《かつ》は豊《ゆた》かにならないだろう。",
     "options": [
       "働いては",
       "働いても",
@@ -446,7 +452,7 @@
     "exam": 6,
     "number": 5,
     "grammarId": "gachi",
-    "prompt": "私は子供のころ、よく病気（　　　）、両親に心配をかけた\nものだ。",
+    "prompt": "私は子供のころ、よく病気（　　　）、両親に心配をかけたものだ。",
     "options": [
       "っぽくて",
       "やすくて",
@@ -463,7 +469,7 @@
     "exam": 6,
     "number": 8,
     "grammarId": "te_tまらない",
-    "prompt": "（　　　）、\nした\n下\nぎ\n着\nを何枚も着てきた。",
+    "prompt": "（　　　）、 下《した》着《ぎ》を何枚も着てきた。",
     "options": [
       "寒いことは寒いが",
       "寒いならいいが",
@@ -480,7 +486,7 @@
     "exam": 6,
     "number": 9,
     "grammarId": "to_ieba",
-    "prompt": "A：彼女は今ちょうど\nはな\n花\nざか\n盛\nりです。\nB：花盛り（　　　）、若くて\nもっと\n最\nも美しい年ごろですね。\nA：そのとおりです。",
+    "prompt": "A：彼女は今ちょうど花《はな》盛《ざか》りです。\nB：花盛り（　　　）、若くて最《もっと》も美しい年ごろですね。\nA：そのとおりです。",
     "options": [
       "というのに",
       "というより",
@@ -497,7 +503,7 @@
     "exam": 6,
     "number": 10,
     "grammarId": "toshite",
-    "prompt": "自分と\nかん\n関\nけい\n係\nがないと考えずに、自分の問題（　　　）この\n問題を考えてください。",
+    "prompt": "自分と関《かん》係《けい》がないと考えずに、自分の問題（　　　）この問題を考えてください。",
     "options": [
       "として",
       "にとって",
@@ -514,7 +520,7 @@
     "exam": 6,
     "number": 13,
     "grammarId": "you_ni",
-    "prompt": "これは\nむし\n虫\nの（　　　）見えるけど、虫ではなく、\nしょく\n植\nぶつ\n物\nの\nいっ\n一\nしゅ\n種\nである。",
+    "prompt": "これは虫《むし》の（　　　）見えるけど、虫ではなく、 植《しょく》物《ぶつ》の一《いっ》種《しゅ》である。",
     "options": [
       "とおりで",
       "とおりに",
@@ -523,7 +529,10 @@
     ],
     "answer": "ように",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ように"
+    "classificationNote": "Đáp án chứa mẫu ように",
+    "meaning": "Trông nó giống côn trùng, nhưng không phải côn trùng mà là một loài thực vật.",
+    "explanation": "「Nのように見える」diễn tả vẻ ngoài/cảm giác nhìn có vẻ giống như…; 見える là “trông thấy/có vẻ”.",
+    "annotationStatus": "completed"
   },
   {
     "id": "06_q023",
@@ -565,7 +574,7 @@
     "exam": 7,
     "number": 1,
     "grammarId": "kurai",
-    "prompt": "せめて月1回（　　　）\nやき\n焼\nにく\n肉\nや\n屋\nで\nどう\n同\nりょう\n僚\nと\nかん\n乾\nぱい\n杯\nできる（　　　\n）の\nよ\n余\nゆう\n裕\nがほしい。",
+    "prompt": "せめて月1回（　　　） 焼《やき》肉《にく》屋《や》で同《どう》僚《りょう》と乾《かん》杯《ぱい》できる（）の余《よ》裕《ゆう》がほしい。",
     "options": [
       "ほど／ぐらい",
       "ほど／なんて",
@@ -574,7 +583,10 @@
     ],
     "answer": "ほど／ぐらい",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ぐらい"
+    "classificationNote": "Đáp án chứa mẫu ぐらい",
+    "meaning": "Tôi muốn có đủ điều kiện để ít nhất mỗi tháng một lần có thể cụng ly với đồng nghiệp ở quán yakiniku.",
+    "explanation": "「Nほど／ぐらいの余裕」diễn tả mức độ/khả năng đủ để làm một việc. せめて nhấn mạnh mức tối thiểu mà người nói mong muốn.",
+    "annotationStatus": "completed"
   },
   {
     "id": "07_q008",
@@ -582,7 +594,7 @@
     "exam": 7,
     "number": 8,
     "grammarId": "to_ieba",
-    "prompt": "東京のような\nだい\n大\nと\n都\nかい\n会\nは、にぎやか（　　　）にぎやかですが、\n住みにくいと思います。",
+    "prompt": "東京のような大《だい》都《と》会《かい》は、にぎやか（　　　）にぎやかですが、 住みにくいと思います。",
     "options": [
       "と思うと",
       "と思ったら",
@@ -599,7 +611,7 @@
     "exam": 7,
     "number": 9,
     "grammarId": "toshite",
-    "prompt": "自分（　　　）\nま\n間\nちが\n違\nったことは言っていないと考えています。",
+    "prompt": "自分（　　　） 間《ま》違《ちが》ったことは言っていないと考えています。",
     "options": [
       "というのは",
       "としては",
@@ -616,7 +628,7 @@
     "exam": 7,
     "number": 11,
     "grammarId": "zu",
-    "prompt": "みんなは食事の時間や寝る時間を\nお\n惜\nしんで、休み（　　　）3週\n間もやり続けた。",
+    "prompt": "みんなは食事の時間や寝る時間を惜《お》しんで、休み（　　　）3週間もやり続けた。",
     "options": [
       "はして",
       "にして",
@@ -633,7 +645,7 @@
     "exam": 7,
     "number": 12,
     "grammarId": "you_ni",
-    "prompt": "彼は\nぐう\n偶\nぜん\n然\nの（　　　）ために、\nじ\n事\nこ\n故\nげん\n現\nば\n場\nをごまかした。",
+    "prompt": "彼は偶《ぐう》然《ぜん》の（　　　）ために、 事《じ》故《こ》現《げん》場《ば》をごまかした。",
     "options": [
       "ほうに見せる",
       "ほうに見える",
@@ -667,7 +679,7 @@
     "exam": 8,
     "number": 1,
     "grammarId": "kurai",
-    "prompt": "あんなばかな女の人を好きになるのは、\nやま\n山\nだ\n田\n（　　　）の\nものだ。",
+    "prompt": "あんなばかな女の人を好きになるのは、 山《やま》田《だ》 （　　　）のものだ。",
     "options": [
       "ほど",
       "くらい",
@@ -676,7 +688,10 @@
     ],
     "answer": "くらい",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu くらい"
+    "classificationNote": "Đáp án chứa mẫu くらい",
+    "meaning": "Yamada là kiểu người lại đi thích một người phụ nữ ngốc nghếch như thế.",
+    "explanation": "「Nくらい」có thể biểu thị mức độ hoặc phạm vi; trong cấu trúc 「～くらいのものだ」có sắc thái nhấn mạnh/đánh giá, cần hiểu theo ngữ cảnh câu.",
+    "annotationStatus": "completed"
   },
   {
     "id": "08_q012",
@@ -684,7 +699,7 @@
     "exam": 8,
     "number": 12,
     "grammarId": "zu",
-    "prompt": "なるほど、今日銀行が休みの（　　　）。\nしゅく\n祝\nじつ\n日\nなんだか\nら。",
+    "prompt": "なるほど、今日銀行が休みの（　　　）。 祝《しゅく》日《じつ》なんだから。",
     "options": [
       "わけだ",
       "はずだ",
@@ -701,7 +716,7 @@
     "exam": 8,
     "number": 13,
     "grammarId": "wake_nai",
-    "prompt": "こんな難しい\nすう\n数\nがく\n学\nはまだ小学生の息子には（　　　）。",
+    "prompt": "こんな難しい数《すう》学《がく》はまだ小学生の息子には（　　　）。",
     "options": [
       "できないべきだ",
       "できることか",
@@ -735,7 +750,7 @@
     "exam": 9,
     "number": 1,
     "grammarId": "kurai",
-    "prompt": "せん\n千\nメートル泳ぐ（　　　）\nすい\n水\nえい\n泳\nせん\n選\nしゅ\n手\nだった彼には\nよう\n容\nい\n易\nなことだ。",
+    "prompt": "千《せん》メートル泳ぐ（　　　） 水《すい》泳《えい》選《せん》手《しゅ》だった彼には容《よう》易《い》なことだ。",
     "options": [
       "ならいいが",
       "ならいいから",
@@ -744,7 +759,10 @@
     ],
     "answer": "ぐらいのことは",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ぐらい"
+    "classificationNote": "Đáp án chứa mẫu ぐらい",
+    "meaning": "Đối với anh ấy, người từng là vận động viên bơi lội có thể bơi 1.000 mét, thì việc bơi chừng đó là chuyện dễ dàng.",
+    "explanation": "「Vるぐらいのこと」diễn tả việc ở mức độ đơn giản/không đáng kể đối với người được nói đến. 彼には容易なことだ củng cố ý “chuyện dễ”.",
+    "annotationStatus": "completed"
   },
   {
     "id": "09_q004",
@@ -752,7 +770,7 @@
     "exam": 9,
     "number": 4,
     "grammarId": "you_ni",
-    "prompt": "そう\n総\nり\n理\nだい\n大\nじん\n臣\nは\nい\n以\nか\n下\nの（　　　）\nの\n述\nべました。",
+    "prompt": "総《そう》理《り》大《だい》臣《じん》は以《い》下《か》の（　　　） 述《の》べました。",
     "options": [
       "ように",
       "ようで",
@@ -769,7 +787,7 @@
     "exam": 9,
     "number": 5,
     "grammarId": "ni_yotte",
-    "prompt": "ちん\n賃\nぎん\n金\n上げをしようとするときは、\nしょく\n職\nいん\n員\nが男か女か（　　　\n）\nちが\n違\nった\nき\n基\nじゅん\n準\nを取るべきではない。",
+    "prompt": "賃《ちん》金《ぎん》上げをしようとするときは、 職《しょく》員《いん》が男か女か（） 違《ちが》った基《き》準《じゅん》を取るべきではない。",
     "options": [
       "に分けて",
       "にして",
@@ -778,7 +796,10 @@
     ],
     "answer": "によって",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu によって"
+    "classificationNote": "Đáp án chứa mẫu によって",
+    "meaning": "Khi muốn tăng lương, không nên đặt ra tiêu chuẩn khác nhau tùy theo nhân viên là nam hay nữ.",
+    "explanation": "「Nによって」diễn tả sự khác biệt tùy theo đối tượng/điều kiện. Ở đây giới tính là căn cứ làm thay đổi tiêu chuẩn.",
+    "annotationStatus": "completed"
   },
   {
     "id": "09_q010",
@@ -786,7 +807,7 @@
     "exam": 9,
     "number": 10,
     "grammarId": "toshite",
-    "prompt": "たとえば、君が\nとう\n当\nじ\n事\nしゃ\n者\n（　　　）、相手の気持ちを考え\nてください。",
+    "prompt": "たとえば、君が当《とう》事《じ》者《しゃ》 （　　　）、相手の気持ちを考えてください。",
     "options": [
       "にできて",
       "として",
@@ -803,7 +824,7 @@
     "exam": 9,
     "number": 12,
     "grammarId": "zu",
-    "prompt": "結婚して半年もたたないうちに\nつま\n妻\nがこの家を出ていってし\nまった。「（　　　）」と思っていたが、しかたがなかった。",
+    "prompt": "結婚して半年もたたないうちに妻《つま》がこの家を出ていってしまった。「（　　　）」と思っていたが、しかたがなかった。",
     "options": [
       "こんなはずではなかったから",
       "こんなはずではなかったのに",
@@ -837,7 +858,7 @@
     "exam": 10,
     "number": 1,
     "grammarId": "kurai",
-    "prompt": "たとえマンションの\nや\n家\nちん\n賃\nは\nはら\n払\nえたとしても、\nしょく\n食\nたく\n卓\nに\nの\n載\nるのは\nなっ\n納\nとう\n豆\nと\nみ\n味\nそ\n噌\nしる\n汁\n（　　　）。",
+    "prompt": "たとえマンションの家《や》賃《ちん》は払《はら》えたとしても、 食《しょく》卓《たく》に載《の》るのは納《なっ》豆《とう》と味《み》噌《そ》汁《しる》 （　　　）。",
     "options": [
       "と見える",
       "みたいだ",
@@ -846,7 +867,10 @@
     ],
     "answer": "ぐらいだ",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ぐらい"
+    "classificationNote": "Đáp án chứa mẫu ぐらい",
+    "meaning": "Dù có trả được tiền thuê căn hộ đi nữa thì bữa ăn cũng chỉ có natto và canh miso mà thôi.",
+    "explanation": "「Nぐらいだ」nhấn mạnh giới hạn hoặc tình trạng chỉ đến mức đó. Câu nêu hoàn cảnh thiếu thốn: bữa ăn chỉ có natto và canh miso.",
+    "annotationStatus": "completed"
   },
   {
     "id": "10_q004",
@@ -854,7 +878,7 @@
     "exam": 10,
     "number": 4,
     "grammarId": "you_ni",
-    "prompt": "いつも\nねっ\n熱\nしん\n心\nに人の仕事を手伝っている（　　　）、\nせん\n先\nぱい\n輩\nの\n山田さんはわたしのことも\nし\n指\nどう\n導\nしてくださいました。",
+    "prompt": "いつも熱《ねっ》心《しん》に人の仕事を手伝っている（　　　）、 先《せん》輩《ぱい》山田さんはわたしのことも《の》指《し》導《どう》してくださいました。",
     "options": [
       "らしく",
       "ように",
@@ -871,7 +895,7 @@
     "exam": 10,
     "number": 6,
     "grammarId": "mushiro",
-    "prompt": "古いスタイルのものを\nも\n模\nほう\n倣\nするぐらいなら（　　　）、新\nしく\nせっ\n設\nけい\n計\nしたほうがいいんだ。",
+    "prompt": "古いスタイルのものを模《も》倣《ほう》するぐらいなら（　　　）、新しく設《せっ》計《けい》したほうがいいんだ。",
     "options": [
       "これほど",
       "それほど",
@@ -888,7 +912,7 @@
     "exam": 10,
     "number": 8,
     "grammarId": "to_shitara",
-    "prompt": "日本語を毎日勉強する（　　　）、1年ぐらいで日常会話がで\nきるはずだ。",
+    "prompt": "日本語を毎日勉強する（　　　）、1年ぐらいで日常会話ができるはずだ。",
     "options": [
       "としても",
       "かぎりで",
@@ -905,7 +929,7 @@
     "exam": 10,
     "number": 9,
     "grammarId": "ni_kansuru",
-    "prompt": "この問題（　　　）、もう少しみんなでよく考えてみてくだ\nさい。",
+    "prompt": "この問題（　　　）、もう少しみんなでよく考えてみてください。",
     "options": [
       "に際しては",
       "に関しては",
@@ -922,7 +946,7 @@
     "exam": 10,
     "number": 10,
     "grammarId": "zu",
-    "prompt": "ぶ\n部\nか\n下\nの山田さんが会議のことを課長に（　　　）、来なか\nったのはなぜでしょう。",
+    "prompt": "部《ぶ》下《か》の山田さんが会議のことを課長に（　　　）、来なかったのはなぜでしょう。",
     "options": [
       "知っておくはずなのですが",
       "知っておいたはずなのですが",
@@ -973,7 +997,7 @@
     "exam": 10,
     "number": 14,
     "grammarId": "temo",
-    "prompt": "社員：母が重い病気で入院して、わたしは\nかん\n看\nびょう\n病\nをしなけれ\nばならないので、どうか一週間ほど仕事を（　　　）。\n課長：一週間か。ちょっと長いけど、しかたがないなあ。",
+    "prompt": "社員：母が重い病気で入院して、わたしは看《かん》病《びょう》ばならないので、どうか一週間ほど仕事を（　　　）。《をしなけれ》課長：一週間か。ちょっと長いけど、しかたがないなあ。",
     "options": [
       "休ませてもらいませんか",
       "休ませてもらえませんか",
@@ -1041,7 +1065,7 @@
     "exam": 11,
     "number": 6,
     "grammarId": "kurai",
-    "prompt": "公園を散歩するだけで（　　　）、山に登ったら病気になっ\nてしまうだろう。",
+    "prompt": "公園を散歩するだけで（　　　）、山に登ったら病気になってしまうだろう。",
     "options": [
       "疲れるからといって",
       "疲れそうになったから",
@@ -1050,7 +1074,10 @@
     ],
     "answer": "疲れるぐらいなら",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ぐらい"
+    "classificationNote": "Đáp án chứa mẫu ぐらい",
+    "meaning": "Chỉ đi dạo trong công viên thôi mà đã mệt thì nếu leo núi có lẽ sẽ đổ bệnh mất.",
+    "explanation": "「Vるぐらいなら」đưa ra lựa chọn so sánh: nếu phải đến mức làm A thì thà/chọn B còn hơn. Câu nhấn mạnh việc leo núi còn gây hậu quả nặng hơn.",
+    "annotationStatus": "completed"
   },
   {
     "id": "11_q007",
@@ -1058,7 +1085,7 @@
     "exam": 11,
     "number": 7,
     "grammarId": "zu",
-    "prompt": "薬を（　　　）、あなたの病気ははやく\nなお\n治\nるはずがないです\nよ。",
+    "prompt": "薬を（　　　）、あなたの病気ははやく治《なお》るはずがないですよ。",
     "options": [
       "飲めば飲むほど",
       "飲むのに対して",
@@ -1075,7 +1102,7 @@
     "exam": 11,
     "number": 13,
     "grammarId": "hodo",
-    "prompt": "しゅう\n収\nにゅう\n入\nが増えれば、\nぜい\n税\nきん\n金\nも増えるわけですから、\nじっ\n実\nしつ\n質\nしょ\n所\nとく\n得\nは（　　　）。",
+    "prompt": "収《しゅう》入《にゅう》が増えれば、 税《ぜい》金《きん》も増えるわけですから、 実《じっ》質《しつ》所《しょ》得《とく》は（　　　）。",
     "options": [
       "あまり多くてはいけません",
       "少し多くならずにはいられません",
@@ -1084,7 +1111,10 @@
     ],
     "answer": "さほど多くなりません",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ほど"
+    "classificationNote": "Đáp án chứa mẫu ほど",
+    "meaning": "Thu nhập tăng thì thuế cũng tăng, vì vậy thu nhập thực tế không tăng nhiều đến thế.",
+    "explanation": "「さほど～ない」nghĩa là “không … đến thế/không nhiều lắm”, thường đi với phủ định. 多くなりません = không tăng nhiều.",
+    "annotationStatus": "completed"
   },
   {
     "id": "11_q021",
@@ -1126,7 +1156,7 @@
     "exam": 12,
     "number": 3,
     "grammarId": "hodo",
-    "prompt": "じつ\n実\nはあの人は人に（　　　）\nえら\n偉\nい人間ではない。",
+    "prompt": "実《じつ》はあの人は人に（　　　） 偉《えら》い人間ではない。",
     "options": [
       "言いたいだけ",
       "言いたいほど",
@@ -1135,7 +1165,10 @@
     ],
     "answer": "言われているほど",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ほど"
+    "classificationNote": "Đáp án chứa mẫu ほど",
+    "meaning": "Thực ra người đó không tài giỏi đến mức như mọi người vẫn nói.",
+    "explanation": "「～ほど」dùng để nêu mức độ; 「言われているほど～ない」nghĩa là “không … đến mức người ta vẫn nói”.",
+    "annotationStatus": "completed"
   },
   {
     "id": "12_q012",
@@ -1143,7 +1176,7 @@
     "exam": 12,
     "number": 12,
     "grammarId": "toshite",
-    "prompt": "ね\n値\nだん\n段\n（　　　）、味の良さはこのレストランが一番だ。",
+    "prompt": "値《ね》段《だん》 （　　　）、味の良さはこのレストランが一番だ。",
     "options": [
       "のかわりに",
       "は別として",
@@ -1160,7 +1193,7 @@
     "exam": 13,
     "number": 1,
     "grammarId": "koso",
-    "prompt": "せん\n先\nがっ\n学\nき\n期\nの試験に失敗した。\nいま\n今\nがっ\n学\nき\n期\n（　　　）はいい\nせい\n成\nせき\n績\nを取ってみせよう。",
+    "prompt": "先《せん》学《がっ》期《き》の試験に失敗した。 今《いま》学《がっ》期《き》 （　　　）はいい成《せい》績《せき》を取ってみせよう。",
     "options": [
       "また",
       "だけ",
@@ -1177,7 +1210,7 @@
     "exam": 13,
     "number": 8,
     "grammarId": "naide",
-    "prompt": "A：たいていの\nじょ\n女\nせい\n性\nは自分の\nねん\n年\nれい\n齢\nを書き（　　　）と言っ\nている。\nB：というのは、自分の年齢を人に知られたくないということ\nだね。",
+    "prompt": "A：たいていの女《じょ》性《せい》は自分の年《ねん》齢《れい》を書き（　　　）と言っている。\nB：というのは、自分の年齢を人に知られたくないということだね。",
     "options": [
       "入れてもいい気持ちだ",
       "入れない予定だ",
@@ -1186,7 +1219,10 @@
     ],
     "answer": "入れないでほしい",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ないで"
+    "classificationNote": "Đáp án chứa mẫu ないで",
+    "meaning": "A: Hầu hết phụ nữ đều nói rằng họ không muốn người khác ghi tuổi của mình. B: Ý là họ không muốn người khác biết tuổi của mình, đúng không?",
+    "explanation": "「Vないでほしい」diễn tả mong muốn người khác đừng làm một việc. 入れないでほしい = mong đừng ghi/điền vào.",
+    "annotationStatus": "completed"
   },
   {
     "id": "13_q009",
@@ -1194,7 +1230,7 @@
     "exam": 13,
     "number": 9,
     "grammarId": "hodo",
-    "prompt": "A：\nかお\n顔\nいろ\n色\nが悪いね。病気じゃない？\nB：いや、病気っていう（　　　）じゃないけど、ちょっと\nい\n胃\nの\nちょう\n調\nし\n子\nが悪いんだ。",
+    "prompt": "A：顔《かお》色《いろ》が悪いね。病気じゃない？\nB：いや、病気っていう（　　　）じゃないけど、ちょっと胃《い》の調《ちょう》子《し》が悪いんだ。",
     "options": [
       "ぐらい",
       "ばかり",
@@ -1211,7 +1247,7 @@
     "exam": 13,
     "number": 12,
     "grammarId": "ni_suginai",
-    "prompt": "三ヶ月日本語を勉強したといっても、100\nじ\n字\nてい\n程\nど\n度\nの漢字を\n覚えた（　　　）。",
+    "prompt": "三ヶ月日本語を勉強したといっても、100 字《じ》程《てい》度《ど》の漢字を覚えた（　　　）。",
     "options": [
       "ほどのことだ",
       "とばかり思っている",
@@ -1228,7 +1264,7 @@
     "exam": 13,
     "number": 15,
     "grammarId": "bakari",
-    "prompt": "自分のこと（　　　）考えてはいけません。つまり、自分の\nこと（　　　）でなく、\nた\n他\nにん\n人\nのことも考えなければなりませ\nん。",
+    "prompt": "自分のこと（　　　）考えてはいけません。つまり、自分のこと（　　　）でなく、 他《た》人《にん》のことも考えなければなりません。",
     "options": [
       "について／だけ",
       "ほど／だけ",
@@ -1237,7 +1273,10 @@
     ],
     "answer": "ばかり／だけ",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ばかり"
+    "classificationNote": "Đáp án chứa mẫu ばかり",
+    "meaning": "Không được chỉ nghĩ đến bản thân. Nói cách khác, không chỉ nghĩ đến mình mà còn phải nghĩ đến người khác nữa.",
+    "explanation": "「Nばかり」nhấn mạnh sự tập trung vào một đối tượng; 「Nだけでなく」mang nghĩa “không chỉ… mà còn…”. Cặp đáp án phân biệt ý “chỉ nghĩ cho mình” và “không chỉ mình mà cả người khác”.",
+    "annotationStatus": "completed"
   },
   {
     "id": "13_q023",
@@ -1296,7 +1335,7 @@
     "exam": 14,
     "number": 1,
     "grammarId": "koso",
-    "prompt": "きょう\n教\nしょく\n職\nいん\n員\nと学生の\nしん\n信\nらい\n頼\n関係が（　　　）、\nけん\n健\nこう\n康\nな\nがく\n学\nしゅう\n習\nかん\n環\nきょう\n境\nが\nな\n成\nり\nた\n立\nつものである。",
+    "prompt": "教《きょう》職《しょく》員《いん》と学生の信《しん》頼《らい》関係が（　　　）、 健《けん》康《こう》な学《がく》習《しゅう》環《かん》境《きょう》が成《な》り立《た》つものである。",
     "options": [
       "あってこそ",
       "あるのでは",
@@ -1313,7 +1352,7 @@
     "exam": 14,
     "number": 3,
     "grammarId": "hodo",
-    "prompt": "そんなに\nあやま\n謝\nる（　　　）から、気にしないでください。",
+    "prompt": "そんなに謝《あやま》る（　　　）から、気にしないでください。",
     "options": [
       "わけのことでもない",
       "ほどのことでもない",
@@ -1330,7 +1369,7 @@
     "exam": 14,
     "number": 10,
     "grammarId": "to_tomo_ni",
-    "prompt": "父（　　　）先生のお\nたく\n宅\nを\nうかが\n伺\nいました。",
+    "prompt": "父（　　　）先生のお宅《たく》を伺《うかが》いました。",
     "options": [
       "とともに",
       "とどうじに",
@@ -1364,7 +1403,7 @@
     "exam": 15,
     "number": 3,
     "grammarId": "hodo",
-    "prompt": "物の\nたい\n体\nせき\n積\nが多く、\nじゅう\n重\nりょう\n量\nが（　　　）\nか\n価\nち\n値\nが高いのは\nとう\n当\nぜん\n然\nだ。ダイヤモンドがその\nてん\n典\nけい\n型\nだ。",
+    "prompt": "物の体《たい》積《せき》が多く、 重《じゅう》量《りょう》が（　　　） 価《か》値《ち》が高いのは当《とう》然《ぜん》だ。ダイヤモンドがその典《てん》型《けい》だ。",
     "options": [
       "軽いぐらい",
       "重いぐらい",
@@ -1381,7 +1420,7 @@
     "exam": 15,
     "number": 10,
     "grammarId": "to_tomo_ni",
-    "prompt": "働く\nしゅ\n主\nふ\n婦\nが多くなる（　　　）、家事を\nて\n手\nつだ\n伝\nう男の人\nも増えてきた。",
+    "prompt": "働く主《しゅ》婦《ふ》が多くなる（　　　）、家事を手《て》伝《つだ》う男の人も増えてきた。",
     "options": [
       "とともに",
       "と比べ",
@@ -1398,7 +1437,7 @@
     "exam": 15,
     "number": 13,
     "grammarId": "beki",
-    "prompt": "あく\n握\nしゅ\n手\nは上の人から（　　　）もので、下の人から\nもと\n求\nめる\n（　　　）の。これは\nじょう\n常\nしき\n識\nよ。",
+    "prompt": "握《あく》手《しゅ》は上の人から（　　　）もので、下の人から求《もと》める （　　　）の。これは常《じょう》識《しき》よ。",
     "options": [
       "すべき／べき",
       "すべきはない／べきもない",
@@ -1432,7 +1471,7 @@
     "exam": 16,
     "number": 1,
     "grammarId": "de_sae",
-    "prompt": "くん\n訓\nよ\n読\nみは日本人（　　　）、ときどき\nま\n間\nちが\n違\nえるのに、あ\nなたの読みは\nせい\n正\nかく\n確\nです。たいしたものですね。",
+    "prompt": "訓《くん》読《よ》みは日本人（　　　）、ときどき間《ま》違《ちが》えるのに、あなたの読みは正《せい》確《かく》です。たいしたものですね。",
     "options": [
       "でまで",
       "てでも",
@@ -1449,7 +1488,7 @@
     "exam": 16,
     "number": 6,
     "grammarId": "no_you_na",
-    "prompt": "A：その\nし\n仕\nごと\n事\nは（　　　）したらいいですか。\nB：さあ、どうやればいいか私にも分かりませんけれど。",
+    "prompt": "A：その仕《し》事《ごと》は（　　　）したらいいですか。\nB：さあ、どうやればいいか私にも分かりませんけれど。",
     "options": [
       "どういって",
       "どれほど",
@@ -1466,7 +1505,7 @@
     "exam": 16,
     "number": 10,
     "grammarId": "to_tomo_ni",
-    "prompt": "科学は人間に\nしあわ\n幸\nせを\nあた\n与\nえる（　　　）、\nさい\n災\nなん\n難\nに\nあ\n遭\nわせ\nることもある。",
+    "prompt": "科学は人間に幸《しあわ》せを与《あた》える（　　　）、 災《さい》難《なん》に遭《あ》わせることもある。",
     "options": [
       "ものだから",
       "ことから",
@@ -1483,7 +1522,7 @@
     "exam": 16,
     "number": 11,
     "grammarId": "ni_tsurete",
-    "prompt": "自動車の\nふ\n普\nきゅう\n及\n（　　　）、\nこう\n交\nつう\n通\nじ\n事\nこ\n故\nが多くなってき\nた。",
+    "prompt": "自動車の普《ふ》及《きゅう》 （　　　）、 交《こう》通《つう》事《じ》故《こ》が多くなってきた。",
     "options": [
       "につれて",
       "のようで",
@@ -1500,7 +1539,7 @@
     "exam": 16,
     "number": 12,
     "grammarId": "beki",
-    "prompt": "ああ、犬の\nせ\n世\nわ\n話\n、たいへんだ。\nか\n飼\nう（　　　）ではなか\nったなあ。",
+    "prompt": "ああ、犬の世《せ》話《わ》、たいへんだ。 飼《か》う（　　　）ではなかったなあ。",
     "options": [
       "つもり",
       "ばかり",
@@ -1534,7 +1573,7 @@
     "exam": 17,
     "number": 7,
     "grammarId": "hodo",
-    "prompt": "東京の家は高いとは聞いていたが、（　　　）とは思っていな\nかった。",
+    "prompt": "東京の家は高いとは聞いていたが、（　　　）とは思っていなかった。",
     "options": [
       "これほど",
       "このようだ",
@@ -1551,7 +1590,7 @@
     "exam": 17,
     "number": 12,
     "grammarId": "ni_totte",
-    "prompt": "私（　　　）一番楽しいのは友達と一緒におしゃべりをして\nいるときだ。",
+    "prompt": "私（　　　）一番楽しいのは友達と一緒におしゃべりをしているときだ。",
     "options": [
       "にとって",
       "に対して",
@@ -1602,7 +1641,7 @@
     "exam": 18,
     "number": 6,
     "grammarId": "hodo",
-    "prompt": "A：料理がお上手ですね。\nB：いいえ、（　　　）。奥様のほうがわたくしよりずっと\n上手ですよ。",
+    "prompt": "A：料理がお上手ですね。\nB：いいえ、（　　　）。奥様のほうがわたくしよりずっと上手ですよ。",
     "options": [
       "それほどでもおりません",
       "それほどでもありません",
@@ -1619,7 +1658,7 @@
     "exam": 18,
     "number": 8,
     "grammarId": "naide",
-    "prompt": "子供に\nた\n足\nし\nざん\n算\nと\nひ\n引\nき\nざん\n算\nを（　　　）、いきなり\nか\n掛\nけ\nざん\n算\n、\nわ\n割\nり\nざん\n算\nをさせても、それは無理よ。",
+    "prompt": "子供に足《た》し算《ざん》と引《ひ》き算《ざん》を（　　　）、いきなり掛《か》け算《ざん》、 割《わ》り算《ざん》をさせても、それは無理よ。",
     "options": [
       "させてみてから",
       "させてもみないで",
@@ -1628,7 +1667,10 @@
     ],
     "answer": "させてもみないで",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ないで"
+    "classificationNote": "Đáp án chứa mẫu ないで",
+    "meaning": "Nếu còn chưa cho trẻ thử làm phép cộng và phép trừ mà đã bắt chúng làm phép nhân và phép chia ngay thì thật quá sức.",
+    "explanation": "「Vさせてもみないで」gồm 使役形＋てみる＋ないで: chưa cho thử làm việc đơn giản mà đã yêu cầu việc khó hơn. Câu nhấn mạnh trình tự không hợp lý.",
+    "annotationStatus": "completed"
   },
   {
     "id": "18_q009",
@@ -1636,7 +1678,7 @@
     "exam": 18,
     "number": 9,
     "grammarId": "to_ittara",
-    "prompt": "その家のお\nじょう\n嬢\nさんの美しいこと（　　　）、言葉で\nあら\n表\nわせ\nないぐらいですね。",
+    "prompt": "その家のお嬢《じょう》さんの美しいこと（　　　）、言葉で表《あら》わせないぐらいですね。",
     "options": [
       "といったら",
       "といってから",
@@ -1653,7 +1695,7 @@
     "exam": 19,
     "number": 9,
     "grammarId": "to_ittemo",
-    "prompt": "財布を落とした（　　　）、中には2,000円ぐらいしか入ってい\nなかったし、その財布もわたしが自分で\nさい\n再\nせい\n生\nし\n紙\nで作ったので、そ\nんなに\nかな\n悲\nしんではいません。",
+    "prompt": "財布を落とした（　　　）、中には2,000円ぐらいしか入っていなかったし、その財布もわたしが自分で再《さい》生《せい》紙《し》で作ったので、そんなに悲《かな》しんではいません。",
     "options": [
       "からには",
       "といっても",
@@ -1670,7 +1712,7 @@
     "exam": 19,
     "number": 13,
     "grammarId": "toshite",
-    "prompt": "せん\n戦\nご\n後\nの日本は自動車\nさん\n産\nぎょう\n業\nや電子産業を中心（　　　）工業\n化を\nすす\n進\nめていた。",
+    "prompt": "戦《せん》後《ご》の日本は自動車産《さん》業《ぎょう》や電子産業を中心（　　　）工業化を進《すす》めていた。",
     "options": [
       "といって",
       "と考えて",
@@ -1704,7 +1746,7 @@
     "exam": 20,
     "number": 5,
     "grammarId": "temo",
-    "prompt": "先生の\nたち\n立\nば\n場\n（　　　）やたらに子供に\nこ\n小\nづか\n遣\nいをやるのはい\nいことではない。",
+    "prompt": "先生の立《たち》場《ば》 （　　　）やたらに子供に小《こ》遣《づか》いをやるのはいいことではない。",
     "options": [
       "ということは",
       "ばかりか",
@@ -1721,7 +1763,7 @@
     "exam": 20,
     "number": 9,
     "grammarId": "kurai",
-    "prompt": "私は日本語が話せるといってもあいさつ（　　　）、たいし\nたものではないよ。",
+    "prompt": "私は日本語が話せるといってもあいさつ（　　　）、たいしたものではないよ。",
     "options": [
       "おかげで",
       "なんかで",
@@ -1730,7 +1772,10 @@
     ],
     "answer": "ぐらいで",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ぐらい"
+    "classificationNote": "Đáp án chứa mẫu ぐらい",
+    "meaning": "Dù nói là tôi biết tiếng Nhật, nhưng cũng chỉ ở mức chào hỏi thôi, chẳng có gì đáng kể.",
+    "explanation": "「Nぐらい」ở đây giới hạn mức độ: chỉ đến mức chào hỏi. たいしたものではない = không có gì đáng kể.",
+    "annotationStatus": "completed"
   },
   {
     "id": "20_q012",
@@ -1738,7 +1783,7 @@
     "exam": 20,
     "number": 12,
     "grammarId": "muki",
-    "prompt": "家の仕事は男の人たち（　　　）ないという意見があります\nが、わたしはそうは思いません。",
+    "prompt": "家の仕事は男の人たち（　　　）ないという意見がありますが、わたしはそうは思いません。",
     "options": [
       "向きでは",
       "向かいでは",
@@ -1772,7 +1817,7 @@
     "exam": 21,
     "number": 4,
     "grammarId": "uchi_ni",
-    "prompt": "A：ああ、この本、まだ読み終わってないのに、\nかえ\n返\nす時間にな\nりそうですよ。\nB：\nき\n決\nまった時間の（　　　）\nかえ\n返\nしたほうがいいですね。",
+    "prompt": "A：ああ、この本、まだ読み終わってないのに、 返《かえ》す時間になりそうですよ。\nB：決《き》まった時間の（　　　） 返《かえ》したほうがいいですね。",
     "options": [
       "うちで",
       "うちに",
@@ -1789,7 +1834,7 @@
     "exam": 21,
     "number": 7,
     "grammarId": "temo",
-    "prompt": "ガールフレンドの作った料理はたとえあんまりおいしく（　　　\n）、全部食べるようにしている。",
+    "prompt": "ガールフレンドの作った料理はたとえあんまりおいしく（）、全部食べるようにしている。",
     "options": [
       "ないと",
       "なくても",
@@ -1806,7 +1851,7 @@
     "exam": 21,
     "number": 10,
     "grammarId": "bakari",
-    "prompt": "A：ゆうべはどうして先生の\nそう\n送\nべつ\n別\nかい\n会\nに来なかったんですか。\nB：えっ、ゆうべだったんですか。今晩だ（　　　）けど。",
+    "prompt": "A：ゆうべはどうして先生の送《そう》別《べつ》会《かい》に来なかったんですか。\nB：えっ、ゆうべだったんですか。今晩だ（　　　）けど。",
     "options": [
       "とだけは思っていました",
       "とばかり思っていました",
@@ -1815,7 +1860,10 @@
     ],
     "answer": "とばかり思っていました",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ばかり"
+    "classificationNote": "Đáp án chứa mẫu ばかり",
+    "meaning": "A: Tối qua sao bạn không đến buổi tiệc chia tay thầy/cô? B: Hả, là tối qua à? Tôi cứ nghĩ là tối nay cơ.",
+    "explanation": "「～とばかり思っていた」diễn tả cứ đinh ninh/nghĩ rằng là như vậy. Người nói đã hiểu nhầm ngày tổ chức.",
+    "annotationStatus": "completed"
   },
   {
     "id": "21_q024",
@@ -1840,7 +1888,7 @@
     "exam": 22,
     "number": 4,
     "grammarId": "uchi_ni",
-    "prompt": "ねむ\n眠\nくならない（　　　）、宿題をしてしまうようにしています。",
+    "prompt": "眠《ねむ》くならない（　　　）、宿題をしてしまうようにしています。",
     "options": [
       "うちに",
       "ように",
@@ -1857,7 +1905,7 @@
     "exam": 22,
     "number": 7,
     "grammarId": "tabi_ni",
-    "prompt": "その\nち\n地\nほう\n方\nは\nたい\n台\nふう\n風\nが来る（　　　）、ひどい\nひ\n被\nがい\n害\nを受ける。",
+    "prompt": "その地《ち》方《ほう》は台《たい》風《ふう》が来る（　　　）、ひどい被《ひ》害《がい》を受ける。",
     "options": [
       "おきに",
       "のには",
@@ -1874,7 +1922,7 @@
     "exam": 22,
     "number": 10,
     "grammarId": "bakari",
-    "prompt": "学校で\nせい\n成\nせき\n績\nがよくない生徒は大人になっても\nえら\n偉\nい人間になれな\nいと（　　　）言えない。",
+    "prompt": "学校で成《せい》績《せき》がよくない生徒は大人になっても偉《えら》い人間になれないと（　　　）言えない。",
     "options": [
       "ばかりは",
       "ばかりが",
@@ -1883,7 +1931,10 @@
     ],
     "answer": "ばかりは",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu ばかり"
+    "classificationNote": "Đáp án chứa mẫu ばかり",
+    "meaning": "Không thể nói rằng học sinh có thành tích kém ở trường thì khi lớn lên cũng nhất định không thể trở thành người xuất chúng.",
+    "explanation": "「～ばかりは」ở đây kết hợp với 言えない để phủ định việc khẳng định tuyệt đối; cần hiểu cả cụm theo ngữ cảnh: không thể chỉ dựa vào thành tích ở trường mà kết luận như vậy.",
+    "annotationStatus": "completed"
   },
   {
     "id": "22_q011",
@@ -1891,7 +1942,7 @@
     "exam": 22,
     "number": 11,
     "grammarId": "ni_yotte",
-    "prompt": "新しい\nりゅう\n流\nこう\n行\nご\n語\nは若い人たち（　　　）どんどん作られてい\nる。",
+    "prompt": "新しい流《りゅう》行《こう》語《ご》は若い人たち（　　　）どんどん作られている。",
     "options": [
       "にとって",
       "に対して",
@@ -1900,7 +1951,10 @@
     ],
     "answer": "によって",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu によって"
+    "classificationNote": "Đáp án chứa mẫu によって",
+    "meaning": "Những từ ngữ thịnh hành mới liên tục được giới trẻ tạo ra.",
+    "explanation": "「Nによって」đánh dấu tác nhân trong câu bị động hoặc chủ thể tạo ra một sự việc. 若い人たちによって = do những người trẻ tạo ra.",
+    "annotationStatus": "completed"
   },
   {
     "id": "22_q023",
@@ -1925,7 +1979,7 @@
     "exam": 23,
     "number": 4,
     "grammarId": "nai_uchi_ni",
-    "prompt": "ビール20本が30分と（　　　）\nから\n空\nになった。",
+    "prompt": "ビール20本が30分と（　　　） 空《から》になった。",
     "options": [
       "たっているうちに",
       "たたないうちに",
@@ -1942,7 +1996,7 @@
     "exam": 23,
     "number": 11,
     "grammarId": "ni_yotte",
-    "prompt": "しな\n品\nもの\n物\nを\nそく\n速\nたつ\n達\nで送る場合、\nめ\n目\nかた\n方\nと距離（　　　）\nそう\n送\nりょう\n料\nが\nそう\n相\nとう\n当\n違ってくるから、注意してください。",
+    "prompt": "品《しな》物《もの》を速《そく》達《たつ》で送る場合、 目《め》方《かた》と距離（　　　） 送《そう》料《りょう》が相《そう》当《とう》違ってくるから、注意してください。",
     "options": [
       "によっては",
       "については",
@@ -1951,7 +2005,10 @@
     ],
     "answer": "によっては",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu によって"
+    "classificationNote": "Đáp án chứa mẫu によって",
+    "meaning": "Khi gửi hàng chuyển phát nhanh, phí vận chuyển sẽ khác nhau đáng kể tùy theo trọng lượng và khoảng cách, vì vậy hãy chú ý.",
+    "explanation": "「Nによっては」diễn tả “tùy trường hợp/tùy vào… mà…”. Ở đây phí thay đổi theo trọng lượng và khoảng cách.",
+    "annotationStatus": "completed"
   },
   {
     "id": "23_q013",
@@ -1959,7 +2016,7 @@
     "exam": 23,
     "number": 13,
     "grammarId": "ni_nareru",
-    "prompt": "いま\n今\n、\nた\n田\nなか\n中\nさんから、\nでん\n電\nわ\n話\nがございました。30\nぷん\n分\nほどで\n（　　　）そうです。",
+    "prompt": "今《いま》、 田《た》中《なか》さんから、 電《でん》話《わ》がございました。30 分《ぷん》ほどで （　　　）そうです。",
     "options": [
       "お見になる",
       "お見もらう",
@@ -1976,7 +2033,7 @@
     "exam": 24,
     "number": 2,
     "grammarId": "nado_nanka_nante",
-    "prompt": "あんなやつ（　　　）とは付き合うなよ。つまらない\nもの\n者\nだから。",
+    "prompt": "あんなやつ（　　　）とは付き合うなよ。つまらない者《もの》だから。",
     "options": [
       "ほど",
       "まで",
@@ -1993,7 +2050,7 @@
     "exam": 24,
     "number": 7,
     "grammarId": "ppoi",
-    "prompt": "あの女は（　　　）と言われている。なるほど、歩き方からして\n違うね。",
+    "prompt": "あの女は（　　　）と言われている。なるほど、歩き方からして違うね。",
     "options": [
       "男っぽい",
       "男ぎみだ",
@@ -2010,7 +2067,7 @@
     "exam": 24,
     "number": 11,
     "grammarId": "ni_yotte",
-    "prompt": "母が病気なので、場合（　　　）、\nけん\n研\nしゅう\n修\n旅行には参加できない\nかもしれない。",
+    "prompt": "母が病気なので、場合（　　　）、 研《けん》修《しゅう》旅行には参加できないかもしれない。",
     "options": [
       "にとって",
       "に対して",
@@ -2019,7 +2076,10 @@
     ],
     "answer": "によっては",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu によって"
+    "classificationNote": "Đáp án chứa mẫu によって",
+    "meaning": "Vì mẹ tôi đang bị bệnh nên tùy tình hình, có thể tôi sẽ không tham gia chuyến đi研修.",
+    "explanation": "「場合によっては」là cách nói cố định, nghĩa là “tùy trường hợp/tùy tình hình có thể…”.",
+    "annotationStatus": "completed"
   },
   {
     "id": "25_q002",
@@ -2037,5 +2097,545 @@
     "answer": "などと",
     "source": "PDF",
     "classificationNote": "Đáp án chứa mẫu など"
+  },
+  {
+    "id": "01_q007",
+    "type": 1,
+    "exam": 1,
+    "number": 7,
+    "grammarId": "koto_wa_nai",
+    "prompt": "発《はっ》車《しゃ》までまだ時間があるから、 慌《あわ》てる（　　　）。",
+    "options": [
+      "じゃないか",
+      "ことはないよ",
+      "わけね",
+      "ことか"
+    ],
+    "answer": "ことはないよ",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ことはない.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "01_q008",
+    "type": 1,
+    "exam": 1,
+    "number": 8,
+    "grammarId": "te_wa",
+    "prompt": "テレビばかり見て（　　　）目が悪くなってしまうよ。",
+    "options": [
+      "いるのに",
+      "いるけれど",
+      "いても",
+      "いては"
+    ],
+    "answer": "いては",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ては.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "01_q009",
+    "type": 1,
+    "exam": 1,
+    "number": 9,
+    "grammarId": "to_iu_koto_wa",
+    "prompt": "彼女の部屋の電気が消えている（　　　）、たぶんもう寝たのでしょう。",
+    "options": [
+      "からすれば",
+      "からみれば",
+      "ということは",
+      "というものは"
+    ],
+    "answer": "ということは",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ということは.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "02_q007",
+    "type": 1,
+    "exam": 2,
+    "number": 7,
+    "grammarId": "koto_wa_nai",
+    "prompt": "A：こんなに晴れているんだから、 今《こん》夜《や》雨が（　　　）。\nB：そうは言《い》い切《き》れないよ。夏の気《き》候《こう》は変わりやすいんだ。",
+    "options": [
+      "降ることはない",
+      "降らないとは",
+      "降るわけにはいかない",
+      "降らないはずはない"
+    ],
+    "answer": "降ることはない",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ことはない.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "03_q005",
+    "type": 1,
+    "exam": 3,
+    "number": 5,
+    "grammarId": "kake",
+    "prompt": "ベッドの横《よこ》に読み（　　　）の本が広《ひろ》げられていた。",
+    "options": [
+      "ながら",
+      "がち",
+      "かけ",
+      "むき"
+    ],
+    "answer": "かけ",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～かけ.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "03_q007",
+    "type": 1,
+    "exam": 3,
+    "number": 7,
+    "grammarId": "sai_ni",
+    "prompt": "これは恵《え》美《み》さんが帰《き》国《こく》の（　　　）私にくれたプレゼントです。",
+    "options": [
+      "あたりに",
+      "結果",
+      "際に",
+      "ぐらい"
+    ],
+    "answer": "際に",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～際に.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "03_q009",
+    "type": 1,
+    "exam": 3,
+    "number": 9,
+    "grammarId": "koto_wa_nai",
+    "prompt": "女性が日本の天《てん》皇《のう》になるという可《か》能《のう》性《せい》が（　　　）が、かなり難しいようだ。",
+    "options": [
+      "ないということはない",
+      "ないということだ",
+      "あるわけではない",
+      "あるわけになる"
+    ],
+    "answer": "ないということはない",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ことはない.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "04_q006",
+    "type": 1,
+    "exam": 4,
+    "number": 6,
+    "grammarId": "gi_mi",
+    "prompt": "A：今日はどうして野菜ばかり食べているのですか。\nB：最近、どうも太《ふと》り（　　　）なので、ダイエットしようと思っているのです。",
+    "options": [
+      "っぽさ",
+      "むき",
+      "ぎみ",
+      "がち"
+    ],
+    "answer": "ぎみ",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～気味（ぎみ）.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "04_q008",
+    "type": 1,
+    "exam": 4,
+    "number": 8,
+    "grammarId": "to_iu_dake_de",
+    "prompt": "値《ね》段《だん》が安い（　　　）、それを買った。",
+    "options": [
+      "といえるだけは",
+      "といえるだけで",
+      "というだけは",
+      "というだけで"
+    ],
+    "answer": "というだけで",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～というだけで.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "04_q010",
+    "type": 1,
+    "exam": 4,
+    "number": 10,
+    "grammarId": "to_shita_tokoro",
+    "prompt": "私が出かけよう（　　　）、友達が訪《たず》ねてきた。",
+    "options": [
+      "としても",
+      "としたところへ",
+      "とすれば",
+      "とすることは"
+    ],
+    "answer": "としたところへ",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～としたところ.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "07_q007",
+    "type": 1,
+    "exam": 7,
+    "number": 7,
+    "grammarId": "te_wa",
+    "prompt": "こう雪が（　　　）たまらない。来週の旅行はどうしようかしら。",
+    "options": [
+      "降っているのに",
+      "降るだけでも",
+      "降ったけど",
+      "降っていては"
+    ],
+    "answer": "降っていては",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ては.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "10_q005",
+    "type": 1,
+    "exam": 10,
+    "number": 5,
+    "grammarId": "ka_to_ieba",
+    "prompt": "なぜいつも弁当を持ってきて食べる（　　　）、「愛《あい》妻《さい》弁当」だからです。",
+    "options": [
+      "かとすると",
+      "かとやると",
+      "かと言えば",
+      "かと思えば"
+    ],
+    "answer": "かと言えば",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～かと言えば.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "10_q007",
+    "type": 1,
+    "exam": 10,
+    "number": 7,
+    "grammarId": "no_dewa_nai_darouka",
+    "prompt": "A：21 世《せい》紀《き》には、これまでの先《せん》進《しん》諸《しょ》国《こく》のかわりに、中国が世《せ》界《かい》をリードするようになる（　　　）と思う。\nB：きっとそうなるに決まっている。GDPからして、中国はもう世界の第二経済大国となり、そのうちにアメリカを越えるだろう。",
+    "options": [
+      "のではないだろうか",
+      "とはいえないだろう",
+      "のではあるだろうか",
+      "とはかぎらないだろう"
+    ],
+    "answer": "のではないだろうか",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～のではないだろうか.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "10_q012",
+    "type": 1,
+    "exam": 10,
+    "number": 12,
+    "grammarId": "to_itta",
+    "prompt": "妹に鉛《えん》筆《ぴつ》や消《け》しゴム（　　　） 文《ぶん》房《ぼう》具《ぐ》をやりました。",
+    "options": [
+      "とかんがえた",
+      "ときいた",
+      "とおもった",
+      "といった"
+    ],
+    "answer": "といった",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～といった.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "11_q011",
+    "type": 1,
+    "exam": 11,
+    "number": 11,
+    "grammarId": "ni_kimatteiru",
+    "prompt": "あの人は英語で人と話しているときにも、ときどき「はい、 はい」と言っている。きっと日本人（　　　）。",
+    "options": [
+      "だけしかない",
+      "だけでもない",
+      "に決まっている",
+      "に決めている"
+    ],
+    "answer": "に決まっている",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～に決まっている.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "12_q001",
+    "type": 1,
+    "exam": 12,
+    "number": 1,
+    "grammarId": "koto_wa_nai",
+    "prompt": "夕《ゆう》食《しょく》後《ご》、好きな音楽を聴《き》きながら、本を読むぐらい（）。",
+    "options": [
+      "楽しいことはない",
+      "楽しいものはない",
+      "楽しくないことはあるか",
+      "楽しくないものはあるか"
+    ],
+    "answer": "楽しいことはない",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ことはない.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "12_q006",
+    "type": 1,
+    "exam": 12,
+    "number": 6,
+    "grammarId": "no_kekka",
+    "prompt": "実《じっ》験《けん》 （　　　）、この回《かい》転《てん》しながら移《い》動《どう》する自動掃《そう》除《じ》機《き》は実《じつ》用《よう》化《か》が可《か》能《のう》と判《はん》断《だん》された。",
+    "options": [
+      "する",
+      "の結果",
+      "している結果",
+      "し結果"
+    ],
+    "answer": "の結果",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～の結果.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "12_q007",
+    "type": 1,
+    "exam": 12,
+    "number": 7,
+    "grammarId": "sei_de",
+    "prompt": "道《どう》路《ろ》が悪い（　　　）、この辺りの住《じゅう》宅《たく》はトラックが通《とお》るたびに、 上《じょう》下《げ》の揺《ゆ》れがすごい。",
+    "options": [
+      "なかに",
+      "なかで",
+      "せいで",
+      "せいに"
+    ],
+    "answer": "せいで",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～せいで.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "12_q010",
+    "type": 1,
+    "exam": 12,
+    "number": 10,
+    "grammarId": "to_douji_ni",
+    "prompt": "係《かかり》員《いん》によって合《ごう》格《がく》者《しゃ》氏《し》名《めい》が発《はっ》表《ぴょう》される（　　　） 応《おう》募《ぼ》者《しゃ》の表《ひょう》情《じょう》が固《かた》くなった。",
+    "options": [
+      "ついでに",
+      "きっかけで",
+      "と同時に",
+      "とは別に"
+    ],
+    "answer": "と同時に",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～と同時に.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "15_q002",
+    "type": 1,
+    "exam": 15,
+    "number": 2,
+    "grammarId": "to_ka_iu",
+    "prompt": "先生の住んでいる所は「森《もり》の里《さと》」（　　　）町です。",
+    "options": [
+      "なんか",
+      "なにか",
+      "とかいう",
+      "とかなる"
+    ],
+    "answer": "とかいう",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～とかいう.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "18_q004",
+    "type": 1,
+    "exam": 18,
+    "number": 4,
+    "grammarId": "ue_de",
+    "prompt": "外国語上《じょう》達《たつ》の（　　　）、電子辞書はかなり有《ゆう》効《こう》である。",
+    "options": [
+      "うえで",
+      "うちで",
+      "ことで",
+      "もので"
+    ],
+    "answer": "うえで",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～上で.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "18_q005",
+    "type": 1,
+    "exam": 18,
+    "number": 5,
+    "grammarId": "kara_to_itte",
+    "prompt": "こんな不《ふ》景《けい》気《き》の今では、まじめに働いた（　　　）、生活が楽になるわけではない。",
+    "options": [
+      "からといって",
+      "からいって",
+      "からして",
+      "からみて"
+    ],
+    "answer": "からといって",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～からといって.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "19_q004",
+    "type": 1,
+    "exam": 19,
+    "number": 4,
+    "grammarId": "ue_de",
+    "prompt": "野菜はゆでるまえにではなく、五分間ゆでた（　　　）味をつけます。",
+    "options": [
+      "わけで",
+      "なかで",
+      "うえで",
+      "うちで"
+    ],
+    "answer": "うえで",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～上で.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "21_q013",
+    "type": 1,
+    "exam": 21,
+    "number": 13,
+    "grammarId": "wo_tsuujite",
+    "prompt": "私はその事をテレビのニュース（　　　）、知りました。",
+    "options": [
+      "によると",
+      "によれば",
+      "を通じて",
+      "に通じて"
+    ],
+    "answer": "を通じて",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～を通じて.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "22_q005",
+    "type": 1,
+    "exam": 22,
+    "number": 5,
+    "grammarId": "kawari_ni",
+    "prompt": "今日は映画を見る（　　　）、うちでテレビを見る。",
+    "options": [
+      "かぎりに",
+      "かわりに",
+      "に限って",
+      "にかわって"
+    ],
+    "answer": "かわりに",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～かわりに.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "22_q009",
+    "type": 1,
+    "exam": 22,
+    "number": 9,
+    "grammarId": "toori_ni",
+    "prompt": "黒《こく》板《ばん》に描《か》いた（　　　）描いてみてください。",
+    "options": [
+      "うえに",
+      "とおりに",
+      "ばかりで",
+      "だけでなく"
+    ],
+    "answer": "とおりに",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～とおりに.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "23_q005",
+    "type": 1,
+    "exam": 23,
+    "number": 5,
+    "grammarId": "kawari_ni",
+    "prompt": "私が買い物をする（　　　）、お父さんが家の掃除をしてください。",
+    "options": [
+      "かぎりで",
+      "なんかで",
+      "かわりに",
+      "ついでに"
+    ],
+    "answer": "かわりに",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～かわりに.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "23_q010",
+    "type": 1,
+    "exam": 23,
+    "number": 10,
+    "grammarId": "to_wa_betsu_ni",
+    "prompt": "A：借《しゃっ》金《きん》を遅《おそ》く返《かえ》す場合、 利《り》子《し》 （　　　） 滞《たい》納《のう》金《きん》も支《し》払《はら》わなければならないことになっている。\nB：利子も滞納金も支払わなくてはいけないということね。\nA：そういう決まりだ。",
+    "options": [
+      "はいいけど",
+      "ならいいけど",
+      "は別として",
+      "とは別に"
+    ],
+    "answer": "とは別に",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～とは別に.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "24_q003",
+    "type": 1,
+    "exam": 24,
+    "number": 3,
+    "grammarId": "mono_dakara",
+    "prompt": "A：どうしてぼくに連絡をしてくれなかったの？\nB：ケータイを忘れちゃった（　　　）。",
+    "options": [
+      "というのに",
+      "というのは",
+      "ものだから",
+      "はずだから"
+    ],
+    "answer": "ものだから",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ものだから.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "25_q004",
+    "type": 1,
+    "exam": 25,
+    "number": 4,
+    "grammarId": "uchi_wa",
+    "prompt": "赤ちゃんが寝ている（　　　）、大きな音を出さないように。",
+    "options": [
+      "だけでは",
+      "だけで",
+      "うちに",
+      "うちは"
+    ],
+    "answer": "うちは",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～うちは.",
+    "classificationStatus": "matched_new_grammar"
   }
 ]

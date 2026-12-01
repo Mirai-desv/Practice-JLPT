@@ -1,0 +1,20 @@
+[
+  {
+    "id": "15_q002",
+    "type": 1,
+    "exam": 15,
+    "number": 2,
+    "grammarId": "to_ka_iu",
+    "prompt": "先生の住んでいる所は「森《もり》の里《さと》」（　　　）町です。",
+    "options": [
+      "なんか",
+      "なにか",
+      "とかいう",
+      "とかなる"
+    ],
+    "answer": "とかいう",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～とかいう.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

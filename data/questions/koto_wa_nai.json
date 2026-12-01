@@ -1,0 +1,74 @@
+[
+  {
+    "id": "01_q007",
+    "type": 1,
+    "exam": 1,
+    "number": 7,
+    "grammarId": "koto_wa_nai",
+    "prompt": "発《はっ》車《しゃ》までまだ時間があるから、 慌《あわ》てる（　　　）。",
+    "options": [
+      "じゃないか",
+      "ことはないよ",
+      "わけね",
+      "ことか"
+    ],
+    "answer": "ことはないよ",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ことはない.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "02_q007",
+    "type": 1,
+    "exam": 2,
+    "number": 7,
+    "grammarId": "koto_wa_nai",
+    "prompt": "A：こんなに晴れているんだから、 今《こん》夜《や》雨が（　　　）。\nB：そうは言《い》い切《き》れないよ。夏の気《き》候《こう》は変わりやすいんだ。",
+    "options": [
+      "降ることはない",
+      "降らないとは",
+      "降るわけにはいかない",
+      "降らないはずはない"
+    ],
+    "answer": "降ることはない",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ことはない.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "03_q009",
+    "type": 1,
+    "exam": 3,
+    "number": 9,
+    "grammarId": "koto_wa_nai",
+    "prompt": "女性が日本の天《てん》皇《のう》になるという可《か》能《のう》性《せい》が（　　　）が、かなり難しいようだ。",
+    "options": [
+      "ないということはない",
+      "ないということだ",
+      "あるわけではない",
+      "あるわけになる"
+    ],
+    "answer": "ないということはない",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ことはない.",
+    "classificationStatus": "matched_new_grammar"
+  },
+  {
+    "id": "12_q001",
+    "type": 1,
+    "exam": 12,
+    "number": 1,
+    "grammarId": "koto_wa_nai",
+    "prompt": "夕《ゆう》食《しょく》後《ご》、好きな音楽を聴《き》きながら、本を読むぐらい（）。",
+    "options": [
+      "楽しいことはない",
+      "楽しいものはない",
+      "楽しくないことはあるか",
+      "楽しくないものはあるか"
+    ],
+    "answer": "楽しいことはない",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～ことはない.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]

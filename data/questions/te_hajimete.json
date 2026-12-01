@@ -1,11 +1,30 @@
 [
   {
+    "id": "04_q007",
+    "type": 1,
+    "exam": 4,
+    "number": 7,
+    "grammarId": "te_hajimete",
+    "prompt": "工《こう》場《じょう》が全《ぜん》部《ぶ》郊《こう》外《がい》に移《うつ》って（　　　）アパートの周《まわ》りは静かになってきました。",
+    "options": [
+      "はじめが",
+      "はじめは",
+      "はじめに",
+      "はじめて"
+    ],
+    "answer": "はじめて",
+    "source": "PDF",
+    "meaning": "Sau khi tất cả nhà máy chuyển ra vùng ngoại ô, khu vực xung quanh căn hộ đã trở nên yên tĩnh.",
+    "explanation": "「Vてはじめて」diễn tả chỉ sau khi một sự việc xảy ra thì kết quả/nhận thức mới xuất hiện. はじめて ở đây không đơn thuần là “lần đầu tiên” mà nhấn mạnh mốc tạo ra thay đổi.",
+    "annotationStatus": "completed"
+  },
+  {
     "id": "05_q008",
     "type": 1,
     "exam": 5,
     "number": 8,
     "grammarId": "te_hajimete",
-    "prompt": "先生に教えて（　　　）\nすう\n数\nがく\n学\nのおもしろさが分かりまし\nた。",
+    "prompt": "先生に教えて（　　　）数《すう》学《がく》のおもしろさが分かりました。",
     "options": [
       "いただいてはじめて",
       "さしあげてはじめて",
@@ -14,6 +33,8 @@
     ],
     "answer": "いただいてはじめて",
     "source": "PDF",
-    "classificationNote": "Đáp án chứa mẫu てはじめて"
+    "meaning": "Chỉ sau khi được thầy/cô dạy, tôi mới hiểu được sự thú vị của môn toán.",
+    "explanation": "「Vてはじめて」nhấn mạnh rằng nhờ trải qua hành động phía trước thì trạng thái/nhận thức phía sau mới có được. いただいて là cách khiêm nhường/lịch sự của もらって.",
+    "annotationStatus": "completed"
   }
 ]

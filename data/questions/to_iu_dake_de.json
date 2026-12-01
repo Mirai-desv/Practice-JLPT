@@ -1,0 +1,20 @@
+[
+  {
+    "id": "04_q008",
+    "type": 1,
+    "exam": 4,
+    "number": 8,
+    "grammarId": "to_iu_dake_de",
+    "prompt": "値《ね》段《だん》が安い（　　　）、それを買った。",
+    "options": [
+      "といえるだけは",
+      "といえるだけで",
+      "というだけは",
+      "というだけで"
+    ],
+    "answer": "というだけで",
+    "source": "PDF",
+    "classificationNote": "Đã đối chiếu câu dẫn và đáp án; khớp rõ cấu trúc ～というだけで.",
+    "classificationStatus": "matched_new_grammar"
+  }
+]
