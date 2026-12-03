@@ -180,19 +180,25 @@ Trên giao diện, phần `どろぼう` sẽ nằm phía trên `泥棒`. Có th
 
 
 ## Server preparation
+
+
 cd ~/supabase-project
 
-for item in "api-gw 8000" "studio 3000"; do
-    set -- $item
-    port=$(sudo docker compose port "$1" "$2" 2>/dev/null \
-        | sed -nE 's/.*:([0-9]+)$/\1/p' | head -n1)
+echo "=== Override file exists? ==="
+if [ -f docker-compose.override.yml ]; then
+  echo "YES"
+else
+  echo "NO"
+fi
 
-    if [ -n "$port" ]; then
-        echo -n "$1: "
-        curl -sS -o /dev/null \
-            -w 'HTTP %{http_code}\n' \
-            --max-time 5 "http://127.0.0.1:$port/"
-    else
-        echo "$1: No published port"
-    fi
-done
+echo "=== Override content (if present) ==="
+if [ -f docker-compose.override.yml ]; then
+  cat docker-compose.override.yml
+fi
+
+echo "=== Compose services ==="
+sudo docker compose config --services
+
+echo "=== Effective Studio ports ==="
+sudo docker compose config --format json \
+  | jq '.services.studio.ports'
