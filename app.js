@@ -45,6 +45,18 @@ function renderHome(){
           <span class="home-card-description">Từ vựng · Coming soon</span>
           <span class="home-card-arrow">→</span>
         </button>
+        <a class="home-card" href="portal.html">
+          <span class="home-card-icon">人</span>
+          <span class="home-card-title">Tài khoản</span>
+          <span class="home-card-description">Đăng nhập · Báo lỗi · Phản hồi</span>
+          <span class="home-card-arrow">→</span>
+        </a>
+        <a class="home-card" href="admin.html">
+          <span class="home-card-icon">管</span>
+          <span class="home-card-title">Admin</span>
+          <span class="home-card-description">Quản lý báo lỗi và phản hồi</span>
+          <span class="home-card-arrow">→</span>
+        </a>
       </div>
     </section>`;
   $('#go-grammar').onclick=renderGrammarPage;
@@ -105,7 +117,7 @@ async function loadMixedQuestions(){
     const grammarIds=[...new Set((q.grammarIds||[]).filter(id=>state.grammar[id]))];
     if(grammarIds.length<2) return;
     if(q.type===3 && !state.passages.some(p=>p.id===q.passageId && p.text)) return;
-    byId.set(q.id,{...q,grammarId:grammarIds[0],grammarIds});
+    byId.set(q.id,{...q,grammarId:grammarIds[0],grammarIds,_sourceFile:'mixed_questions.json'});
   });
   results.forEach((questions,index)=>questions.forEach(q=>{
     if(!q || !q.id) return;
@@ -115,7 +127,7 @@ async function loadMixedQuestions(){
     if(!grammarIds.length)return;
     const old=byId.get(q.id);
     if(old){old.grammarIds=[...new Set([...old.grammarIds,...grammarIds])];}
-    else byId.set(q.id,{...q,grammarId:grammarIds[0],grammarIds});
+    else byId.set(q.id,{...q,grammarId:grammarIds[0],grammarIds,_sourceFile:`${ids[index]}.json`});
   }));
   state.mixedQuestions=[...byId.values()];
   return state.mixedQuestions;
@@ -159,7 +171,7 @@ async function renderMixedSetup(){
 function cardHTML(id,g){const count=state.questionCounts[id]||0;return `<article class="grammar-card" data-open="${esc(id)}"><div class="card-top"><label><input type="checkbox" data-select="${esc(id)}" ${state.selected.has(id)?'checked':''} aria-label="Chọn ${esc(g.name)}"><span></span></label><span class="card-meta"><span>${esc(g.category||'Ngữ pháp N3')}</span><span class="question-count">${count} câu hỏi</span></span></div><h3 class="grammar-name">${jp(g.name)}</h3><p class="meaning">${esc(g.meaning)}</p><div class="formation">${esc(g.formation||g.description||'')}</div>${g.example?`<div class="example">${jp(g.example)}</div>`:''}${g.exampleTranslation?`<div class="translation">${esc(g.exampleTranslation)}</div>`:''}</article>`;}
 async function start(ids,randomize){
   try{
-    const results=await Promise.all(ids.map(id=>fetch(`data/questions/${questionFile(id)}.json`).then(check).then(qs=>qs.map(q=>({...q,grammarId:id})))));
+    const results=await Promise.all(ids.map(id=>fetch(`data/questions/${questionFile(id)}.json`).then(check).then(qs=>qs.map(q=>({...q,grammarId:id,_sourceFile:`${id}.json`})))));
     let questions=results.flat();
     if(randomize)questions=shuffle(questions);else questions=shuffle(questions);
     if(!questions.length){alert('Mẫu ngữ pháp này chưa có câu hỏi. Hãy thêm câu hỏi vào file JSON tương ứng.');return;}
@@ -217,8 +229,9 @@ function renderQuestion(){
     </header>
 
     <main class="practice">
-      <div class="progress">
-        <span>Câu ${s.index + 1}/${s.questions.length}</span>
+      <div class="question-toolbar">
+        <span class="question-counter">Câu ${s.index + 1}/${s.questions.length}</span>
+        <button type="button" class="question-report-trigger" id="report-current-question" aria-label="Báo lỗi câu hỏi này">⚑ Báo lỗi câu này</button>
       </div>
 
       <div class="question">
@@ -284,6 +297,12 @@ function renderQuestion(){
 
   $('#back').onclick = renderGrammarPage;
   $('#question-home').onclick = renderHome;
+  $('#report-current-question').onclick = () => openQuestionReport(q, {
+    grammarId: qGrammarIds[0] || q.grammarId || '',
+    grammarName: grammarNames.join(' · ') || g.name || '',
+    questionIndex: s.index + 1,
+    totalQuestions: s.questions.length
+  });
 
   if(!done){
     app.querySelectorAll('.option').forEach(button => {
@@ -307,6 +326,105 @@ function renderQuestion(){
     };
   }
 }
+async function openQuestionReport(question, context){
+  // Load the report service only when a learner actually opens the report form.
+  const existing = document.getElementById('question-report-modal');
+  existing?.remove();
+  const questionId = String(question.id ?? '').trim();
+  const questionLabel = questionId || `Câu ${context.questionIndex}`;
+  const locationText = [
+    `grammar=${context.grammarId || 'mixed'}`,
+    `question=${questionLabel}`,
+    `index=${context.questionIndex}/${context.totalQuestions}`
+  ].join(' | ');
+  const snapshot = {
+    question_id: questionId || null,
+    question_type: question.type ?? null,
+    grammar_id: context.grammarId || null,
+    grammar_name: context.grammarName || null,
+    question_index: context.questionIndex,
+    prompt: question.prompt ?? null,
+    prefix: question.prefix ?? null,
+    parts: question.parts ?? null,
+    options: question.options ?? null,
+    answer: question.answer ?? null,
+    answer_parts: question.answerParts ?? null,
+    star_index: question.starIndex ?? null,
+    meaning: question.meaning ?? null,
+    explanation: question.explanation ?? null,
+    passage_id: question.passageId ?? null,
+    passage_text: question.passageId ? passageFor(question.passageId) : null
+  };
+
+  const modal = document.createElement('div');
+  modal.id = 'question-report-modal';
+  modal.className = 'question-report-overlay';
+  modal.innerHTML = `
+    <section class="question-report-dialog" role="dialog" aria-modal="true" aria-labelledby="question-report-title">
+      <div class="question-report-heading">
+        <div><p class="question-report-eyebrow">PRACTICE-JLPT · SUPPORT</p><h2 id="question-report-title">Báo lỗi câu hỏi</h2></div>
+        <button type="button" class="question-report-close" aria-label="Đóng">×</button>
+      </div>
+      <p class="question-report-context">${esc(context.grammarName || 'Luyện tổng hợp')} · ${esc(questionLabel)} · Câu ${context.questionIndex}/${context.totalQuestions}</p>
+      <p class="question-report-help">Mô tả vấn đề bạn gặp phải. Mã câu hỏi và nội dung câu hỏi sẽ được gửi kèm để Admin xác định chính xác.</p>
+      <form id="question-report-form">
+        <label for="question-report-message">Nội dung báo lỗi</label>
+        <textarea id="question-report-message" name="message" minlength="5" maxlength="5000" rows="5" required placeholder="Ví dụ: Đáp án câu này có vẻ không chính xác…"></textarea>
+        <p id="question-report-status" class="question-report-status" aria-live="polite"></p>
+        <div class="question-report-actions"><button type="button" class="button-secondary question-report-cancel">Hủy</button><button type="submit" class="question-report-submit">Gửi báo lỗi</button></div>
+      </form>
+    </section>`;
+  document.body.append(modal);
+  const close = () => modal.remove();
+  modal.querySelector('.question-report-close').onclick = close;
+  modal.querySelector('.question-report-cancel').onclick = close;
+  modal.addEventListener('click', event => { if(event.target === modal) close(); });
+  modal.querySelector('#question-report-message').focus();
+
+  modal.querySelector('#question-report-form').addEventListener('submit', async event => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const message = form.elements.message.value.trim();
+    const status = modal.querySelector('#question-report-status');
+    const submit = modal.querySelector('.question-report-submit');
+    if(message.length < 5){ status.textContent = 'Vui lòng mô tả ít nhất 5 ký tự.'; status.dataset.type = 'error'; return; }
+    submit.disabled = true;
+    status.textContent = 'Đang gửi báo lỗi…';
+    status.dataset.type = 'info';
+    try {
+      const { submitReport } = await import('./src/backend/reportService.js');
+      await submitReport({
+        report_type: 'question',
+        message,
+        page_url: window.location.href,
+        location: locationText,
+        file_name: question._sourceFile || (context.grammarId ? `${context.grammarId}.json` : 'mixed_questions.json'),
+        grammar_id: context.grammarId,
+        grammar_name: context.grammarName,
+        question_id: questionId || questionLabel,
+        content_snapshot: snapshot
+      });
+      status.textContent = 'Đã gửi báo lỗi thành công. Cảm ơn bạn đã giúp cải thiện bộ câu hỏi!';
+      status.dataset.type = 'success';
+      form.reset();
+      setTimeout(() => modal.remove(), 1400);
+    } catch(error) {
+      status.textContent = error.message || 'Không thể gửi báo lỗi. Vui lòng thử lại.';
+      status.dataset.type = 'error';
+      if(/đăng nhập/i.test(status.textContent)){
+        const link = document.createElement('a');
+        link.href = 'portal.html';
+        link.target = '_blank';
+        link.rel = 'noopener';
+        link.textContent = ' Đăng nhập / tạo tài khoản';
+        link.className = 'question-report-login-link';
+        status.append(link);
+      }
+      submit.disabled = false;
+    }
+  });
+}
+
 function renderResult(){
   const s=state.session;let correct=0;
   const rows=s.questions.map((q,i)=>{const answer=q.type===2?q.answerParts[q.starIndex??2]:q.answer;const ok=s.answers[i]===answer;if(ok)correct++;return `<div class="option ${ok?'correct':'wrong'}" style="margin:8px 0"><b>${ok?'✓':'✗'} ${esc((q.grammarIds||[q.grammarId]).map(id=>state.grammar[id]?.name||id).join(' · '))}</b><div>${jp(q.prompt||q.prefix||passageFor(q.passageId))}</div><div class="muted">Đáp án: ${jp(answer)}</div></div>`}).join('');

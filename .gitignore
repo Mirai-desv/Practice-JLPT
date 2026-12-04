@@ -1,0 +1,8 @@
+# Local/private configuration and generated files
+.env
+.env.*
+!.env.example
+src/backend/config.local.js
+*.log
+.DS_Store
+Thumbs.db
